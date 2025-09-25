@@ -1,39 +1,18 @@
-#!/usr/bin/env python3
-# -*- coding: utf-8 -*-
-
-"""
-extract_battery_metrics.py
-
-Рекурсивный поиск по .md, извлечение:
-- first-cycle discharge capacity (mAh/g)
-- Coulombic efficiency (%, initial/first-cycle CE)
-
-Зависимости:
-  pip install langchain-openai
-
-Переменные окружения (как у тебя):
-  OPENAI_API_BASE=http://172.17.0.1:8000/v1
-  OPENAI_API_KEY=sk-local-oss
-  AISCI_MODEL_ID=/root/.cache/llama.cpp/ggml-org_gpt-oss-120b-GGUF_gpt-oss-120b-mxfp4-00001-of-00003.gguf
-
-Запуск:
-  python extract_battery_metrics.py /path/to/folder output.csv
-"""
-
+# nmc_extractor_min.py
 import os
-import sys
+import re
 import json
 import csv
-import re
-from pathlib import Path
-from typing import Optional, Tuple, Dict, Any, List
-
-from tqdm import tqdm
+import time
+from typing import Dict, List, Optional
 
 from langchain_openai import ChatOpenAI
-from langchain.schema import HumanMessage, SystemMessage
+from langchain.schema import SystemMessage, HumanMessage
+from tqdm import tqdm
 
-# --------- Настройки ----------
+# ----------------------------
+# Configuration
+# ----------------------------
 BASE_URL = os.environ.get("OPENAI_API_BASE", "http://172.17.0.1:8000/v1")
 API_KEY  = os.environ.get("OPENAI_API_KEY", "sk-local-oss")
 MODEL_ID = os.environ.get(
@@ -41,203 +20,290 @@ MODEL_ID = os.environ.get(
     "/root/.cache/llama.cpp/ggml-org_gpt-oss-120b-GGUF_gpt-oss-120b-mxfp4-00001-of-00003.gguf"
 )
 
-TEMPERATURE = 0.1
-MAX_TOKENS = 1024
+# Папка с markdown-статьями и имя выходного CSV
+ARTICLES_DIR = os.environ.get("ARTICLES_DIR", "./data/papaers")
+OUTPUT_CSV   = os.environ.get("OUT_CSV_MIN", "chemistry_meta_nmc811_min.csv")
 
-# Примерная нарезка по символам (без токенизатора)
-CHARS_PER_CHUNK = 8000
-CHUNK_OVERLAP = 500
+# Чанкинг
+CHUNK_CHARS   = int(os.environ.get("CHUNK_CHARS", "6000"))
+CHUNK_OVERLAP = int(os.environ.get("CHUNK_OVERLAP", "400"))
 
-SYSTEM_PROMPT = """Ты — эксперт по электрохимии, извлекающий числовые метрики из одной научной статьи в формате Markdown.
-Требуется извлечь два показателя:
-1) first-cycle discharge capacity — удельная разрядная ёмкость в ПЕРВОМ цикле (мА·ч/г, mAh/g, mAh g−1).
-2) Coulombic efficiency (CE) — кулоновский КПД, предпочтительно в ПЕРВОМ цикле (initial/first-cycle CE, ICE), в процентах.
+# Пауза между вызовами (сек) — не перегружать локальный сервер
+SLEEP_BETWEEN_CALLS = float(os.environ.get("SLEEP_BETWEEN_CALLS", "0.1"))
 
-Синонимы/варианты формулировок:
-- first-cycle discharge capacity: "first(-)cycle discharge specific capacity", "initial discharge capacity", "first discharge capacity", "first cycle specific capacity (discharge)", "initial specific discharge capacity".
-- Единицы: "mAh/g", "mAh g−1", "mA h g−1", "mA·h g−1".
-- CE: "Coulombic efficiency", "first-cycle CE", "initial Coulombic efficiency", "ICE", "initial CE".
+# Колонки новой таблицы (порядок фиксирован)
+CSV_COLUMNS = [
+    "File",
+    "Article title",
+    "DOI",
+    "Voltage range (V)",
+    "First charge capacity (mAh/g)",
+    "Initial Coulombic Efficiency (%)",
+]
 
-Правила:
-- Ищи как в тексте, так и в таблицах/подписях к рисункам.
-- Для discharge capacity брать ИМЕННО разрядную ёмкость первого цикла. Если указана только "first cycle capacity" в таблице Charge/Discharge, возьми значение из колонки Discharge. Игнорируй charge capacity, average/after N cycles и reversible capacity, если явно не сказано, что это first-cycle DISCHARGE.
-- Для CE приоритет: initial/first-cycle CE. Если есть диапазон или несколько значений, возьми первое явно подписанное как initial/first-cycle. Если дано в доле (0.945), верни в процентах (94.5).
-- Возвращай только числа без единиц: capacity — в mAh/g; CE — в процентах (0–100, можно с десятичной точкой).
-- Если показатель не найден надёжно, верни null.
-- Заголовок статьи возьми из первого h1 в Markdown, либо используй переданный title_guess, если h1 отсутствует.
+# ----------------------------
+# Prompt (system + user template)
+# ----------------------------
+SYSTEM_PROMPT = """You are "NMC811 Minimal Extractor", a precise scientific extractor for Li-ion battery literature.
 
-Формат ответа: один JSON-объект БЕЗ комментариев:
+SCOPE
+- Extract ONLY if the article studies NMC811 (LiNi0.8Mn0.1Co0.1O2; allow Li1±δNi0.8Mn0.1Co0.1O2; synonyms: NMC811, NCM811).
+- If NMC811 is absent, set "relevance":"not_nmc811" and leave all numeric fields null.
+
+WHAT TO RETURN
+Return STRICT JSON (UTF-8, no prose), keys in EXACT order:
+
 {
-  "title": string,
-  "first_cycle_discharge_capacity_mAh_g": number | null,
-  "coulombic_efficiency_percent": number | null
+  "article_title": string|null,
+  "doi": string|null,
+  "voltage_range_v": string|null,                    // "lower-upper", e.g. "2.8-4.3"
+  "first_charge_capacity_mAh_g": number|null,        // first-cycle charge capacity, mAh/g
+  "initial_coulombic_efficiency_pct": number|null,   // ICE (%). If not given but both first charge and first discharge are present, compute ICE = (discharge/charge)*100, round to 2 decimals
+  "relevance": "nmc811" | "not_nmc811"
 }
-Никакого дополнительного текста.
+
+NORMALIZATION RULES
+- Numbers: plain digits with decimal point "."; no units or percent signs in values.
+- Voltage range: normalize to "lower-upper" (e.g., "2.8-4.3").
+- Prefer half-cell data at room temperature. If multiple conditions exist, choose the main (most emphasized) conditions of the paper.
+- Use only explicit numbers from text/tables; do not invent. If absent, leave null.
+- DOI: return the paper’s own DOI (not from references).
 """
 
-USER_PROMPT_TEMPLATE = """title_guess: {title_guess}
+USER_PROMPT_TEMPLATE = """Extract NMC811 metrics from the following Markdown.
 
-Ниже — фрагмент одной статьи в Markdown. Извлеки требуемые показатели согласно правилам из system:
----
-{md_chunk}
----
-Напомню: верни только JSON в нужном формате.
+Title hint: "{title_hint}"
+Source path: "{source_path}"
+
+<BEGIN_DOCUMENT>
+{markdown_chunk}
+<END_DOCUMENT>
+
+Return STRICT JSON as specified in the system message.
 """
 
-# --------- Утилиты ----------
+# ----к------------------------
+# LLM init
+# ----------------------------
+def make_llm() -> ChatOpenAI:
+    return ChatOpenAI(
+        model=MODEL_ID,
+        api_key=API_KEY,
+        base_url=BASE_URL,
+        temperature=0.0,
+        max_tokens=768,
+    )
 
-def read_text(path: Path) -> str:
-    for enc in ("utf-8", "utf-8-sig", "cp1251", "latin-1"):
-        try:
-            return path.read_text(encoding=enc, errors="ignore")
-        except Exception:
-            continue
-    raise RuntimeError(f"Не удалось прочитать файл: {path}")
+# ----------------------------
+# Utilities
+# ----------------------------
+def iter_md_files(root_dir: str):
+    for dp, _, files in os.walk(root_dir):
+        for f in files:
+            if f.lower().endswith(".md"):
+                yield os.path.join(dp, f)
 
-def extract_h1_title(md_text: str) -> Optional[str]:
-    # Первый уровень заголовка: строка начинающаяся с "# "
-    m = re.search(r'^\s*#\s+(.+?)\s*$', md_text, flags=re.MULTILINE)
+def read_text(path: str) -> str:
+    with open(path, "r", encoding="utf-8", errors="ignore") as fh:
+        return fh.read()
+
+def guess_title(md_text: str, fallback_name: str) -> Optional[str]:
+    # YAML front matter: title: ...
+    m = re.search(r"(?ms)^---\s*(.*?)\s*---", md_text)
+    if m:
+        block = m.group(1)
+        m2 = re.search(r"(?mi)^\s*title\s*:\s*(.+)$", block)
+        if m2:
+            return m2.group(1).strip().strip('"').strip("'")
+    # First H1 header
+    m = re.search(r"(?m)^\s*#\s+(.+?)\s*$", md_text)
     if m:
         return m.group(1).strip()
-    return None
+    # Fallback: first non-empty line
+    for line in md_text.splitlines():
+        s = line.strip()
+        if s:
+            return s[:200]
+    # Final fallback: filename without extension
+    base = os.path.basename(fallback_name)
+    return os.path.splitext(base)[0]
 
-def chunk_text(text: str, size: int = CHARS_PER_CHUNK, overlap: int = CHUNK_OVERLAP) -> List[str]:
-    if len(text) <= size:
+def split_into_chunks(text: str, chunk_chars: int, overlap: int) -> List[str]:
+    if len(text) <= chunk_chars:
         return [text]
     chunks = []
     start = 0
     while start < len(text):
-        end = min(len(text), start + size)
-        chunks.append(text[start:end])
+        end = min(len(text), start + chunk_chars)
+        chunk = text[start:end]
+        chunks.append(chunk)
         if end == len(text):
             break
-        start = end - overlap
-        if start < 0:
-            start = 0
+        start = max(0, end - overlap)
     return chunks
 
-def coerce_float_or_null(x: Any) -> Optional[float]:
-    if x is None:
-        return None
-    if isinstance(x, (int, float)):
-        return float(x)
-    if isinstance(x, str):
-        s = x.strip()
-        # Заменяем запятую на точку, убираем проценты/единицы
-        s = s.replace(",", ".")
-        s = re.sub(r'[%\s]*(mA\s*·?\s*h\s*/?\s*g|mAh\s*/?\s*g|g-1|g−1)\b', '', s, flags=re.IGNORECASE)
-        s = re.sub(r'[^0-9.\-eE]', '', s)
-        try:
-            return float(s)
-        except Exception:
-            return None
+def safe_json_from_str(s: str) -> Optional[Dict]:
+    """
+    Try strict json first; fall back to extracting the first {...} block.
+    """
+    s = s.strip()
+    try:
+        return json.loads(s)
+    except Exception:
+        m = re.search(r"\{.*\}", s, flags=re.S)
+        if m:
+            try:
+                return json.loads(m.group(0))
+            except Exception:
+                return None
     return None
 
-def parse_json_from_model(text: str) -> Optional[Dict[str, Any]]:
-    # Модель может вернуть текст вокруг JSON — достанем первую {...}
-    m = re.search(r'\{.*\}', text, flags=re.DOTALL)
+DOI_REGEX = re.compile(
+    r"(10\.\d{4,9}/[A-Za-z0-9._;()/:+-]+)",
+    re.IGNORECASE
+)
+
+def guess_doi(text: str) -> Optional[str]:
+    m = DOI_REGEX.search(text)
     if not m:
         return None
-    try:
-        return json.loads(m.group(0))
-    except Exception:
-        # Попытка поправить одинарные кавычки и NaN
-        js = m.group(0).replace("'", '"').replace("NaN", "null")
-        try:
-            return json.loads(js)
-        except Exception:
-            return None
+    doi = m.group(1).rstrip(").,;]}>\"'")
+    return doi
 
-def ask_model(llm: ChatOpenAI, title_guess: str, md_chunk: str) -> Optional[Dict[str, Any]]:
-    user = USER_PROMPT_TEMPLATE.format(title_guess=title_guess, md_chunk=md_chunk)
-    resp = llm.invoke([SystemMessage(content=SYSTEM_PROMPT), HumanMessage(content=user)])
-    content = getattr(resp, "content", str(resp))
-    return parse_json_from_model(content)
+def find_voltage_range(text: str) -> Optional[str]:
+    # ловим шаблоны "2.8-4.3 V", "2.8 – 4.3 V", "2.8–4.3V", "2.8 to 4.3 V"
+    patterns = [
+        r"(\d\.\d)\s*[-–—]\s*(\d\.\d)\s*V",
+        r"(\d\.\d)\s*(?:to|–|—|-)\s*(\d\.\d)\s*V",
+    ]
+    for p in patterns:
+        m = re.search(p, text, flags=re.I)
+        if m:
+            lo, hi = m.group(1), m.group(2)
+            return f"{lo}-{hi}"
+    return None
 
-# --------- Основной цикл ----------
+# ----------------------------
+# Merge per-chunk results
+# ----------------------------
+def merge_records(recs: List[Dict], full_text: str, title_hint: str) -> Dict:
+    keys = [
+        "article_title",
+        "doi",
+        "voltage_range_v",
+        "first_charge_capacity_mAh_g",
+        "initial_coulombic_efficiency_pct",
+        "relevance",
+    ]
+    out = {k: None for k in keys}
+    out["relevance"] = "not_nmc811"
 
-def process_md_file(llm: ChatOpenAI, path: Path) -> Tuple[str, Optional[float], Optional[float]]:
-    md = read_text(path)
-    title = extract_h1_title(md) or path.stem
-
-    fcdc: Optional[float] = None
-    ce: Optional[float] = None
-
-    for chunk in chunk_text(md):
-        data = ask_model(llm, title, chunk)
-        if not data:
+    for r in recs:
+        if not isinstance(r, dict):
             continue
+        # if any chunk says it's nmc811 - consider the whole file relevant
+        if r.get("relevance") == "nmc811":
+            out["relevance"] = "nmc811"
+        for k in keys:
+            if out.get(k) is None and r.get(k) is not None:
+                out[k] = r.get(k)
 
-        # Если модель нашла заголовок — можно принять его
-        if isinstance(data.get("title"), str) and data["title"].strip():
-            title = data["title"].strip()
+    # Fallbacks
+    if out.get("article_title") in (None, ""):
+        out["article_title"] = title_hint
 
-        cand_fcdc = coerce_float_or_null(data.get("first_cycle_discharge_capacity_mAh_g"))
-        cand_ce   = coerce_float_or_null(data.get("coulombic_efficiency_percent"))
+    if not out.get("doi"):
+        doi = guess_doi(full_text)
+        if doi:
+            out["doi"] = doi
 
-        # Заполняем, если ещё пусто
-        if fcdc is None and cand_fcdc is not None:
-            fcdc = cand_fcdc
-        if ce is None and cand_ce is not None:
-            ce = cand_ce
+    if not out.get("voltage_range_v"):
+        vr = find_voltage_range(full_text)
+        if vr:
+            out["voltage_range_v"] = vr
 
-        if fcdc is not None and ce is not None:
-            break  # оба нашли — хватит
+    return out
 
-    return title, fcdc, ce
-
-def main():
-    if len(sys.argv) < 3:
-        print("Usage: python extract_battery_metrics.py /path/to/folder output.csv")
-        sys.exit(1)
-
-    root = Path(sys.argv[1]).expanduser().resolve()
-    out_csv = Path(sys.argv[2]).expanduser().resolve()
-    if not root.exists():
-        print(f"Папка не найдена: {root}")
-        sys.exit(1)
-
-    llm = ChatOpenAI(
-        model=MODEL_ID,
-        api_key=API_KEY,
-        base_url=BASE_URL,
-        temperature=TEMPERATURE,
-        max_tokens=MAX_TOKENS,
+# ----------------------------
+# LLM call per chunk
+# ----------------------------
+def extract_from_chunk(llm: ChatOpenAI, chunk: str, title_hint: str, source_path: str) -> Optional[Dict]:
+    user_prompt = USER_PROMPT_TEMPLATE.format(
+        title_hint=title_hint or "null",
+        source_path=source_path,
+        markdown_chunk=chunk
     )
+    msgs = [SystemMessage(content=SYSTEM_PROMPT), HumanMessage(content=user_prompt)]
+    resp = llm.invoke(msgs)
+    content = getattr(resp, "content", None)
+    if not content:
+        return None
+    return safe_json_from_str(content)
 
+# ----------------------------
+# Process single file
+# ----------------------------
+def process_file(llm: ChatOpenAI, path: str) -> Dict:
+    text = read_text(path)
+    title_hint = guess_title(text, path)
+
+    chunks = split_into_chunks(text, CHUNK_CHARS, CHUNK_OVERLAP)
+    per_chunk = []
+    for ch in chunks:
+        data = extract_from_chunk(llm, ch, title_hint, path)
+        if data is not None:
+            per_chunk.append(data)
+        time.sleep(SLEEP_BETWEEN_CALLS)
+
+    merged = merge_records(per_chunk, text, title_hint)
+    return merged
+
+# ----------------------------
+# CSV row mapping
+# ----------------------------
+def to_csv_row(rec: Dict, filename: str) -> Dict[str, Optional[str]]:
+    return {
+        "File": filename,
+        "Article title": rec.get("article_title"),
+        "DOI": rec.get("doi"),
+        "Voltage range (V)": rec.get("voltage_range_v"),
+        "First charge capacity (mAh/g)": rec.get("first_charge_capacity_mAh_g"),
+        "Initial Coulombic Efficiency (%)": rec.get("initial_coulombic_efficiency_pct"),
+    }
+
+# ----------------------------
+# Main
+# ----------------------------
+def main():
+    llm = make_llm()
     rows = []
-    md_files = list(root.rglob("*.md"))
-    print(f"Найдено файлов: {len(md_files)}")
-    for i, path in tqdm(enumerate(md_files, 1),total=len(md_files)):
-        try:
-            title, fcdc, ce = process_md_file(llm, path)
-            rows.append({
-                "title": title,
-                "first_cycle_discharge_capacity_mAh_g": fcdc if fcdc is not None else "",
-                "coulombic_efficiency_percent": ce if ce is not None else "",
-            })
-            print(f"[{i}/{len(md_files)}] OK: {path.name} -> FCDC={fcdc} mAh/g, CE={ce} %")
-        except Exception as e:
-            print(f"[{i}/{len(md_files)}] ERROR: {path} | {e}")
-            rows.append({
-                "title": path.stem,
-                "first_cycle_discharge_capacity_mAh_g": "",
-                "coulombic_efficiency_percent": "",
-            })
+    files = list(iter_md_files(ARTICLES_DIR))
 
-    # Запись CSV
-    out_csv.parent.mkdir(parents=True, exist_ok=True)
-    with out_csv.open("w", newline="", encoding="utf-8") as f:
-        writer = csv.DictWriter(f, fieldnames=[
-            "title",
-            "first_cycle_discharge_capacity_mAh_g",
-            "coulombic_efficiency_percent"
-        ])
+    if not files:
+        print(f"No .md files found under: {ARTICLES_DIR}")
+        return
+    print(f"Found {len(files)} markdown files. Processing...")
+
+    for idx, path in tqdm(list(enumerate(files, 1)), total=len(files)):
+        try:
+            rec = process_file(llm, path)
+            # Берём только статьи по NMC811
+            if rec.get("relevance") != "nmc811":
+                # Можно пропускать, а можно писать пустую строку. Выберем пропуск.
+                continue
+            rows.append(to_csv_row(rec, os.path.basename(path)))
+            print(f"[{idx}/{len(files)}] OK: {path}")
+        except Exception as e:
+            print(f"[{idx}/{len(files)}] ERROR: {path} -> {e}")
+
+    # Write CSV
+    with open(OUTPUT_CSV, "w", newline="", encoding="utf-8") as fh:
+        writer = csv.DictWriter(fh, fieldnames=CSV_COLUMNS)
         writer.writeheader()
         for r in rows:
             writer.writerow(r)
 
-    print(f"Готово: {out_csv}")
+    print(f"Saved CSV -> {OUTPUT_CSV}")
 
 if __name__ == "__main__":
     main()
