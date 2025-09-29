@@ -2,7 +2,7 @@
 
 ## Idea
 
-![](basic_idea.png)
+![](basic_idea.jpeg)
 
 ## ToDo
 
