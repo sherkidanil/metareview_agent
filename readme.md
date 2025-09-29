@@ -1,4 +1,30 @@
-# Meta Review
+# Meta Review Agent
+
+## Idea
+
+![](basic_idea.png)
+
+## ToDo
+
+- [x] Download and convert the dataset to markdown files
+- [x] Parse the dataset with LLM and fetch several parameters
+- [ ] Build small evaluation of the current pipeline
+- [ ] Verify, that current pipeline works approximately the same as it was for the manual histograms
+- [ ] Run the same pipeline for another molecules
+- [ ] Build a small matrix completion problem for the collected dataset 
+
+## Downloading and parsing the NMC811 dataset
+
+Run `download_and_parse.py` to download the dataset and parse it.
+
+Link to the NMC811 dataset: [https://disk.360.yandex.ru/d/xRneyPLHDwiOMQ](https://disk.360.yandex.ru/d/xRneyPLHDwiOMQ)
+
+Link to another molecules: [https://disk.yandex.ru/d/loAFIha_MmgUHw](https://disk.yandex.ru/d/loAFIha_MmgUHw)
+
+## Parse dataset with LLM
+
+Run `extract.py` to parse the dataset with LLM and fetch several parameters.
+
 
 ## Uploading dataset
 
