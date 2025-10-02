@@ -15,7 +15,19 @@
 
 ## Downloading and parsing the NMC811 dataset
 
-Run `download_and_parse.py` to download the dataset and parse it.
+The dataset has already been downloaded to `/mnt/local/data/bratishka/raw_papers`.
+
+To (re)download from a public link, use `download.py`:
+
+```bash
+python download.py --public-url "https://disk.360.yandex.ru/d/xRneyPLHDwiOMQ" --download-dir /mnt/local/data/bratishka/raw_papers
+```
+
+To parse the downloaded files into Markdown, use `parse.py`:
+
+```bash
+python parse.py --input-dir /mnt/local/data/bratishka/raw_papers --output-dir ./output
+```
 
 Link to the NMC811 dataset: [https://disk.360.yandex.ru/d/xRneyPLHDwiOMQ](https://disk.360.yandex.ru/d/xRneyPLHDwiOMQ)
 
