@@ -1,0 +1,180 @@
+- doi: 10.3390/coatings9020092
+  file: pdfs/Ultrathin Al2O3 Coating on LiNi0.8Co0.1Mn0.1O2 Cathode Material for Enhanced Cycleability at Extended Voltage Ranges.pdf
+  tasks:
+  - type: doi
+    question: Укажите DOI статьи.
+    correct_answer: 10.3390/coatings9020092
+  - type: voltage
+    question: Voltage range (V)
+    correct_answer: 2.7-4.6
+  - type: voltage_min
+    question: Voltage min (V)
+    correct_answer: 2.7
+  - type: voltage_max
+    question: Voltage max (V)
+    correct_answer: 4.6
+  - type: capacity
+    question: First charge capacity (mAh/g)
+    correct_answer: 198.0
+- doi: 10.3389/fmats.2019.00309
+  file: pdfs/Surface-Coated LiNi0.8Co0.1Mn0.1O2 _NCM811_ Cathode Materials by Al2O3_ ZrO2_ and Li2O-2B2O3 Thin-Layers for Improving the Performance of Lithium Ion Batteries.pdf
+  tasks:
+  - type: doi
+    question: Укажите DOI статьи.
+    correct_answer: 10.3389/fmats.2019.00309
+  - type: voltage
+    question: Voltage range (V)
+    correct_answer: 3.0-4.3
+  - type: voltage_min
+    question: Voltage min (V)
+    correct_answer: 3.0
+  - type: voltage_max
+    question: Voltage max (V)
+    correct_answer: 4.3
+  - type: capacity
+    question: First charge capacity (mAh/g)
+    correct_answer: 202.0
+- doi: 10.1016/j.nanoen.2020.105021
+  file: pdfs/Ni_Li anti-site defect induced intragranular cracking in Ni-rich layer-structured cathode.pdf
+  tasks:
+  - type: doi
+    question: Укажите DOI статьи.
+    correct_answer: 10.1016/j.nanoen.2020.105021
+  - type: voltage
+    question: Voltage range (V)
+    correct_answer: 2.0-4.5
+  - type: voltage_min
+    question: Voltage min (V)
+    correct_answer: 2.0
+  - type: voltage_max
+    question: Voltage max (V)
+    correct_answer: 4.5
+  - type: capacity
+    question: First charge capacity (mAh/g)
+    correct_answer: 203.0
+- doi: 10.1021/jacs.2c03549
+  file: pdfs/_b_Kinetic Origin of Planar Gliding in Single-Crystalline Ni-Rich Cathodes__b_.pdf
+  tasks:
+  - type: doi
+    question: Укажите DOI статьи.
+    correct_answer: 10.1021/jacs.2c03549
+  - type: voltage
+    question: Voltage range (V)
+    correct_answer: 3.0-4.3
+  - type: voltage_min
+    question: Voltage min (V)
+    correct_answer: 3.0
+  - type: voltage_max
+    question: Voltage max (V)
+    correct_answer: 4.3
+  - type: capacity
+    question: First charge capacity (mAh/g)
+    correct_answer: 206.0
+- doi: 10.1002/ente.201901437
+  file: pdfs/The Effect of Controlling Strategies of pH and Ammonia Concentration on Preparing Full Concentration Gradient Ni_sub_0.8__sub_Co_sub_0.1__sub_Mn_sub_0.1__sub__OH__sub_2__sub_ via Coprecipitation in a Pilot_Scale Reactor.pdf
+  tasks:
+  - type: doi
+    question: Укажите DOI статьи.
+    correct_answer: 10.1002/ente.201901437
+  - type: voltage
+    question: Voltage range (V)
+    correct_answer: 2.7-4.3
+  - type: voltage_min
+    question: Voltage min (V)
+    correct_answer: 2.7
+  - type: voltage_max
+    question: Voltage max (V)
+    correct_answer: 4.3
+  - type: capacity
+    question: First charge capacity (mAh/g)
+    correct_answer: 201.0
+- doi: 10.1002/adma.202003040
+  file: pdfs/Boosting Reaction Homogeneity in High_Energy Lithium_Ion Battery Cathode Materials.pdf
+  tasks:
+  - type: doi
+    question: Укажите DOI статьи.
+    correct_answer: 10.1002/adma.202003040
+  - type: voltage
+    question: Voltage range (V)
+    correct_answer: 3.0-4.3
+  - type: voltage_min
+    question: Voltage min (V)
+    correct_answer: 3.0
+  - type: voltage_max
+    question: Voltage max (V)
+    correct_answer: 4.3
+  - type: capacity
+    question: First charge capacity (mAh/g)
+    correct_answer: 205.0
+- doi: 10.1039/c8qm00326b
+  file: pdfs/A novel hierarchical precursor of densely integrated hydroxide nanoflakes on oxide microspheres toward high-performance layered Ni-rich cathode for lithium ion batteries.pdf
+  tasks:
+  - type: doi
+    question: Укажите DOI статьи.
+    correct_answer: 10.1039/c8qm00326b
+  - type: voltage
+    question: Voltage range (V)
+    correct_answer: 2.8-4.3
+  - type: voltage_min
+    question: Voltage min (V)
+    correct_answer: 2.8
+  - type: voltage_max
+    question: Voltage max (V)
+    correct_answer: 4.3
+  - type: capacity
+    question: First charge capacity (mAh/g)
+    correct_answer: 201.0
+- doi: 10.1016/j.nanoen.2018.09.066
+  file: pdfs/A new insight into continuous performance decay mechanism of Ni-rich layered oxide cathode for high energy lithium ion batteries.pdf
+  tasks:
+  - type: doi
+    question: Укажите DOI статьи.
+    correct_answer: 10.1016/j.nanoen.2018.09.066
+  - type: voltage
+    question: Voltage range (V)
+    correct_answer: 2.0-4.5
+  - type: voltage_min
+    question: Voltage min (V)
+    correct_answer: 2.0
+  - type: voltage_max
+    question: Voltage max (V)
+    correct_answer: 4.5
+  - type: capacity
+    question: First charge capacity (mAh/g)
+    correct_answer: 216.0
+- doi: 10.1016/j.jpowsour.2018.08.006
+  file: pdfs/Compositional core-shell design by nickel leaching on the surface of Ni-rich cathode materials for advanced high-energy and safe rechargeable batteries.pdf
+  tasks:
+  - type: doi
+    question: Укажите DOI статьи.
+    correct_answer: 10.1016/j.jpowsour.2018.08.006
+  - type: voltage
+    question: Voltage range (V)
+    correct_answer: 2.7-4.3
+  - type: voltage_min
+    question: Voltage min (V)
+    correct_answer: 2.7
+  - type: voltage_max
+    question: Voltage max (V)
+    correct_answer: 4.3
+  - type: capacity
+    question: First charge capacity (mAh/g)
+    correct_answer: 185.0
+- doi: 10.1002/aenm.201701682
+  file: pdfs/From Surface ZrO_sub_2__sub_ Coating to Bulk Zr Doping by High Temperature Annealing of Nickel_Rich Lithiated Oxides and Their Enhanced Electrochemical Performance in Lithium Ion Batteries.pdf
+  tasks:
+  - type: doi
+    question: Укажите DOI статьи.
+    correct_answer: 10.1002/aenm.201701682
+  - type: voltage
+    question: Voltage range (V)
+    correct_answer: 2.8-4.3
+  - type: voltage_min
+    question: Voltage min (V)
+    correct_answer: 2.8
+  - type: voltage_max
+    question: Voltage max (V)
+    correct_answer: 4.3
+  - type: capacity
+    question: First charge capacity (mAh/g)
+    correct_answer: 180.0
