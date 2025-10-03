@@ -1,0 +1,1 @@
+../md_granite/Synthesis of LiNi0.8Co0.1Mn0.1O2 cathode material by chloride co-precipitation method/Synthesis of LiNi0.8Co0.1Mn0.1O2 cathode material by chloride co-precipitation method.md

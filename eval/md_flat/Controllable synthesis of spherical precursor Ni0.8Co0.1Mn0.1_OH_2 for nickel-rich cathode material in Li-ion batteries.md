@@ -1,0 +1,1 @@
+../md_granite/Controllable synthesis of spherical precursor Ni0.8Co0.1Mn0.1_OH_2 for nickel-rich cathode material in Li-ion batteries/Controllable synthesis of spherical precursor Ni0.8Co0.1Mn0.1_OH_2 for nickel-rich cathode material in Li-ion batteries.md

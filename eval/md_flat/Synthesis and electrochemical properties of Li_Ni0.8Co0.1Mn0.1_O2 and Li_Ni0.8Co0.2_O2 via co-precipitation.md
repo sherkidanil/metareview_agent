@@ -1,0 +1,1 @@
+../md_granite/Synthesis and electrochemical properties of Li_Ni0.8Co0.1Mn0.1_O2 and Li_Ni0.8Co0.2_O2 via co-precipitation/Synthesis and electrochemical properties of Li_Ni0.8Co0.1Mn0.1_O2 and Li_Ni0.8Co0.2_O2 via co-precipitation.md

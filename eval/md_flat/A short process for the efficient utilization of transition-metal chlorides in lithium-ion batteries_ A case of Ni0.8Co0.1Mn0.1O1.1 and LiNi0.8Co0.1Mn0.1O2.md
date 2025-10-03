@@ -1,0 +1,1 @@
+../md_granite/A short process for the efficient utilization of transition-metal chlorides in lithium-ion batteries_ A case of Ni0.8Co0.1Mn0.1O1.1 and LiNi0.8Co0.1Mn0.1O2/A short process for the efficient utilization of transition-metal chlorides in lithium-ion batteries_ A case of Ni0.8Co0.1Mn0.1O1.1 and LiNi0.8Co0.1Mn0.1O2.md

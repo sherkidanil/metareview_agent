@@ -1,0 +1,1902 @@
+- doi: 10.3390/coatings9020092
+  file: pdfs/Ultrathin Al2O3 Coating on LiNi0.8Co0.1Mn0.1O2 Cathode Material for Enhanced
+    Cycleability at Extended Voltage Ranges.pdf
+  tasks:
+  - type: doi
+    question: Укажите DOI статьи.
+    correct_answer: 10.3390/coatings9020092
+    answer: null
+  - type: voltage
+    question: Voltage range (V)
+    correct_answer: 2.7-4.6
+    answer: 2.7-4.6
+  - type: voltage_min
+    question: Voltage min (V)
+    correct_answer: 2.7
+    answer: '2.7'
+  - type: voltage_max
+    question: Voltage max (V)
+    correct_answer: 4.6
+    answer: '4.6'
+  - type: capacity
+    question: First charge capacity (mAh/g)
+    correct_answer: 198.0
+    answer: 212.8
+  - type: coulombic_efficiency
+    question: First cycle Coulombic efficiency (%)
+    correct_answer: 76.0
+    answer: 84.0
+  tables:
+  - md_table: '| Samples Samples                              |   a (Å) | s.d. a (Å)            |
+      c (Å) s.d.    | s.d. c (Å) s.d.                  | Volume (Å 3 ) Volume (Å 3
+      )   | s.d. s.d.                  | c / a c / a   | Li + at 3 b Sites Li at 3
+      b Sites   | s.d. s.d.                    | R wp (%) R wp (%)   | R p (%) R p
+      (%)   |
+
+      |----------------------------------------------|---------|-----------------------|---------------|----------------------------------|-------------------------------|----------------------------|---------------|-------------------------------------|------------------------------|---------------------|-------------------|
+
+      | NCM811 NCM811                                |  2.8746 | 3 × 10 - 5 2.8746
+      3 × | 14.2102 10 -5 | 1.8 × 10 - 3 14.2102 1.8 × -3    | 101.72 101.72                 |
+      2.87 × 10 - 3 2.87 × -3    | 4.9432 4.9432 | 0.9632 0.9632                       |
+      2.203 × 10 - 3 2.203 × -3    | 6.62 6.62           | 4.81 4.81         |
+
+      | 10 Al 2 O 3 ALD NCM811 10 Al 2 O3 ALD        |  2.8745 | 3 × 10 - 5            |
+      14.2095       | 3.1 × 10 - 3 10 3.1 ×            | 101.71                        |
+      3.1 × 10 - 3 10 3.1 ×      | 4.9433        | 0.9634                              |
+      2.351 × 10 - 3 10 2.351 ×    | 6.09                | 5.12              |
+
+      | 20 Al 2 O 3 ALD NCM811 NCM811                |  2.8743 | 2 × 10 - 5 2.8745
+      3 × | 14.2094 10 -5 | 3.6 × 10 - 3 14.2095 10 -3       | 101.65 101.71                 |
+      3.05 × 10 - 3 10 -3        | 4.9436 4.9433 | 0.9697 0.9634                       |
+      1.936 × 10 - 3 10 -3         | 6.42 6.09           | 5.18 5.12         |
+
+      | 50 Al 2 O 3 ALD NCM811 20 Al 2 O3 ALD NCM811 |  2.8739 | 4 × 10 - 5 2.8743
+      2 × | 14.2071 10 -5 | 5.2 × 10 - 3 14.2094 3.6 × 10 -3 | 101.49 101.65                 |
+      7.93 × 10 - 3 3.05 × 10 -3 | 4.9435 4.9436 | 0.9666 0.9697                       |
+      7.725 × 10 - 3 1.936 × 10 -3 | 7.03 6.42           | 5.58 5.18         |'
+- doi: 10.3389/fmats.2019.00309
+  file: pdfs/Surface-Coated LiNi0.8Co0.1Mn0.1O2 _NCM811_ Cathode Materials by Al2O3_
+    ZrO2_ and Li2O-2B2O3 Thin-Layers for Improving the Performance of Lithium Ion
+    Batteries.pdf
+  tasks:
+  - type: doi
+    question: Укажите DOI статьи.
+    correct_answer: 10.3389/fmats.2019.00309
+    answer: 10.3389/fmats.2019.00309
+  - type: voltage
+    question: Voltage range (V)
+    correct_answer: 3.0-4.3
+    answer: 2.8-4.3
+  - type: voltage_min
+    question: Voltage min (V)
+    correct_answer: 3.0
+    answer: '2.8'
+  - type: voltage_max
+    question: Voltage max (V)
+    correct_answer: 4.3
+    answer: '4.3'
+  - type: capacity
+    question: First charge capacity (mAh/g)
+    correct_answer: 202.0
+    answer: 201.7
+  - type: coulombic_efficiency
+    question: First cycle Coulombic efficiency (%)
+    correct_answer: 88.0
+    answer: 88
+  tables:
+  - md_table: '| Coating materials   | Cathode materials                  | Electrochemical
+      performance                                                                                                                                                                 |
+      Ref.              |
+
+      |---------------------|------------------------------------|---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|-------------------|
+
+      | Al 2 O 3            | Li 1.2 Mn 0.54 Ni 0.13 Co 0.13 O 2 | Coulombic efficiency
+      increased from 74.9% to 85.2%, cycle capacity retention of 97.6% after 90 cycles
+      at 1C.                                                                                |
+      Chen et al., 2019 |
+
+      | CeO 2               | Li 1.2 Mn 0.6 Ni 0.2 O 2           | Discharge capacities
+      of 270, 152, and 132 mAh g - 1 at the current rates of 0.1, 5, and 8C. The cyclic
+      performance shows that 78.5% capacity can be                                         |
+      Wuet al., 2019    |
+
+      | ZrO 2               | LiMn 2 O 4                         | Initial specific
+      discharge capacity of 118.8 mA h g -1 and the capacity retention of 90.1% after
+      400 cycles.                                                                                |
+      Li et al., 2018   |
+
+      | Co 3 O 4            | LiNi 0.8 Co 0.15 Al 0.05 O 2       | Capacity retention
+      of 73.7% and 84.4% at 1 C and 2 C after 100 cycles.                                                                                                                      |
+      Hao et al., 2019  |
+
+      | Li 3 PO 4           | Li(Ni 0.4 Co 0.3 Mn 0.3 )O 2       | Discharge capacities
+      of 176.7, 158.3, and 140.1 mAh g - 1 at the current rates of 0.5, 1C, and 2C.
+      Provisional                                                                              |
+      Song et al., 2010 |
+
+      | Li 2 O-2B 2 O 3     | Li(Ni 0.8 Co 0.15 Al 0.05 )O 2     | Discharge capacities
+      at elevated temperature: 169 and 147 mAh g - 1 , and coated sample provides
+      a capacity retention of 94.2% after 100 cycles                                             |
+      Lim et al., 2014  |
+
+      | Li 2 O-2B 2 O 3     | LiNi 0.5 Co 0.2 Mn 0.3 O 2         | Cycling performance
+      with 90.5% capacity retention after 100 cycles at 1 C, and the initial discharge
+      capacity was 170.4 mAh g - 1 at 1 C.                                                   |
+      Song et al., 2019 |
+
+      | Li 2 O-2B 2 O 3     | Li 1+x Mn 2 O 4                    | The discharge capacity
+      of 0.1 ～ 0.5 wt% LBO-coated Li 1+x Mn 2 O 4 was 122.5, 116.2 and 111.4 mAh g
+      - 1 in the initial cycle, and remained 86% ～ 93% of its origin value after 20
+      cycles. | Chan et al., 2005 |'
+  - md_table: '| samples          |   Specific capacity of first charge mAh/g |   Specific
+      capacity of first discharge mAh/g |   Coulomb efficiency % |
+
+      |------------------|-------------------------------------------|----------------------------------------------|------------------------|
+
+      | A （ bare ）     |                                     229.2 |                                        201.7
+      |                  88    |
+
+      | B （ Al 2 O 3 ） |                                     226.3 |                                        199.2
+      |                  88.02 |
+
+      | C （ ZrO 2 ）    |                                     225.7 |                                        198.7
+      |                  88.04 |
+
+      | D （ LBO ）      |                                     230   |                                        204.3
+      |                  88.83 |'
+  - md_table: '| Samples   |   A （ bare ） ppm |   B （ Al 2 O 3 ） ppm |   C （ ZrO 2
+      ） ppm |   D （ LBO ） ppm |
+
+      |-----------|--------------------|------------------------|---------------------|-------------------|
+
+      | 0h        |              215.1 |                  209.3 |               201.6
+      |             212.4 |
+
+      | 8h        |              276.6 |                  240.8 |               242.3
+      |             249.1 |
+
+      | 16h       |              327.7 |                  278.1 |               287.5
+      |             281.3 |
+
+      | 24h       |              362.3 |                  309.4 |               318.2
+      |             312.7 |
+
+      | 32h       |              420.6 |                  331.3 |               354.8
+      |             343.4 |
+
+      | 40h       |              470.5 |                  379.5 |               390.1
+      |             371.7 |
+
+      | 48h       |              510   |                  400.7 |               422.2
+      |             390.1 |
+
+      | 56h       |              553.9 |                  424.1 |               452.5
+      |             420.2 |
+
+      | 64h       |              601.4 |                  454.5 |               487.8
+      |             443.4 |
+
+      | 72h       |              670.2 |                  483.8 |               513.6
+      |             467.5 |'
+  - md_table: '|   | cycles |
+
+      |---:|:-------|
+
+      |  0 | 62.5   |
+
+      |  1 | 64.1   |
+
+      |  2 | 65.7   |
+
+      |  3 | 67.3   |
+
+      |  4 | 68.9   |
+
+      |  5 | 70.5   |
+
+      |  6 | 72.1   |
+
+      |  7 | 73.7   |
+
+      |  8 | 75.3   |
+
+      |  9 | 76.9   |
+
+      | 10 | 78.5   |
+
+      | 11 | 80.1   |
+
+      | 12 | 81.7   |
+
+      | 13 | 83.3   |
+
+      | 14 |'
+  - md_table: '| 2 θ | A | B | C | D |
+
+      |---|---|---|---|---|
+
+      | 20 | 0.00000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000'
+  - md_table: '|     | A electrode | B electrode | C electrode | D electrode |
+
+      |---|---|---|---|---|
+
+      | 0.0 | 210.0 | 210.0 | 210.0 | 210.0 |
+
+      | 10.0 | 270.0 | 270.0 | 270.0 | 270.0 |
+
+      | 20.0 | 320.0 | 320.0 | 320.0 | 320.0 |
+
+      | 30.0 | 410.0 | 410.0 | 410.0 | 410.0 |
+
+      | 40.0 | 460.0 | 460.0 | 460.0 |'
+  - md_table: '|     | A | B | C | D |
+
+      |---|---|---|---|---|
+
+      | [unnamed category #0] | 99.99 | 99.99 | 99.99 | 99.99 |
+
+      | [unnamed category #1] | 99.99 | 99.99 | 99.99 | 99.99 |
+
+      | [unnamed category #2] | 99.99 | 99.99 | 99.99 | 99.99 |
+
+      | [unnamed category #3] | 99.99 | 99.99 | 99.99 | 99.99 |
+
+      | [unnamed category #4] | 99.99 | 99.99 | 99.99 | 99.99 |'
+  - md_table: '|     | A | B | C | D |
+
+      |---|---|---|---|---|
+
+      | [unnamed category #0] | 62.5 | 63.5 | 65.5 | 66.5 |
+
+      | [unnamed category #1] | 63.5 | 64.5 | 66.5 | 67.5 |
+
+      | [unnamed category #2] | 64.5 | 65.5 | 67.5 | 68.5 |
+
+      | [unnamed category #3] | 65.5 | 66.5 | 68.5 | 69.5 |
+
+      | [unnamed category #4] | 66.5 | 67.5 | 69.5 | 70.5 |
+
+      | [unnamed category #5] | 67.5 | 68.5'
+  - md_table: '|   | cycles |
+
+      |---:|:-------|
+
+      |  0 | 62.5   |
+
+      |  1 | 64.1   |
+
+      |  2 | 65.7   |
+
+      |  3 | 67.3   |
+
+      |  4 | 68.9   |
+
+      |  5 | 70.5   |
+
+      |  6 | 72.1   |
+
+      |  7 | 73.7   |
+
+      |  8 | 75.3   |
+
+      |  9 | 76.9   |
+
+      | 10 | 78.5   |
+
+      | 11 | 80.1   |
+
+      | 12 | 81.7   |
+
+      | 13 | 83.3   |
+
+      | 14 |'
+  - md_table: '| 2 θ | A | B | C | D |
+
+      |---|---|---|---|---|
+
+      | 20 | 0.00000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000'
+  - md_table: '|     | A electrode | B electrode | C electrode | D electrode |
+
+      |---|---|---|---|---|
+
+      | 0.0 | 210.0 | 210.0 | 210.0 | 210.0 |
+
+      | 10.0 | 270.0 | 270.0 | 270.0 | 270.0 |
+
+      | 20.0 | 320.0 | 320.0 | 320.0 | 320.0 |
+
+      | 30.0 | 410.0 | 410.0 | 410.0 | 410.0 |
+
+      | 40.0 | 460.0 | 460.0 | 460.0 |'
+  - md_table: '|     | A | B | C | D |
+
+      |---|---|---|---|---|
+
+      | [unnamed category #0] | 99.99 | 99.99 | 99.99 | 99.99 |
+
+      | [unnamed category #1] | 99.99 | 99.99 | 99.99 | 99.99 |
+
+      | [unnamed category #2] | 99.99 | 99.99 | 99.99 | 99.99 |
+
+      | [unnamed category #3] | 99.99 | 99.99 | 99.99 | 99.99 |
+
+      | [unnamed category #4] | 99.99 | 99.99 | 99.99 | 99.99 |'
+  - md_table: '|     | A | B | C | D |
+
+      |---|---|---|---|---|
+
+      | [unnamed category #0] | 62.5 | 63.5 | 65.5 | 66.5 |
+
+      | [unnamed category #1] | 63.5 | 64.5 | 66.5 | 67.5 |
+
+      | [unnamed category #2] | 64.5 | 65.5 | 67.5 | 68.5 |
+
+      | [unnamed category #3] | 65.5 | 66.5 | 68.5 | 69.5 |
+
+      | [unnamed category #4] | 66.5 | 67.5 | 69.5 | 70.5 |
+
+      | [unnamed category #5] | 67.5 | 68.5'
+- doi: 10.1016/j.nanoen.2020.105021
+  file: pdfs/Ni_Li anti-site defect induced intragranular cracking in Ni-rich layer-structured
+    cathode.pdf
+  tasks:
+  - type: doi
+    question: Укажите DOI статьи.
+    correct_answer: 10.1016/j.nanoen.2020.105021
+    answer: 10.1016/j.nanoen.2020.105021
+  - type: voltage
+    question: Voltage range (V)
+    correct_answer: 2.0-4.5
+    answer: null
+  - type: voltage_min
+    question: Voltage min (V)
+    correct_answer: 2.0
+    answer: null
+  - type: voltage_max
+    question: Voltage max (V)
+    correct_answer: 4.5
+    answer: null
+  - type: capacity
+    question: First charge capacity (mAh/g)
+    correct_answer: 203.0
+    answer: 203.2
+  - type: coulombic_efficiency
+    question: First cycle Coulombic efficiency (%)
+    correct_answer: 80.0
+    answer: null
+  tables: []
+- doi: 10.1021/jacs.2c03549
+  file: pdfs/_b_Kinetic Origin of Planar Gliding in Single-Crystalline Ni-Rich Cathodes__b_.pdf
+  tasks:
+  - type: doi
+    question: Укажите DOI статьи.
+    correct_answer: 10.1021/jacs.2c03549
+    answer: 10.1021/jacs.2c03549
+  - type: voltage
+    question: Voltage range (V)
+    correct_answer: 3.0-4.3
+    answer: null
+  - type: voltage_min
+    question: Voltage min (V)
+    correct_answer: 3.0
+    answer: null
+  - type: voltage_max
+    question: Voltage max (V)
+    correct_answer: 4.3
+    answer: null
+  - type: capacity
+    question: First charge capacity (mAh/g)
+    correct_answer: 206.0
+    answer: null
+  - type: coulombic_efficiency
+    question: First cycle Coulombic efficiency (%)
+    correct_answer: 90.0
+    answer: null
+  tables: []
+- doi: 10.1016/j.ceramint.2019.12.204
+  file: pdfs/Controllable synthesis of spherical precursor Ni0.8Co0.1Mn0.1_OH_2 for
+    nickel-rich cathode material in Li-ion batteries.pdf
+  tasks:
+  - type: doi
+    question: Укажите DOI статьи.
+    correct_answer: 10.1016/j.ceramint.2019.12.204
+    answer: 10.1016/j.ceramint.2019.12.204
+  - type: voltage
+    question: Voltage range (V)
+    correct_answer: 2.7-4.3
+    answer: 2.7-4.3
+  - type: voltage_min
+    question: Voltage min (V)
+    correct_answer: 2.7
+    answer: '2.7'
+  - type: voltage_max
+    question: Voltage max (V)
+    correct_answer: 4.3
+    answer: '4.3'
+  - type: capacity
+    question: First charge capacity (mAh/g)
+    correct_answer: 204.0
+    answer: 203.7
+  - type: coulombic_efficiency
+    question: First cycle Coulombic efficiency (%)
+    correct_answer: 86.0
+    answer: 86.3
+  tables:
+  - md_table: '| Sample   |   pH |   Concentration (NH 3 ·H 2 O, mol·L -1 ) |   Reaction
+      time (h) |   Reaction temperature ( GLYPH<1> ) |   Stirring speed (rpm) |   Aging
+      time (h) |
+
+      |----------|------|------------------------------------------|---------------------|-------------------------------------|------------------------|------------------|
+
+      | S1       | 11.2 |                                      0.5 |                  12
+      |                                  50 |                    850 |                2
+      |
+
+      | S2       | 11.2 |                                      1   |                  12
+      |                                  50 |                    850 |                2
+      |'
+  - md_table: '| S3   |   11.2 |   2 |   12 |   50 |   850 |   2 |
+
+      |------|--------|-----|------|------|-------|-----|
+
+      | S4   |   11.2 |   3 |   12 |   50 |   850 |   2 |
+
+      | S5   |   11.2 |   4 |   12 |   50 |   850 |   2 |
+
+      | S6   |   11.2 |   5 |   12 |   50 |   850 |   2 |'
+  - md_table: '| Sample   |   pH |   Concentration (NH 3 ·H 2 O, mol·L -1 ) |   Reaction
+      time (h) |   Reaction temperature ( GLYPH<1> ) |   Stirring speed (rpm) |   Aging
+      time (h) |
+
+      |----------|------|------------------------------------------|---------------------|-------------------------------------|------------------------|------------------|
+
+      | S7       | 10.5 |                                        4 |                  12
+      |                                  50 |                    850 |                2
+      |
+
+      | S5       | 11.2 |                                        4 |                  12
+      |                                  50 |                    850 |                2
+      |
+
+      | S8       | 12   |                                        4 |                  12
+      |                                  50 |                    850 |                2
+      |'
+  - md_table: '| Sample   |   pH |   Concentration (NH 3 ·H 2 O, mol·L -1 ) |   Reaction
+      time (h) |   Reaction temperature ( GLYPH<1> ) |   Stirring speed (rpm) |   Aging
+      time (h) |
+
+      |----------|------|------------------------------------------|---------------------|-------------------------------------|------------------------|------------------|
+
+      | S9       | 11.2 |                                        4 |                  12
+      |                                  50 |                    650 |                2
+      |
+
+      | S5       | 11.2 |                                        4 |                  12
+      |                                  50 |                    850 |                2
+      |
+
+      | S10      | 11.2 |                                        4 |                  12
+      |                                  50 |                   1000 |                2
+      |'
+  - md_table: '|    | (c)   | (d)   | (e)   | (f)   |
+
+      |---:|:------|:------|:------|:------|
+
+      |  0 |       |       |       |       |
+
+      |  1 |       |       |       |       |
+
+      |  2 |       |       |       |       |
+
+      |  3 |       |       |       |       |'
+  - md_table: '|    | (a)   | (b)   | (c)   | (d)   | (e)   | (f)   |
+
+      |---:|:------|:------|:------|:------|:------|:------|
+
+      |  0 |       |       |       |       |       |       |
+
+      |  1 |       |       |       |       |       |       |
+
+      |  2 |       |       |       |       |       |       |
+
+      |  3 |       |       |       |       |       |       |
+
+      |  4 |       |       |       |       |       |       |
+
+      |  5 |       |       |       |       |       |       |
+
+      |  6 |       |       |       |       |       |       |
+
+      |  7 |       |       |       |       |       |       |
+
+      |  8 |       |'
+  - md_table: '|    | (a)   | (b)   | (c)   | (d)   | (e)   | (f)   |
+
+      |---:|:------|:------|:------|:------|:------|:------|
+
+      |  0 |       |       |       |       |       |       |
+
+      |  1 |       |       |       |       |       |       |
+
+      |  2 |       |       |       |       |       |       |
+
+      |  3 |       |       |       |       |       |       |
+
+      |  4 |       |       |       |       |       |       |
+
+      |  5 |       |       |       |       |       |       |
+
+      |  6 |       |       |       |       |       |       |
+
+      |  7 |       |       |       |       |       |       |
+
+      |  8 |       |'
+  - md_table: '|    | (c) | (d) | Mn   |
+
+      |---:|:----|:----|:-----|
+
+      |  0 |     |     |      |
+
+      |  1 |     |     |      |
+
+      |  2 |     |     |      |
+
+      |  3 |     |     |      |
+
+      |  4 |     |     |      |
+
+      |  5 |     |     |      |
+
+      |  6 |     |     |      |
+
+      |  7 |     |     |      |
+
+      |  8 |     |     |      |
+
+      |  9 |     |     |      |
+
+      | 10 |     |     |      |
+
+      | 11 |     |     |      |
+
+      | 12 |     |     |      |
+
+      | 13 |     |     |      |
+
+      | 14 |     |'
+  - md_table: '| Samples                     |   Ni （ mol.% ） |   Co （ mol.% ） |   Mn
+      （ mol.% ） |
+
+      |-----------------------------|------------------|------------------|------------------|
+
+      | Ni 0.8 Co 0.1 Mn 0.1 (OH) 2 |                8 |           0.9891 |           1.0005
+      |'
+  - md_table: '| Samples   |   Ni （ mol.% ） |   Co （ mol.% ） |   Mn （ mol.% ） |
+
+      |-----------|------------------|------------------|------------------|
+
+      | NCM811    |                8 |           0.9852 |           1.0083 |'
+  - md_table: '|   | Charging | Discharging |
+
+      |---:|:--------|:------------|
+
+      |  0 | 2.82    | 4.26       |
+
+      |  5 | 3.56    | 4.21       |
+
+      | 10 | 3.59    | 4.18       |
+
+      | 15 | 3.61    | 4.14       |
+
+      | 20 | 3.62    | 4.12       |
+
+      | 25 | 3.63    | 4.11       |
+
+      | 30 | 3.64    | 4.09       |
+
+      | 35 | 3.65    | 4.07       |
+
+      | 40 | 3.65    | 4.05       |'
+  - md_table: '|   | 1C-cycle | 2C-cycle | 3C-cycle |
+
+      |---|---|---|---|
+
+      | 0.0 | 175.72 | 173.01 | 166.71 |
+
+      | 5.0 | 173.01 | 170.30 | 164.41 |
+
+      | 10.0 | 172.31 | 169.60 | 162.71 |
+
+      | 15.0 | 172.31 | 169.60 | 162.71 |
+
+      | 20.0 | 172.31 | 169.60 | 162.71 |
+
+      | 25.0 | 172.31 | 1'
+  - md_table: '|    | (c)   | (d)   | (e)   | (f)   |
+
+      |---:|:------|:------|:------|:------|
+
+      |  0 |       |       |       |       |
+
+      |  1 |       |       |       |       |
+
+      |  2 |       |       |       |       |
+
+      |  3 |       |       |       |       |'
+  - md_table: '|    | (a)   | (b)   | (c)   | (d)   | (e)   | (f)   |
+
+      |---:|:------|:------|:------|:------|:------|:------|
+
+      |  0 |       |       |       |       |       |       |
+
+      |  1 |       |       |       |       |       |       |
+
+      |  2 |       |       |       |       |       |       |
+
+      |  3 |       |       |       |       |       |       |
+
+      |  4 |       |       |       |       |       |       |
+
+      |  5 |       |       |       |       |       |       |
+
+      |  6 |       |       |       |       |       |       |
+
+      |  7 |       |       |       |       |       |       |
+
+      |  8 |       |'
+  - md_table: '|    | (a)   | (b)   | (c)   | (d)   | (e)   | (f)   |
+
+      |---:|:------|:------|:------|:------|:------|:------|
+
+      |  0 |       |       |       |       |       |       |
+
+      |  1 |       |       |       |       |       |       |
+
+      |  2 |       |       |       |       |       |       |
+
+      |  3 |       |       |       |       |       |       |
+
+      |  4 |       |       |       |       |       |       |
+
+      |  5 |       |       |       |       |       |       |
+
+      |  6 |       |       |       |       |       |       |
+
+      |  7 |       |       |       |       |       |       |
+
+      |  8 |       |'
+  - md_table: '|    | (c) | (d) | Mn   |
+
+      |---:|:----|:----|:-----|
+
+      |  0 |     |     |      |
+
+      |  1 |     |     |      |
+
+      |  2 |     |     |      |
+
+      |  3 |     |     |      |
+
+      |  4 |     |     |      |
+
+      |  5 |     |     |      |
+
+      |  6 |     |     |      |
+
+      |  7 |     |     |      |
+
+      |  8 |     |     |      |
+
+      |  9 |     |     |      |
+
+      | 10 |     |     |      |
+
+      | 11 |     |     |      |
+
+      | 12 |     |     |      |
+
+      | 13 |     |     |      |
+
+      | 14 |     |'
+  - md_table: '|   | Charging | Discharging |
+
+      |---:|:--------|:------------|
+
+      |  0 | 2.82    | 4.26       |
+
+      |  5 | 3.56    | 4.21       |
+
+      | 10 | 3.59    | 4.18       |
+
+      | 15 | 3.61    | 4.14       |
+
+      | 20 | 3.62    | 4.12       |
+
+      | 25 | 3.63    | 4.11       |
+
+      | 30 | 3.64    | 4.09       |
+
+      | 35 | 3.65    | 4.07       |
+
+      | 40 | 3.65    | 4.05       |'
+  - md_table: '|   | 1C-cycle | 2C-cycle | 3C-cycle |
+
+      |---|---|---|---|
+
+      | 0.0 | 175.72 | 173.01 | 166.71 |
+
+      | 5.0 | 173.01 | 170.30 | 164.41 |
+
+      | 10.0 | 172.31 | 169.60 | 162.71 |
+
+      | 15.0 | 172.31 | 169.60 | 162.71 |
+
+      | 20.0 | 172.31 | 169.60 | 162.71 |
+
+      | 25.0 | 172.31 | 1'
+- doi: 10.1002/ente.201901437
+  file: pdfs/The Effect of Controlling Strategies of pH and Ammonia Concentration
+    on Preparing Full Concentration Gradient Ni_sub_0.8__sub_Co_sub_0.1__sub_Mn_sub_0.1__sub__OH__sub_2__sub_
+    via Coprecipitation in a Pilot_Scale Reactor.pdf
+  tasks:
+  - type: doi
+    question: Укажите DOI статьи.
+    correct_answer: 10.1002/ente.201901437
+    answer: 10.1002/ente.201901437
+  - type: voltage
+    question: Voltage range (V)
+    correct_answer: 2.7-4.3
+    answer: 2.7-4.3
+  - type: voltage_min
+    question: Voltage min (V)
+    correct_answer: 2.7
+    answer: '2.7'
+  - type: voltage_max
+    question: Voltage max (V)
+    correct_answer: 4.3
+    answer: '4.3'
+  - type: capacity
+    question: First charge capacity (mAh/g)
+    correct_answer: 201.0
+    answer: 201.3
+  - type: coulombic_efficiency
+    question: First cycle Coulombic efficiency (%)
+    correct_answer: 88.0
+    answer: 88.4
+  tables:
+  - md_table: '|   | 1:1:1 | 4:2:4 | 5:2:3 | 6:2:2 | 7:1.5:1.5 | 8:1:1 |
+
+      |---|---|---|---|---|---|---|
+
+      | 1 P Á C E D | 10.58 | 10.74 | 10.92 | 11.08 | 11.25 | 11.41 |
+
+      | 2 P Á C E D | 10.58 | 10.74 | 10.92 | 11.08 | 11.25 | 11.41 |
+
+      | 3 P Á C E D | 10.58 | 10.74 | 10.92 | 11.08 |'
+  - md_table: '|    | 0   | 1   | 2   | 3   |
+
+      |---:|:----|:----|:----|:----|
+
+      |  0 |     |     |     |     |
+
+      |  1 |     |     |     |     |
+
+      |  2 |     |     |     |     |
+
+      |  3 |     |     |     |     |
+
+      |  4 |     |     |     |     |
+
+      |  5 |     |     |     |     |
+
+      |  6 |     |     |     |     |
+
+      |  7 |     |     |     |     |
+
+      |  8 |     |     |     |     |
+
+      |  9 |     |     |     |     |
+
+      | 10 |     |     |     |     |
+
+      | 11 |     |     |     |     |'
+  - md_table: '| Researchers                                                      |
+      Precursors                                                                                                                                                                                                                                                                                                                                                                                                                                         |
+      Reaction conditions                                                                                            |
+
+      |------------------------------------------------------------------|----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|----------------------------------------------------------------------------------------------------------------|
+
+      | Li et al. [18] Hua et al. [19] Sun et al. [20] Jiang et al. [1a] | )&* GLYPH<c=16,font=/ArialMT>
+      LiNi 0.6 Co 0.2 Mn 0.2 GLYPH<c=11,font=/ArialMT>2+GLYPH<c=12,font=/ArialMT>
+      2 )&* GLYPH<c=16,font=/ArialMT> LiNi 0.8 Co 0.1 Mn 0.1 GLYPH<c=11,font=/ArialMT>2+GLYPH<c=12,font=/ArialMT>
+      2 )&* GLYPH<c=16,font=/ArialMT> LiNi 0.67 Co 0.15 Mn 0.18 GLYPH<c=11,font=/ArialMT>2+GLYPH<c=12,font=/ArialMT>
+      2 )&* GLYPH<c=16,font=/ArialMT> LiNi 0.8 Co 0.1 Mn 0.1 GLYPH<c=11,font=/ArialMT>2+GLYPH<c=12,font=/ArialMT>
+      2 | pH=11.5, [N]=1.67 mol L - 1 pH=11.5, [N]=0.67 mol L - 1 pH=11.0, [N]=not
+      mentioned pH=11.5, [N]=2.23 mol L - 1 |'
+  - md_table: '| Samples                                                              |   Ni
+      2+ |   Co 2+ |   Mn 2+ |
+
+      |----------------------------------------------------------------------|---------|---------|---------|
+
+      | HomoGLYPH<c=16,font=/ArialMT> precursor                              |  0.8002
+      |  0.0978 |  0.102  |
+
+      | )&* GLYPH<c=16,font=/ArialMT> precursorGLYPH<c=16,font=/ArialMT> I   |  0.7871
+      |  0.1056 |  0.1073 |
+
+      | )&* GLYPH<c=16,font=/ArialMT> precursorGLYPH<c=16,font=/ArialMT> II  |  0.7891
+      |  0.0966 |  0.1143 |
+
+      | )&* GLYPH<c=16,font=/ArialMT> precursorGLYPH<c=16,font=/ArialMT> III |  0.7861
+      |  0.1051 |  0.1088 |
+
+      | )&* GLYPH<c=16,font=/ArialMT> precursorGLYPH<c=16,font=/ArialMT> IV  |  0.798  |  0.0991
+      |  0.1029 |'
+  - md_table: '| NCM811                                                            |
+      Precursors                                                           | pH (GLYPH<c=16,font=/ArialMT>
+      GLYPH<c=12,font=/ArialMT>   | [N] (mol L - 1 GLYPH<c=12,font=/ArialMT>   |
+
+      |-------------------------------------------------------------------|----------------------------------------------------------------------|-----------------------------------------------------------|--------------------------------------------|
+
+      | HomoGLYPH<c=16,font=/ArialMT>NCM811                               | HomoGLYPH<c=16,font=/ArialMT>
+      precursor                              | 11.5                                                      |
+      0.8                                        |
+
+      | )&* GLYPH<c=16,font=/ArialMT> NCM811GLYPH<c=16,font=/ArialMT> I   | )&* GLYPH<c=16,font=/ArialMT>
+      precursorGLYPH<c=16,font=/ArialMT> I   | 11.5                                                      |
+      0.8                                        |
+
+      | )&* GLYPH<c=16,font=/ArialMT> NCM811GLYPH<c=16,font=/ArialMT> II  | )&* GLYPH<c=16,font=/ArialMT>
+      precursorGLYPH<c=16,font=/ArialMT> II  | 11.5                                                      |
+      0.86→0.28                                  |
+
+      | )&* GLYPH<c=16,font=/ArialMT> NCM811GLYPH<c=16,font=/ArialMT> III | )&* GLYPH<c=16,font=/ArialMT>
+      precursorGLYPH<c=16,font=/ArialMT> III | 11.68→10.42                                               |
+      0.8                                        |
+
+      | )&* GLYPH<c=16,font=/ArialMT> NCM811GLYPH<c=16,font=/ArialMT> IV  | )&* GLYPH<c=16,font=/ArialMT>
+      precursorGLYPH<c=16,font=/ArialMT> IV  | 11.68→10.42                                               |
+      0.86→0.28                                  |'
+  - md_table: '| Researchers       | conditions                  |
+
+      |-------------------|-----------------------------|
+
+      | Ma et al. [9a]    | pH= 11±0.05, [N]= moderate  |
+
+      | Li et al. [9b]    | pH= 11.2, [N]= 0.5mol L - 1 |
+
+      | Zheng et al. [21] | pH= 11.5, [N]= moderate     |'
+  - md_table: '|   | 1:1:1 | 4:2:4 | 5:2:3 | 6:2:2 | 7:1.5:1.5 | 8:1:1 |
+
+      |---|---|---|---|---|---|---|
+
+      | 1 P Á C E D | 10.58 | 10.74 | 10.92 | 11.08 | 11.25 | 11.41 |
+
+      | 2 P Á C E D | 10.58 | 10.74 | 10.92 | 11.08 | 11.25 | 11.41 |
+
+      | 3 P Á C E D | 10.58 | 10.74 | 10.92 | 11.08 |'
+  - md_table: '|    | 0   | 1   | 2   | 3   |
+
+      |---:|:----|:----|:----|:----|
+
+      |  0 |     |     |     |     |
+
+      |  1 |     |     |     |     |
+
+      |  2 |     |     |     |     |
+
+      |  3 |     |     |     |     |
+
+      |  4 |     |     |     |     |
+
+      |  5 |     |     |     |     |
+
+      |  6 |     |     |     |     |
+
+      |  7 |     |     |     |     |
+
+      |  8 |     |     |     |     |
+
+      |  9 |     |     |     |     |
+
+      | 10 |     |     |     |     |
+
+      | 11 |     |     |     |     |'
+- doi: 10.1002/adma.202003040
+  file: pdfs/Boosting Reaction Homogeneity in High_Energy Lithium_Ion Battery Cathode
+    Materials.pdf
+  tasks:
+  - type: doi
+    question: Укажите DOI статьи.
+    correct_answer: 10.1002/adma.202003040
+    answer: 10.1002/adma.202003040
+  - type: voltage
+    question: Voltage range (V)
+    correct_answer: 3.0-4.3
+    answer: 2.8-4.25
+  - type: voltage_min
+    question: Voltage min (V)
+    correct_answer: 3.0
+    answer: '2.8'
+  - type: voltage_max
+    question: Voltage max (V)
+    correct_answer: 4.3
+    answer: '4.25'
+  - type: capacity
+    question: First charge capacity (mAh/g)
+    correct_answer: 205.0
+    answer: 205
+  - type: coulombic_efficiency
+    question: First cycle Coulombic efficiency (%)
+    correct_answer: 91.0
+    answer: null
+  tables: []
+- doi: 10.1039/c8qm00326b
+  file: pdfs/A novel hierarchical precursor of densely integrated hydroxide nanoflakes
+    on oxide microspheres toward high-performance layered Ni-rich cathode for lithium
+    ion batteries.pdf
+  tasks:
+  - type: doi
+    question: Укажите DOI статьи.
+    correct_answer: 10.1039/c8qm00326b
+    answer: 10.1039/C8QM00326B
+  - type: voltage
+    question: Voltage range (V)
+    correct_answer: 2.8-4.3
+    answer: 2.8-4.3
+  - type: voltage_min
+    question: Voltage min (V)
+    correct_answer: 2.8
+    answer: '2.8'
+  - type: voltage_max
+    question: Voltage max (V)
+    correct_answer: 4.3
+    answer: '4.3'
+  - type: capacity
+    question: First charge capacity (mAh/g)
+    correct_answer: 201.0
+    answer: 201.35
+  - type: coulombic_efficiency
+    question: First cycle Coulombic efficiency (%)
+    correct_answer: 80.0
+    answer: 79.9
+  tables:
+  - md_table: '|    | (a)   | (b)   | (c)   | (d)   | (e)   | (f)   | (g)   | (h)   |
+
+      |---:|:------|:------|:------|:------|:------|:------|:------|:------|
+
+      |  0 |       |       |       |       |       |       |       |       |
+
+      |  1 |       |       |       |       |       |       |       |       |
+
+      |  2 |       |       |       |       |       |       |       |       |
+
+      |  3 |       |       |       |       |       |       |       |       |
+
+      |  4 |       |       |       |       |       |       |       |       |
+
+      |  5 |       |       |       |       |       |       |       |       |
+
+      |  6 |'
+- doi: 10.1016/j.nanoen.2018.09.066
+  file: pdfs/A new insight into continuous performance decay mechanism of Ni-rich
+    layered oxide cathode for high energy lithium ion batteries.pdf
+  tasks:
+  - type: doi
+    question: Укажите DOI статьи.
+    correct_answer: 10.1016/j.nanoen.2018.09.066
+    answer: 10.1016/j.nanoen.2018.09.066
+  - type: voltage
+    question: Voltage range (V)
+    correct_answer: 2.0-4.5
+    answer: 1.0-4.8
+  - type: voltage_min
+    question: Voltage min (V)
+    correct_answer: 2.0
+    answer: '1.0'
+  - type: voltage_max
+    question: Voltage max (V)
+    correct_answer: 4.5
+    answer: '4.8'
+  - type: capacity
+    question: First charge capacity (mAh/g)
+    correct_answer: 216.0
+    answer: 215.6
+  - type: coulombic_efficiency
+    question: First cycle Coulombic efficiency (%)
+    correct_answer: 88.0
+    answer: null
+  tables:
+  - md_table: '|   | Cycle number | Specific capacity (mAh g-1 ) |
+
+      |---:|:-------------|:-------------------------------|
+
+      |  0 | 0            | 221.02                        |
+
+      |  1 | 1            | 210.71                        |
+
+      |  2 | 2            | 207.04                        |
+
+      |  3 | 3            | 200.09                        |
+
+      |  4 | 4            | 197.01                        |
+
+      |  5 | 5            | 194.04                        |
+
+      |  6 | 6            | 191.07                        |
+
+      |  7 | 7            | 188.09                        |
+
+      |  8 | 8            | 185.12                        |'
+  - md_table: '|    | Accepted manuscript |
+
+      |---:|:---------------------|
+
+      |  0 | 1                    |'
+  - md_table: '|   | Cycle number | Specific capacity (mAh g-1 ) |
+
+      |---:|:-------------|:-------------------------------|
+
+      |  0 | 0            | 221.02                        |
+
+      |  1 | 1            | 210.71                        |
+
+      |  2 | 2            | 207.04                        |
+
+      |  3 | 3            | 200.09                        |
+
+      |  4 | 4            | 197.01                        |
+
+      |  5 | 5            | 194.04                        |
+
+      |  6 | 6            | 191.07                        |
+
+      |  7 | 7            | 188.09                        |
+
+      |  8 | 8            | 185.12                        |'
+  - md_table: '|    | Accepted manuscript |
+
+      |---:|:---------------------|
+
+      |  0 | 1                    |'
+- doi: 10.1016/j.jpowsour.2018.08.006
+  file: pdfs/Compositional core-shell design by nickel leaching on the surface of
+    Ni-rich cathode materials for advanced high-energy and safe rechargeable batteries.pdf
+  tasks:
+  - type: doi
+    question: Укажите DOI статьи.
+    correct_answer: 10.1016/j.jpowsour.2018.08.006
+    answer: 10.1016/j.jpowsour.2018.08.006
+  - type: voltage
+    question: Voltage range (V)
+    correct_answer: 2.7-4.3
+    answer: null
+  - type: voltage_min
+    question: Voltage min (V)
+    correct_answer: 2.7
+    answer: null
+  - type: voltage_max
+    question: Voltage max (V)
+    correct_answer: 4.3
+    answer: null
+  - type: capacity
+    question: First charge capacity (mAh/g)
+    correct_answer: 185.0
+    answer: null
+  - type: coulombic_efficiency
+    question: First cycle Coulombic efficiency (%)
+    correct_answer: 84.0
+    answer: null
+  tables:
+  - md_table: '| H 2 SO 4 (mol.%)   | H 2 SO 4 (mol.%)   |     0 |     5 |    15 |    25
+      |    30 |
+
+      |--------------------|--------------------|-------|-------|-------|-------|-------|
+
+      | ppm                | Ni                 | 568   | 469.2 | 351.8 | 201.7 |
+      159.3 |
+
+      |                    | Co                 |  68.4 |  61.2 |  51.2 |  36.6 |  34.7
+      |
+
+      |                    | Mn                 |  32.4 |  32.5 |  32.1 |  31.8 |  32.3
+      |'
+  - md_table: '| Samples       |   I (003) /I (104) | a-axis (Å)   | c-axis (Å)   |
+
+      |---------------|--------------------|--------------|--------------|
+
+      | Pristine LNCM |               1.03 | 2.855(1)     | 14.112(1)    |
+
+      | 5S-LNCM       |               1.04 | 2.855(1)     | 14.119(0)    |
+
+      | 25S-LNCM      |               1.11 | 2.856(5)     | 14.129(5)    |'
+- doi: 10.1002/aenm.201701682
+  file: pdfs/From Surface ZrO_sub_2__sub_ Coating to Bulk Zr Doping by High Temperature
+    Annealing of Nickel_Rich Lithiated Oxides and Their Enhanced Electrochemical Performance
+    in Lithium Ion Batteries.pdf
+  tasks:
+  - type: doi
+    question: Укажите DOI статьи.
+    correct_answer: 10.1002/aenm.201701682
+    answer: 10.1002/aenm.201701682
+  - type: voltage
+    question: Voltage range (V)
+    correct_answer: 2.8-4.3
+    answer: 2.8-4.3
+  - type: voltage_min
+    question: Voltage min (V)
+    correct_answer: 2.8
+    answer: '2.8'
+  - type: voltage_max
+    question: Voltage max (V)
+    correct_answer: 4.3
+    answer: '4.3'
+  - type: capacity
+    question: First charge capacity (mAh/g)
+    correct_answer: 180.0
+    answer: null
+  - type: coulombic_efficiency
+    question: First cycle Coulombic efficiency (%)
+    correct_answer: 95.0
+    answer: null
+  tables:
+  - md_table: '|    | 0                                                                 |
+      1                                                                 | 2                                                                 |
+      3                                                                 | 4                                                                 |
+
+      |---:|:------------------------------------------------------------------|:------------------------------------------------------------------|:------------------------------------------------------------------|:------------------------------------------------------------------|:------------------------------------------------------------------|
+
+      |  0 | a)                                                                | Measured
+      at 30°C                                                 | b)                                                                |
+      Measured at 30°C                                                 |                                                                   |
+
+      |  1 |                                                                   | after
+      2 cycles at C/10 (30 °C)                                  | after 2 cycles at
+      C/10 (30 °C)                                  | after 2 cycles at C/10 (30 °C)                                  |
+      after 2 cycles at C/10 (30 °C)                                  |
+
+      |  2 |                                                                   | 80                                                                 |
+      50 cycles at 30 °C                                                | 50 cycles
+      at 30 °C'
+  - md_table: '|    | 0                                                                 |
+      1                                                                 | 2                                                                 |
+      3                                                                 | 4                                                                 |
+
+      |---:|:------------------------------------------------------------------|:------------------------------------------------------------------|:------------------------------------------------------------------|:------------------------------------------------------------------|:------------------------------------------------------------------|
+
+      |  0 | a)                                                                | Measured
+      at 30°C                                                 | b)                                                                |
+      Measured at 30°C                                                 |                                                                   |
+
+      |  1 |                                                                   | after
+      2 cycles at C/10 (30 °C)                                  | after 2 cycles at
+      C/10 (30 °C)                                  | after 2 cycles at C/10 (30 °C)                                  |
+      after 2 cycles at C/10 (30 °C)                                  |
+
+      |  2 |                                                                   | 80                                                                 |
+      50 cycles at 30 °C                                                | 50 cycles
+      at 30 °C'
+- doi: 10.1021/acsenergylett.8b02302
+  file: pdfs/Structural and Electrochemical Aspects of LiNi_sub_0.8__sub_Co_sub_0.1__sub_Mn_sub_0.1__sub_O_sub_2__sub_
+    Cathode Materials Doped by Various Cations.pdf
+  tasks:
+  - type: doi
+    question: Укажите DOI статьи.
+    correct_answer: 10.1021/acsenergylett.8b02302
+    answer: 10.1021/acsenergylett.8b02302
+  - type: voltage
+    question: Voltage range (V)
+    correct_answer: 2.8-4.3
+    answer: 3.7-4.2
+  - type: voltage_min
+    question: Voltage min (V)
+    correct_answer: 2.8
+    answer: '3.7'
+  - type: voltage_max
+    question: Voltage max (V)
+    correct_answer: 4.3
+    answer: '4.2'
+  - type: capacity
+    question: First charge capacity (mAh/g)
+    correct_answer: 194.0
+    answer: 212
+  - type: coulombic_efficiency
+    question: First cycle Coulombic efficiency (%)
+    correct_answer: null
+    answer: 94.22
+  tables:
+  - md_table: '|   | x | y |
+
+      |---:|:---|:---|
+
+      | 0 | 225 | 212 |
+
+      | 1 | 215 | 206 |
+
+      | 2 | 205 | 195 |
+
+      | 3 | 195 | 185 |
+
+      | 4 | 185 | 175 |
+
+      | 5 | 175 | 165 |
+
+      | 6 | 165 | 155 |
+
+      | 7 | 155 | 145 |
+
+      | 8 | 145 | 135 |
+
+      | 9 | 135 | 125 |
+
+      | 10 | 125 | 115 |
+
+      | 11 | 115 | 105 |
+
+      | 1'
+  - md_table: '|    | 0                 |
+
+      |---:|:------------------|
+
+      |  0 | 250              |
+
+      |  1 | NCM811           |
+
+      |  2 | NCM811 + Al      |
+
+      |  3 | NCM811 + Ti      |
+
+      |  4 | NCM811 + Mg      |
+
+      |  5 | NCM811 + Si      |
+
+      |  6 | NCM811 + Zr      |
+
+      |  7 | NCM811 + Ta      |'
+  - md_table: '|   | 3.7 | 3.8 | 3.9 | 4.0 | 4.1 | 4.2 |
+
+      |---|---|---|---|---|---|---|
+
+      | NCM811 + Si | 250.0 | 208.0 | 216.0 | 210.0 | 232.0 | 275.0 |
+
+      | NCM811 + Ti | 296.0 | 185.0 | 160.0 | 158.0 | 185.0 | 258.0 |
+
+      | NCM811 | 250.0 | 189.0 | 184.0 | 165.0 | 191.0 | 262.0 |
+
+      | NCM811 +'
+- doi: 10.1016/j.jallcom.2020.154571
+  file: pdfs/Cellulose nanofiber assisted hydrothermal synthesis of Ni-rich cathode
+    materials with high binding particles for lithium-ion batteries.pdf
+  tasks:
+  - type: doi
+    question: Укажите DOI статьи.
+    correct_answer: 10.1016/j.jallcom.2020.154571
+    answer: 10.1016/j.jallcom.2020.154571
+  - type: voltage
+    question: Voltage range (V)
+    correct_answer: 2.7-4.5
+    answer: 2.7-4.5
+  - type: voltage_min
+    question: Voltage min (V)
+    correct_answer: 2.7
+    answer: '2.7'
+  - type: voltage_max
+    question: Voltage max (V)
+    correct_answer: 4.5
+    answer: '4.5'
+  - type: capacity
+    question: First charge capacity (mAh/g)
+    correct_answer: 198.0
+    answer: 202.3
+  - type: coulombic_efficiency
+    question: First cycle Coulombic efficiency (%)
+    correct_answer: 72.0
+    answer: 98.0
+  tables: []
+- doi: 10.1016/j.jechem.2017.11.025
+  file: pdfs/Spray pyrolysis synthesis of nickel-rich layered cathodes LiNi 1_2 x
+    Co x Mn x O 2 _ x ___0.075_ 0.05_ 0.025_ for lithium-ion batteries.pdf
+  tasks:
+  - type: doi
+    question: Укажите DOI статьи.
+    correct_answer: 10.1016/j.jechem.2017.11.025
+    answer: 10.1016/j.jechem.2017.11.025
+  - type: voltage
+    question: Voltage range (V)
+    correct_answer: 2.8-4.3
+    answer: null
+  - type: voltage_min
+    question: Voltage min (V)
+    correct_answer: 2.8
+    answer: null
+  - type: voltage_max
+    question: Voltage max (V)
+    correct_answer: 4.3
+    answer: null
+  - type: capacity
+    question: First charge capacity (mAh/g)
+    correct_answer: 193.0
+    answer: null
+  - type: coulombic_efficiency
+    question: First cycle Coulombic efficiency (%)
+    correct_answer: 97.0
+    answer: null
+  tables: []
+- doi: 10.1016/j.jpowsour.2016.12.095
+  file: pdfs/A short process for the efficient utilization of transition-metal chlorides
+    in lithium-ion batteries_ A case of Ni0.8Co0.1Mn0.1O1.1 and LiNi0.8Co0.1Mn0.1O2.pdf
+  tasks:
+  - type: doi
+    question: Укажите DOI статьи.
+    correct_answer: 10.1016/j.jpowsour.2016.12.095
+    answer: 10.1016/j.jpowsour.2016.12.095
+  - type: voltage
+    question: Voltage range (V)
+    correct_answer: 2.8-4.3
+    answer: 2.8-4.3
+  - type: voltage_min
+    question: Voltage min (V)
+    correct_answer: 2.8
+    answer: '2.8'
+  - type: voltage_max
+    question: Voltage max (V)
+    correct_answer: 4.3
+    answer: '4.3'
+  - type: capacity
+    question: First charge capacity (mAh/g)
+    correct_answer: 205.0
+    answer: 205
+  - type: coulombic_efficiency
+    question: First cycle Coulombic efficiency (%)
+    correct_answer: 81.0
+    answer: 81.1
+  tables:
+  - md_table: '| Preparation method   | Precursor Li:Ni:Co:Mn   | Products Li:Ni:Co:Mn   |
+
+      |----------------------|-------------------------|------------------------|
+
+      | Method one           | 0.00:0.79:0.10:0.10     | 1.00:0.79:0.10:0.10    |
+
+      | Method two           | 0.43:0.79:0.11:0.10     | 0.17:0.79:0.11:0.10    |'
+- doi: 10.1016/j.jpowsour.2005.11.083
+  file: pdfs/Synthesis and electrochemical properties of Li_Ni0.8Co0.1Mn0.1_O2 and
+    Li_Ni0.8Co0.2_O2 via co-precipitation.pdf
+  tasks:
+  - type: doi
+    question: Укажите DOI статьи.
+    correct_answer: 10.1016/j.jpowsour.2005.11.083
+    answer: null
+  - type: voltage
+    question: Voltage range (V)
+    correct_answer: 3.0-4.3
+    answer: 3.0-4.3
+  - type: voltage_min
+    question: Voltage min (V)
+    correct_answer: 3.0
+    answer: '3.0'
+  - type: voltage_max
+    question: Voltage max (V)
+    correct_answer: 4.3
+    answer: '4.3'
+  - type: capacity
+    question: First charge capacity (mAh/g)
+    correct_answer: 198.0
+    answer: 198
+  - type: coulombic_efficiency
+    question: First cycle Coulombic efficiency (%)
+    correct_answer: 86.0
+    answer: null
+  tables:
+  - md_table: '|                               |   a ( ˚ A) |   c ( ˚ A) |
+
+      |-------------------------------|------------|------------|
+
+      | [Ni 0.8 Co 0.1 Mn 0.1 ](OH) 2 |     3.1322 |     4.6544 |
+
+      | [Ni 0.8 Co 0.2 ](OH) 2        |     3.1298 |     4.6434 |'
+  - md_table: '|                              |   a ( ˚ A) |   c ( ˚ A) |   c / a
+      |   Volume |
+
+      |------------------------------|------------|------------|---------|----------|
+
+      | Li[Ni 0.8 Co 0.1 Mn 0.1 ]O 2 |     2.8687 |    14.2531 |  4.9685 |   101.58
+      |
+
+      | Li[Ni 0.8 Co 0.2 ]O 2        |     2.8658 |    14.2482 |  4.9718 |   101.34
+      |'
+  - md_table: '| 2cycle | 30cycle |
+
+      | --- | --- |
+
+      | 3.0 | 0.0 |
+
+      | 3.3 | 0.0 |
+
+      | 3.6 | 0.0 |
+
+      | 3.9 | 0.0 |
+
+      | 4.2 | 0.0 |
+
+      | 3.0 | 0.0 |
+
+      | 3.3 | 0.0 |
+
+      | 3.6 | 0.0 |
+
+      | 3.9 | 0.0 |
+
+      | 4.2 | 0.0 |
+
+      | 3.0 | 0.0 |
+
+      | 3.3 | 0.0 |
+
+      | 3.6 | 0.0 |
+
+      | 3.9 | 0.0 |
+
+      | 4.2 | 0.0 |'
+  - md_table: '| 2cycle | 30cycle |
+
+      | --- | --- |
+
+      | 3.0 | 0.0 |
+
+      | 3.3 | 0.0 |
+
+      | 3.6 | 0.0 |
+
+      | 3.9 | 0.0 |
+
+      | 4.2 | 0.0 |
+
+      | 3.0 | 0.0 |
+
+      | 3.3 | 0.0 |
+
+      | 3.6 | 0.0 |
+
+      | 3.9 | 0.0 |
+
+      | 4.2 | 0.0 |
+
+      | 3.0 | 0.0 |
+
+      | 3.3 | 0.0 |
+
+      | 3.6 | 0.0 |
+
+      | 3.9 | 0.0 |
+
+      | 4.2 | 0.0 |'
+- doi: 10.1016/s1003-6326(10)60056-8
+  file: pdfs/Synthesis of LiNi0.8Co0.1Mn0.1O2 cathode material by chloride co-precipitation
+    method.pdf
+  tasks:
+  - type: doi
+    question: Укажите DOI статьи.
+    correct_answer: 10.1016/s1003-6326(10)60056-8
+    answer: null
+  - type: voltage
+    question: Voltage range (V)
+    correct_answer: 2.7-4.3
+    answer: 2.7-4.3
+  - type: voltage_min
+    question: Voltage min (V)
+    correct_answer: 2.7
+    answer: '2.7'
+  - type: voltage_max
+    question: Voltage max (V)
+    correct_answer: 4.3
+    answer: '4.3'
+  - type: capacity
+    question: First charge capacity (mAh/g)
+    correct_answer: 184.0
+    answer: 184
+  - type: coulombic_efficiency
+    question: First cycle Coulombic efficiency (%)
+    correct_answer: null
+    answer: null
+  tables:
+  - md_table: '|   | Mass fraction/% | Heat flow/kJ/V |
+
+      |---|---|---|
+
+      | 100 | 94.0 | 9.8 |
+
+      | 110 | 92.0 | 9.6 |
+
+      | 120 | 90.0 | 9.4 |
+
+      | 130 | 88.0 | 9.2 |
+
+      | 140 | 86.0 | 9.0 |
+
+      | 150 | 84.0 | 8.8 |
+
+      | 160 | 82.0 | 8.6 |
+
+      | 170 | 80.0 | 8.4 |
+
+      | 180 | 78.0 | 8.2 |
+
+      | 190 | 76.0 | 8.0 |'
+  - md_table: '|   | Observed | Calculated | Difference | Bragg peak position |
+
+      |---|---|---|---|---|
+
+      | 10 | 1.000000 | 0.999999 | 0.000001 | 10.000000 |
+
+      | 20 | 1.000000 | 0.999999 | 0.000001 | 20.000000 |
+
+      | 30 | 1.000000 | 0.999999 | 0.000001 | 30.000000 |
+
+      | 40 | 1.000000 | 0.999999 | 0.000001 |'
+  - md_table: '| Atom   | Site   |   x |   y | z             | Occupancy   |
+
+      |--------|--------|-----|-----|---------------|-------------|
+
+      | Li 1   | 3b     |   0 |   0 | 1/2           | 0.945 (3)   |
+
+      | Ni 2   | 3b     |   0 |   0 | 1/2           | 0.055 (3)   |
+
+      | Ni 1   | 3a     |   0 |   0 | 0             | 0.749 (3)   |
+
+      | Co 1   | 3a     |   0 |   0 | 0             | 0.102 (3)   |
+
+      | Mn 1   | 3a     |   0 |   0 | 0             | 0.098 (3)   |
+
+      | O      | 6c     |   0 |   0 | 0.259 22 (11) | 2.000       |'
+  - md_table: '|   | Cycle number | 103% | 105% | 107% |
+
+      |---:|:--------------|------:|------:|------:|
+
+      |  0 | 0.0000000000 | 184.7 | 184.7 | 173.3 |
+
+      |  1 | 1.0000000000 | 179.7 | 179.7 | 169.7 |
+
+      |  2 | 2.0000000000 | 174.7 | 174.7 | 164.7 |
+
+      |  3 | 3.0000000000 | 169.7 | 169.7 | 163.3 |'
+  - md_table: '|   | Mass fraction/% | Heat flow/kJ/V |
+
+      |---|---|---|
+
+      | 100 | 94.0 | 9.8 |
+
+      | 110 | 92.0 | 9.6 |
+
+      | 120 | 90.0 | 9.4 |
+
+      | 130 | 88.0 | 9.2 |
+
+      | 140 | 86.0 | 9.0 |
+
+      | 150 | 84.0 | 8.8 |
+
+      | 160 | 82.0 | 8.6 |
+
+      | 170 | 80.0 | 8.4 |
+
+      | 180 | 78.0 | 8.2 |
+
+      | 190 | 76.0 | 8.0 |'
+  - md_table: '|   | Observed | Calculated | Difference | Bragg peak position |
+
+      |---|---|---|---|---|
+
+      | 10 | 1.000000 | 0.999999 | 0.000001 | 10.000000 |
+
+      | 20 | 1.000000 | 0.999999 | 0.000001 | 20.000000 |
+
+      | 30 | 1.000000 | 0.999999 | 0.000001 | 30.000000 |
+
+      | 40 | 1.000000 | 0.999999 | 0.000001 |'
+  - md_table: '|   | Cycle number | 103% | 105% | 107% |
+
+      |---:|:--------------|------:|------:|------:|
+
+      |  0 | 0.0000000000 | 184.7 | 184.7 | 173.3 |
+
+      |  1 | 1.0000000000 | 179.7 | 179.7 | 169.7 |
+
+      |  2 | 2.0000000000 | 174.7 | 174.7 | 164.7 |
+
+      |  3 | 3.0000000000 | 169.7 | 169.7 | 163.3 |'
+- doi: 10.1016/j.ceramint.2015.08.159
+  file: pdfs/Enhanced electrochemical performance of LiNi0.8Co0.1Mn0.1O2 cathode materials
+    obtained by atomization co-precipitation method.pdf
+  tasks:
+  - type: doi
+    question: Укажите DOI статьи.
+    correct_answer: 10.1016/j.ceramint.2015.08.159
+    answer: 10.1016/j.ceramint.2015.08.159
+  - type: voltage
+    question: Voltage range (V)
+    correct_answer: 2.7-4.3
+    answer: 2.8-4.3
+  - type: voltage_min
+    question: Voltage min (V)
+    correct_answer: 2.7
+    answer: '2.8'
+  - type: voltage_max
+    question: Voltage max (V)
+    correct_answer: 4.3
+    answer: '4.3'
+  - type: capacity
+    question: First charge capacity (mAh/g)
+    correct_answer: 191.0
+    answer: 191.2
+  - type: coulombic_efficiency
+    question: First cycle Coulombic efficiency (%)
+    correct_answer: 87.0
+    answer: null
+  tables:
+  - md_table: '|    | (a)   | (b)   | (c)   | (d)   | (e)   |
+
+      |---:|:------|:------|:------|:------|:------|
+
+      |  0 |       |       |       |       |       |
+
+      |  1 |       |       |       |       |       |
+
+      |  2 |       |       |       |       |       |
+
+      |  3 |       |       |       |       |       |'
+  - md_table: '| 2nd | 3rd | 1st |
+
+      |---|---|---|
+
+      | 3.694V | 3.884V | 3.694V |
+
+      | 3.694V | 3.884V | 3.694V |
+
+      | 3.694V | 3.884V | 3.694V |
+
+      | 3.694V | 3.884V | 3.694V |
+
+      | 3.694V | 3.884V | 3.694V |
+
+      | 3.694V | 3.884V | 3.694V |
+
+      | 3.694V | 3.884V | 3.694V |'
+  - md_table: '| Atom   | Site                 | x                    | y                    |
+      z                    | Site occupancy       |
+
+      |--------|----------------------|----------------------|----------------------|----------------------|----------------------|
+
+      |        |                      |                      |                      |                      |
+      AC-NCM               |
+
+      | Li1    | 3a                   | 0                    | 0                    |
+      0                    | 0.9564               |
+
+      | Ni1    | 3a                   | 0                    | 0                    |
+      0                    | 0.0436               |
+
+      | Li2    | 3b                   | 0                    | 0                    |
+      0.5                  | 0.0436               |
+
+      | Ni2    | 3b                   | 0                    | 0                    |
+      0.5                  | 0.7564               |
+
+      | Co     | 3b                   | 0                    | 0                    |
+      0.5                  | 0.1                  |
+
+      | Mn     | 3b                   | 0                    | 0                    |
+      0.5                  | 0.1                  |
+
+      | O      | 6c                   | 0                    | 0                    |
+      0.2417               | 1                    |
+
+      |        | a 2.8701             | a 2.8701             | a 2.8701             |
+      a 2.8701             | a 2.8701             |
+
+      |        | c 14.2021            | c 14.2021            | c 14.2021            |
+      c 14.2021            | c 14.2021            |
+
+      |        | c/a 4.9483           | c/a 4.9483           | c/a 4.9483           |
+      c/a 4.9483           | c/a 4.9483           |
+
+      |        | I(003)/I(104) 2.0243 | I(003)/I(104) 2.0243 | I(003)/I(104) 2.0243
+      | I(003)/I(104) 2.0243 | I(003)/I(104) 2.0243 |
+
+      |        | R p 0.021            | R p 0.021            | R p 0.021            |
+      R p 0.021            | R p 0.021            |
+
+      |        | R wp 0.0274          | R wp 0.0274          | R wp 0.0274          |
+      R wp 0.0274          | R wp 0.0274          |'
+  - md_table: '| sample   | Cycle times   |   Re( Ω ) |   Rsf( Ω ) |   Rct( Ω ) |
+
+      |----------|---------------|-----------|------------|------------|
+
+      | AC-NCM   | 1st           |     2.536 |      52.13 |      107.3 |
+
+      |          | 10th          |     3.291 |      56.06 |      176.1 |
+
+      |          | 50th          |     3.294 |      65.96 |      187.9 |
+
+      |          | 100th         |     3.298 |      99.95 |      315.2 |'
+  - md_table: '|    | (a)   | (b)   | (c)   | (d)   | (e)   |
+
+      |---:|:------|:------|:------|:------|:------|
+
+      |  0 |       |       |       |       |       |
+
+      |  1 |       |       |       |       |       |
+
+      |  2 |       |       |       |       |       |
+
+      |  3 |       |       |       |       |       |'
+  - md_table: '| 2nd | 3rd | 1st |
+
+      |---|---|---|
+
+      | 3.694V | 3.884V | 3.694V |
+
+      | 3.694V | 3.884V | 3.694V |
+
+      | 3.694V | 3.884V | 3.694V |
+
+      | 3.694V | 3.884V | 3.694V |
+
+      | 3.694V | 3.884V | 3.694V |
+
+      | 3.694V | 3.884V | 3.694V |
+
+      | 3.694V | 3.884V | 3.694V |'
+- doi: 10.1016/j.electacta.2016.07.040
+  file: pdfs/Synthesis and electrochemical properties of LiNi0.8CoxMn0.2-xO2 positive-electrode
+    material for lithium-ion batteries.pdf
+  tasks:
+  - type: doi
+    question: Укажите DOI статьи.
+    correct_answer: 10.1016/j.electacta.2016.07.040
+    answer: 10.1016/j.electacta.2016.07.040
+  - type: voltage
+    question: Voltage range (V)
+    correct_answer: 2.75-4.3
+    answer: 2.5-4.6
+  - type: voltage_min
+    question: Voltage min (V)
+    correct_answer: 2.75
+    answer: '2.5'
+  - type: voltage_max
+    question: Voltage max (V)
+    correct_answer: 4.3
+    answer: '4.6'
+  - type: capacity
+    question: First charge capacity (mAh/g)
+    correct_answer: 185.0
+    answer: null
+  - type: coulombic_efficiency
+    question: First cycle Coulombic efficiency (%)
+    correct_answer: 84.0
+    answer: null
+  tables:
+  - md_table: '| Samples   |   a/(Å) |   c/(Å) |   Volume/(Å 3 ) |   I (003) /I (104)
+      |   tap density/g·cm -3 |
+
+      |-----------|---------|---------|-----------------|--------------------|-----------------------|
+
+      | x=0       | 2.87381 | 14.214  |          101.66 |             1.7485 |                 2.142
+      |
+
+      | x=0.05    | 2.87185 | 14.214  |          101.52 |             1.7716 |                 2.238
+      |
+
+      | x=0.10    | 2.8695  | 14.2068 |          101.31 |             1.862  |                 2.326
+      |
+
+      | x=0.15    | 2.86648 | 14.1799 |          100.9  |             1.9017 |                 2.433
+      |'
+  - md_table: '| 2.6 | 2.8 | 3.0 | 3.2 | 3.4 | 3.6 | 3.8 | 4.0 | 4.2 | 4.4 | 4.6 |
+
+      |---|---|---|---|---|---|---|---|---|---|---|
+
+      | x=0 | 0.000000 | 0.000000 | 0.000000 | 0.000000 | 0.000000 | 0.000000 | 0.000000
+      | 0.000000 | 0.000000 | 0.000000 |
+
+      | x=0.05 | 0.000000 | 0.000000 | 0'
+  - md_table: '|     | x=0 | x=0.05 | x=0.1 | x=0.15 |
+
+      |---|---|---|---|---|
+
+      | [unnamed category #0] | 179.7 | 180.3 | 182.7 | 185.7 |
+
+      | [unnamed category #1] | 170.3 | 170.7 | 172.7 | 173.7 |
+
+      | [unnamed category #2] | 167.7 | 168.7 | 169.7 | 170.7 |
+
+      | [unnamed category #3] | 167.7 | 168.7 | 169.7 | 170.7 |
+
+      | [unnamed category #4] | 167.7 | 168.'
+  - md_table: '|     | 0.2C | 0.5C | 1C | 2C | 3C | 4C | 5C |
+
+      |---|---|---|---|---|---|---|---|
+
+      | x=0 | 178.0 | 171.0 | 164.0 | 157.0 | 150.0 | 143.0 | 136.0 |
+
+      | x=0.05 | 180.0 | 173.0 | 166.0 | 160.0 | 153.0 | 146.0 | 139.0 |
+
+      | x=0.1 | 185.0 | 178.0 | 171.0 | 164.0 | 157.0 | 150'
+  - md_table: '|    | (a) (b) (c)   | 100 nm 100 nm 100 nm   | 4.71Å {003} 4.72Å {003}
+      4.77Å {003}   |
+
+      |---:|:---------------|:-------------------------|:------------------------------------------|
+
+      |  0 |                |                          |                                           |
+
+      |  1 |                |                          |                                           |
+
+      |  2 |                |                          |                                           |'
+  - md_table: '| 2.6 | 2.8 | 3.0 | 3.2 | 3.4 | 3.6 | 3.8 | 4.0 | 4.2 | 4.4 | 4.6 |
+
+      |---|---|---|---|---|---|---|---|---|---|---|
+
+      | x=0 | 0.000000 | 0.000000 | 0.000000 | 0.000000 | 0.000000 | 0.000000 | 0.000000
+      | 0.000000 | 0.000000 | 0.000000 |
+
+      | x=0.05 | 0.000000 | 0.000000 | 0'
+  - md_table: '|     | x=0 | x=0.05 | x=0.1 | x=0.15 |
+
+      |---|---|---|---|---|
+
+      | [unnamed category #0] | 179.7 | 180.3 | 182.7 | 185.7 |
+
+      | [unnamed category #1] | 170.3 | 170.7 | 172.7 | 173.7 |
+
+      | [unnamed category #2] | 167.7 | 168.7 | 169.7 | 170.7 |
+
+      | [unnamed category #3] | 167.7 | 168.7 | 169.7 | 170.7 |
+
+      | [unnamed category #4] | 167.7 | 168.'
+  - md_table: '|     | 0.2C | 0.5C | 1C | 2C | 3C | 4C | 5C |
+
+      |---|---|---|---|---|---|---|---|
+
+      | x=0 | 178.0 | 171.0 | 164.0 | 157.0 | 150.0 | 143.0 | 136.0 |
+
+      | x=0.05 | 180.0 | 173.0 | 166.0 | 160.0 | 153.0 | 146.0 | 139.0 |
+
+      | x=0.1 | 185.0 | 178.0 | 171.0 | 164.0 | 157.0 | 150'
+  - md_table: '|    | (a) (b) (c)   | 100 nm 100 nm 100 nm   | 4.71Å {003} 4.72Å {003}
+      4.77Å {003}   |
+
+      |---:|:---------------|:-------------------------|:------------------------------------------|
+
+      |  0 |                |                          |                                           |
+
+      |  1 |                |                          |                                           |
+
+      |  2 |                |                          |                                           |'
+- doi: 10.1021/acsami.9b14729
+  file: pdfs/Targeted Surface Doping with Reversible Local Environment Improves Oxygen
+    Stability at the Electrochemical Interfaces of Nickel-Rich Cathode Materials.pdf
+  tasks:
+  - type: doi
+    question: Укажите DOI статьи.
+    correct_answer: 10.1021/acsami.9b14729
+    answer: 10.1021/acsami.9b14729
+  - type: voltage
+    question: Voltage range (V)
+    correct_answer: 2.5-4.5
+    answer: 2.5-4.5
+  - type: voltage_min
+    question: Voltage min (V)
+    correct_answer: 2.5
+    answer: '2.5'
+  - type: voltage_max
+    question: Voltage max (V)
+    correct_answer: 4.5
+    answer: '4.5'
+  - type: capacity
+    question: First charge capacity (mAh/g)
+    correct_answer: 208.0
+    answer: null
+  - type: coulombic_efficiency
+    question: First cycle Coulombic efficiency (%)
+    correct_answer: 86.0
+    answer: null
+  tables: []
