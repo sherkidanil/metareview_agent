@@ -37,7 +37,7 @@ CSV_COLUMNS = [
     "Article title",
     "DOI",
     "Voltage range (V)",
-    "First charge capacity (mAh/g)",
+    "First discharge capacity (mAh/g)",
     "Initial Coulombic Efficiency (%)",
 ]
 
@@ -57,7 +57,7 @@ Return STRICT JSON (UTF-8, no prose), keys in EXACT order:
   "article_title": string|null,
   "doi": string|null,
   "voltage_range_v": string|null,                    // "lower-upper", e.g. "2.8-4.3"
-  "first_charge_capacity_mAh_g": number|null,        // first-cycle charge capacity, mAh/g
+  "first_discharge_capacity_mAh_g": number|null,        // first-cycle discharge capacity, mAh/g
   "initial_coulombic_efficiency_pct": number|null,   // ICE (%). If not given but both first charge and first discharge are present, compute ICE = (discharge/charge)*100, round to 2 decimals
   "relevance": "nmc811" | "not_nmc811"
 }
@@ -191,7 +191,7 @@ def merge_records(recs: List[Dict], full_text: str, title_hint: str) -> Dict:
         "article_title",
         "doi",
         "voltage_range_v",
-        "first_charge_capacity_mAh_g",
+        "first_discharge_capacity_mAh_g",
         "initial_coulombic_efficiency_pct",
         "relevance",
     ]
@@ -267,7 +267,7 @@ def to_csv_row(rec: Dict, filename: str) -> Dict[str, Optional[str]]:
         "Article title": rec.get("article_title"),
         "DOI": rec.get("doi"),
         "Voltage range (V)": rec.get("voltage_range_v"),
-        "First charge capacity (mAh/g)": rec.get("first_charge_capacity_mAh_g"),
+        "First discharge capacity (mAh/g)": rec.get("first_discharge_capacity_mAh_g"),
         "Initial Coulombic Efficiency (%)": rec.get("initial_coulombic_efficiency_pct"),
     }
 
