@@ -274,6 +274,9 @@ def to_float_maybe(val: Optional[str]) -> Optional[float]:
     s = str(val).strip()
     if not s:
         return None
+    # Drop percent sign if present (e.g., "96%")
+    if s.endswith("%"):
+        s = s[:-1].strip()
     # Replace comma decimal separator if present
     s = s.replace(",", ".")
     try:
@@ -283,7 +286,8 @@ def to_float_maybe(val: Optional[str]) -> Optional[float]:
 
 
 def build_item(doi: str, pdf_filename: str, row: Dict[str, str], 
-               vmin_col: Optional[str], vmax_col: Optional[str], capacity_col: Optional[str]) -> Dict:
+               vmin_col: Optional[str], vmax_col: Optional[str], capacity_col: Optional[str],
+               ce_col: Optional[str]) -> Dict:
     vmin_value = row.get(vmin_col) if vmin_col else None
     vmax_value = row.get(vmax_col) if vmax_col else None
     # build combined range if both present
@@ -293,6 +297,9 @@ def build_item(doi: str, pdf_filename: str, row: Dict[str, str],
 
     capacity_value = row.get(capacity_col) if capacity_col else None
     capacity_num = to_float_maybe(capacity_value)
+
+    ce_value = row.get(ce_col) if ce_col else None
+    ce_num = to_float_maybe(ce_value)
 
     tasks = [
         {
@@ -312,6 +319,12 @@ def build_item(doi: str, pdf_filename: str, row: Dict[str, str],
         "correct_answer": capacity_num,
     })
 
+    tasks.append({
+        "type": "coulombic_efficiency",
+        "question": "First cycle Coulombic efficiency (%)",
+        "correct_answer": ce_num,
+    })
+
     return {
         "doi": doi,
         "file": pdf_filename,
@@ -319,7 +332,7 @@ def build_item(doi: str, pdf_filename: str, row: Dict[str, str],
     }
 
 
-def resolve_answer_columns(headers: List[str]) -> Tuple[Optional[str], Optional[str], Optional[str]]:
+def resolve_answer_columns(headers: List[str]) -> Tuple[Optional[str], Optional[str], Optional[str], Optional[str]]:
     # Prefer explicit min/max voltage columns from provided schema
     vmin_candidates = [
         "first_cycle_voltage_min_v",
@@ -336,10 +349,16 @@ def resolve_answer_columns(headers: List[str]) -> Tuple[Optional[str], Optional[
         "first_charge_capacity_mAh_g",
         "first_cycle_discharge_capacity_mah_g",
     ]
+    ce_candidates = [
+        "first_cycle_initial_coulombic_efficiency_pct",
+        "First cycle initial Coulombic efficiency (%)",
+        "first_cycle_coulombic_efficiency_%",
+    ]
 
     vmin_col = next((h for h in vmin_candidates if h in headers), None)
     vmax_col = next((h for h in vmax_candidates if h in headers), None)
     capacity_col = next((h for h in capacity_candidates if h in headers), None)
+    ce_col = next((h for h in ce_candidates if h in headers), None)
 
     # Heuristic fallbacks
     if vmin_col is None:
@@ -360,8 +379,14 @@ def resolve_answer_columns(headers: List[str]) -> Tuple[Optional[str], Optional[
             if "capacity" in hs and ("discharge" in hs or "charge" in hs):
                 capacity_col = h
                 break
+    if ce_col is None:
+        for h in headers:
+            hs = h.lower()
+            if ("coulombic" in hs and "efficiency" in hs) or hs.endswith("_coulombic_efficiency_pct"):
+                ce_col = h
+                break
 
-    return vmin_col, vmax_col, capacity_col
+    return vmin_col, vmax_col, capacity_col, ce_col
 
 
 def write_yaml(items: List[Dict], out_path: Path) -> None:
@@ -395,6 +420,21 @@ def write_yaml(items: List[Dict], out_path: Path) -> None:
     out_path.parent.mkdir(parents=True, exist_ok=True)
     with out_path.open("w", encoding="utf-8") as fh:
         fh.write("\n".join(lines) + "\n")
+
+
+def read_yaml_items(in_path: Path) -> List[Dict]:
+    # Best-effort YAML loader; returns [] if unreadable or not found
+    try:
+        import yaml  # type: ignore
+        if not in_path.exists():
+            return []
+        with in_path.open("r", encoding="utf-8") as fh:
+            data = yaml.safe_load(fh)
+            if isinstance(data, list):
+                return [dict(x) for x in data if isinstance(x, dict)]
+    except Exception:
+        return []
+    return []
 
 
 def main():
@@ -439,7 +479,7 @@ def main():
         eprint(f"CSV must contain column '{doi_col}'. Found: {headers}")
         sys.exit(1)
 
-    vmin_col, vmax_col, ccol = resolve_answer_columns(headers)
+    vmin_col, vmax_col, ccol, ce_col = resolve_answer_columns(headers)
 
     doi_counts = count_doi_normalized(rows, doi_col)
 
@@ -457,6 +497,47 @@ def main():
     logging.info(
         f"Candidates after filtering: {len(selected)}; unique_only={args.unique}; target size={args.size}"
     )
+
+    # If output YAML already has enough items, skip downloads and just refresh tasks from CSV
+    existing_items = read_yaml_items(output_yaml)
+    if len(existing_items) >= args.size:
+        logging.info(
+            f"Found {len(existing_items)} items in YAML (>= target {args.size}); skipping downloads and refreshing tasks from CSV"
+        )
+        # Map DOI -> row for quick lookup
+        doi_to_row: Dict[str, Dict[str, str]] = {}
+        for d, r in selected:
+            doi_to_row[d] = r
+
+        refreshed: List[Dict] = []
+        kept = 0
+        for it in existing_items:
+            if kept >= args.size:
+                break
+            doi = str(it.get("doi", "")).strip()
+            file_rel = str(it.get("file", "")).strip()
+            row = doi_to_row.get(doi)
+            if not row:
+                # Keep as-is if no CSV row found
+                refreshed.append(it)
+                kept += 1
+                continue
+            # Rebuild tasks using current CSV values but keep file path as-is
+            rebuilt = build_item(
+                doi=doi,
+                pdf_filename=file_rel,
+                row=row,
+                vmin_col=vmin_col,
+                vmax_col=vmax_col,
+                capacity_col=ccol,
+                ce_col=ce_col,
+            )
+            refreshed.append(rebuilt)
+            kept += 1
+
+        write_yaml(refreshed, output_yaml)
+        logging.info(f"Refreshed {len(refreshed)} items in {output_yaml}")
+        return
 
     # No proxy/mirror forwarding
 
@@ -479,7 +560,7 @@ def main():
             file_name = existing_name
             # Store path relative to YAML location (e.g., 'pdfs/<filename>')
             rel_path = os.path.relpath((pdf_dir / file_name), start=output_yaml.parent)
-            item = build_item(doi=doi, pdf_filename=rel_path, row=row, vmin_col=vmin_col, vmax_col=vmax_col, capacity_col=ccol)
+            item = build_item(doi=doi, pdf_filename=rel_path, row=row, vmin_col=vmin_col, vmax_col=vmax_col, capacity_col=ccol, ce_col=ce_col)
             items.append(item)
             taken += 1
             msg = f"exists: {doi} (collected {taken}/{args.size})"
@@ -513,7 +594,7 @@ def main():
             pass
 
         rel_path = os.path.relpath((pdf_dir / saved_name), start=output_yaml.parent)
-        item = build_item(doi=doi, pdf_filename=rel_path, row=row, vmin_col=vmin_col, vmax_col=vmax_col, capacity_col=ccol)
+        item = build_item(doi=doi, pdf_filename=rel_path, row=row, vmin_col=vmin_col, vmax_col=vmax_col, capacity_col=ccol, ce_col=ce_col)
         items.append(item)
         taken += 1
         msg = f"ok: {doi} -> {saved_name} (collected {taken}/{args.size})"

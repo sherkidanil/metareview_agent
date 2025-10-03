@@ -17,6 +17,9 @@
   - type: capacity
     question: First charge capacity (mAh/g)
     correct_answer: 198.0
+  - type: coulombic_efficiency
+    question: First cycle Coulombic efficiency (%)
+    correct_answer: 76.0
 - doi: 10.3389/fmats.2019.00309
   file: pdfs/Surface-Coated LiNi0.8Co0.1Mn0.1O2 _NCM811_ Cathode Materials by Al2O3_
     ZrO2_ and Li2O-2B2O3 Thin-Layers for Improving the Performance of Lithium Ion
@@ -37,6 +40,9 @@
   - type: capacity
     question: First charge capacity (mAh/g)
     correct_answer: 202.0
+  - type: coulombic_efficiency
+    question: First cycle Coulombic efficiency (%)
+    correct_answer: 88.0
 - doi: 10.1016/j.nanoen.2020.105021
   file: pdfs/Ni_Li anti-site defect induced intragranular cracking in Ni-rich layer-structured
     cathode.pdf
@@ -56,6 +62,9 @@
   - type: capacity
     question: First charge capacity (mAh/g)
     correct_answer: 203.0
+  - type: coulombic_efficiency
+    question: First cycle Coulombic efficiency (%)
+    correct_answer: 80.0
 - doi: 10.1021/jacs.2c03549
   file: pdfs/_b_Kinetic Origin of Planar Gliding in Single-Crystalline Ni-Rich Cathodes__b_.pdf
   tasks:
@@ -74,6 +83,9 @@
   - type: capacity
     question: First charge capacity (mAh/g)
     correct_answer: 206.0
+  - type: coulombic_efficiency
+    question: First cycle Coulombic efficiency (%)
+    correct_answer: 90.0
 - doi: 10.1016/j.ceramint.2019.12.204
   file: pdfs/Controllable synthesis of spherical precursor Ni0.8Co0.1Mn0.1_OH_2 for
     nickel-rich cathode material in Li-ion batteries.pdf
@@ -93,6 +105,9 @@
   - type: capacity
     question: First charge capacity (mAh/g)
     correct_answer: 204.0
+  - type: coulombic_efficiency
+    question: First cycle Coulombic efficiency (%)
+    correct_answer: 86.0
 - doi: 10.1002/ente.201901437
   file: pdfs/The Effect of Controlling Strategies of pH and Ammonia Concentration
     on Preparing Full Concentration Gradient Ni_sub_0.8__sub_Co_sub_0.1__sub_Mn_sub_0.1__sub__OH__sub_2__sub_
@@ -113,6 +128,9 @@
   - type: capacity
     question: First charge capacity (mAh/g)
     correct_answer: 201.0
+  - type: coulombic_efficiency
+    question: First cycle Coulombic efficiency (%)
+    correct_answer: 88.0
 - doi: 10.1002/adma.202003040
   file: pdfs/Boosting Reaction Homogeneity in High_Energy Lithium_Ion Battery Cathode
     Materials.pdf
@@ -132,6 +150,9 @@
   - type: capacity
     question: First charge capacity (mAh/g)
     correct_answer: 205.0
+  - type: coulombic_efficiency
+    question: First cycle Coulombic efficiency (%)
+    correct_answer: 91.0
 - doi: 10.1039/c8qm00326b
   file: pdfs/A novel hierarchical precursor of densely integrated hydroxide nanoflakes
     on oxide microspheres toward high-performance layered Ni-rich cathode for lithium
@@ -152,6 +173,9 @@
   - type: capacity
     question: First charge capacity (mAh/g)
     correct_answer: 201.0
+  - type: coulombic_efficiency
+    question: First cycle Coulombic efficiency (%)
+    correct_answer: 80.0
 - doi: 10.1016/j.nanoen.2018.09.066
   file: pdfs/A new insight into continuous performance decay mechanism of Ni-rich
     layered oxide cathode for high energy lithium ion batteries.pdf
@@ -171,6 +195,9 @@
   - type: capacity
     question: First charge capacity (mAh/g)
     correct_answer: 216.0
+  - type: coulombic_efficiency
+    question: First cycle Coulombic efficiency (%)
+    correct_answer: 88.0
 - doi: 10.1016/j.jpowsour.2018.08.006
   file: pdfs/Compositional core-shell design by nickel leaching on the surface of
     Ni-rich cathode materials for advanced high-energy and safe rechargeable batteries.pdf
@@ -190,6 +217,9 @@
   - type: capacity
     question: First charge capacity (mAh/g)
     correct_answer: 185.0
+  - type: coulombic_efficiency
+    question: First cycle Coulombic efficiency (%)
+    correct_answer: 84.0
 - doi: 10.1002/aenm.201701682
   file: pdfs/From Surface ZrO_sub_2__sub_ Coating to Bulk Zr Doping by High Temperature
     Annealing of Nickel_Rich Lithiated Oxides and Their Enhanced Electrochemical Performance
@@ -210,6 +240,9 @@
   - type: capacity
     question: First charge capacity (mAh/g)
     correct_answer: 180.0
+  - type: coulombic_efficiency
+    question: First cycle Coulombic efficiency (%)
+    correct_answer: 95.0
 - doi: 10.1021/acsenergylett.8b02302
   file: pdfs/Structural and Electrochemical Aspects of LiNi_sub_0.8__sub_Co_sub_0.1__sub_Mn_sub_0.1__sub_O_sub_2__sub_
     Cathode Materials Doped by Various Cations.pdf
@@ -229,6 +262,9 @@
   - type: capacity
     question: First charge capacity (mAh/g)
     correct_answer: 194.0
+  - type: coulombic_efficiency
+    question: First cycle Coulombic efficiency (%)
+    correct_answer: null
 - doi: 10.1016/j.jallcom.2020.154571
   file: pdfs/Cellulose nanofiber assisted hydrothermal synthesis of Ni-rich cathode
     materials with high binding particles for lithium-ion batteries.pdf
@@ -248,6 +284,9 @@
   - type: capacity
     question: First charge capacity (mAh/g)
     correct_answer: 198.0
+  - type: coulombic_efficiency
+    question: First cycle Coulombic efficiency (%)
+    correct_answer: 72.0
 - doi: 10.1016/j.jechem.2017.11.025
   file: pdfs/Spray pyrolysis synthesis of nickel-rich layered cathodes LiNi 1_2 x
     Co x Mn x O 2 _ x ___0.075_ 0.05_ 0.025_ for lithium-ion batteries.pdf
@@ -267,6 +306,9 @@
   - type: capacity
     question: First charge capacity (mAh/g)
     correct_answer: 193.0
+  - type: coulombic_efficiency
+    question: First cycle Coulombic efficiency (%)
+    correct_answer: 97.0
 - doi: 10.1016/j.jpowsour.2016.12.095
   file: pdfs/A short process for the efficient utilization of transition-metal chlorides
     in lithium-ion batteries_ A case of Ni0.8Co0.1Mn0.1O1.1 and LiNi0.8Co0.1Mn0.1O2.pdf
@@ -286,6 +328,9 @@
   - type: capacity
     question: First charge capacity (mAh/g)
     correct_answer: 205.0
+  - type: coulombic_efficiency
+    question: First cycle Coulombic efficiency (%)
+    correct_answer: 81.0
 - doi: 10.1016/j.jpowsour.2005.11.083
   file: pdfs/Synthesis and electrochemical properties of Li_Ni0.8Co0.1Mn0.1_O2 and
     Li_Ni0.8Co0.2_O2 via co-precipitation.pdf
@@ -305,6 +350,9 @@
   - type: capacity
     question: First charge capacity (mAh/g)
     correct_answer: 198.0
+  - type: coulombic_efficiency
+    question: First cycle Coulombic efficiency (%)
+    correct_answer: 86.0
 - doi: 10.1016/s1003-6326(10)60056-8
   file: pdfs/Synthesis of LiNi0.8Co0.1Mn0.1O2 cathode material by chloride co-precipitation
     method.pdf
@@ -324,6 +372,9 @@
   - type: capacity
     question: First charge capacity (mAh/g)
     correct_answer: 184.0
+  - type: coulombic_efficiency
+    question: First cycle Coulombic efficiency (%)
+    correct_answer: null
 - doi: 10.1016/j.ceramint.2015.08.159
   file: pdfs/Enhanced electrochemical performance of LiNi0.8Co0.1Mn0.1O2 cathode materials
     obtained by atomization co-precipitation method.pdf
@@ -343,6 +394,9 @@
   - type: capacity
     question: First charge capacity (mAh/g)
     correct_answer: 191.0
+  - type: coulombic_efficiency
+    question: First cycle Coulombic efficiency (%)
+    correct_answer: 87.0
 - doi: 10.1016/j.electacta.2016.07.040
   file: pdfs/Synthesis and electrochemical properties of LiNi0.8CoxMn0.2-xO2 positive-electrode
     material for lithium-ion batteries.pdf
@@ -362,6 +416,9 @@
   - type: capacity
     question: First charge capacity (mAh/g)
     correct_answer: 185.0
+  - type: coulombic_efficiency
+    question: First cycle Coulombic efficiency (%)
+    correct_answer: 84.0
 - doi: 10.1021/acsami.9b14729
   file: pdfs/Targeted Surface Doping with Reversible Local Environment Improves Oxygen
     Stability at the Electrochemical Interfaces of Nickel-Rich Cathode Materials.pdf
@@ -381,3 +438,6 @@
   - type: capacity
     question: First charge capacity (mAh/g)
     correct_answer: 208.0
+  - type: coulombic_efficiency
+    question: First cycle Coulombic efficiency (%)
+    correct_answer: 86.0
