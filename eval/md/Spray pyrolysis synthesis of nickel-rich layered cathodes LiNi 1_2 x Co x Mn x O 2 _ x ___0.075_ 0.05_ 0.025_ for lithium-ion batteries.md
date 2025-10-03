@@ -1,0 +1,679 @@
+Q2
+
+1
+
+2
+
+3
+
+4
+
+5
+
+6
+
+7
+
+8
+
+9
+
+10
+
+11
+
+12
+
+13
+
+14
+
+15
+
+16
+
+17
+
+18
+
+19
+
+20
+
+21
+
+22
+
+23
+
+24
+
+<!-- image -->
+
+Communication and Perspective
+
+## Spray pyrolysis synthesis of nickel-rich layered cathodes LiNi 1 -2 x Co x Mn x O 2 ( x = 0.075, 0.05, 0.025) for lithium-ion batteries
+
+Yan Li , Xinhai Li ∗ , Zhixing Wang , Huajun Guo , Jiexi Wang
+
+School of Metallurgy and Environment, Central South University, Changsha 410083 , Hunan , China
+
+## a r t i c l e i n f o
+
+Article history: Received 27 October 2017 Revised 20 November 2017 Accepted 26 November 2017 Available online xxx
+
+Keywords: Lithium-ion batteries Nickel-rich layered cathode Ultrasonic spray pyrolysis Powder technology Composite materials
+
+## 1. Introduction
+
+Energy crisis and environmental contamination has become increasingly serious accompanying economic boom in recent years [1,2] . The ongoing rapid developments of 3 C electronic products, energy storage devices and new energy vehicles have given a powerful shove-ahead to the technological advancements of lithium ion batteries (LIBs) [3-12] . Among various cathodes of LIBs, LiNi x Co y Mn z O 2 cathodes combine the characteristics of Ni, Co and Mn, and display many advantages such as high specific capacity, excellent cycle performance and low cost [13-16] . The current mainstream LiNi x Co y Mn z O 2 cathodes are LiNi 1/3 Co 1/3 Mn 1/3 O 2 [17-20] , LiNi 0.5 Co 0.2 Mn 0.3 O 2 [21-24] , LiNi 0.6 Co 0.2 Mn 0.2 O 2 [25] and LiNi 0.8 Co 0.1 Mn 0.1 O 2 [26,27] . In order to further increase the capacity of LiNi x Co y Mn z O 2 cathodes, raising the electrochemically active Ni content is considered as an effective way. However, an increase of Ni content in LiNi x Co y Mn z O 2 cathodes results in a decrease in capacity retention and thermal stability [28-30] . Therefore, employing a novel and facile method to prepare layered Ni-rich cathodes (Ni content &gt; 80%) with high performance is of great significance [31,32] .
+
+Lithium ion cathode materials can be prepared by various methods such as co-precipitation, sol -gel, hydrothermal, etc. However, many traditional approaches are very complicated and the reaction conditions are very difficult to control [33-36] . Spray
+
+∗ Corresponding authors. E-mail address: xinhaili\_csu@126.com (X. Li).
+
+## a b s t r a c t
+
+In this study we report a series of nickel-rich layered cathodes LiNi 1 -2 x Co x Mn x O 2 ( x = 0.075, 0.05, 0.025) prepared from chlorides solution via ultrasonic spray pyrolysis. SEM images illustrate that the samples are submicron-sized particles and the particle sizes increase with the increase of Ni content. LiNi 0.85 Co 0.075 Mn 0.075 O 2 delivers a discharge capacity of 174.9 mAh g -1 with holding 93% reversible capacity at 1 C after 80 cycles, and can maintain a discharge capacity of 175.3 mAh g -1 at 5 C rate. With increasing Ni content, the initial specific capacity increases while the cycling and rate performance degrades in some extent. These satisfying results demonstrate that spray pyrolysis is a powerful and efficient synthesis technology for producing Ni-rich layered cathode (Ni content &gt; 80%).
+
+© 2017
+
+Science
+
+Press and
+
+Dalian
+
+Institute of
+
+Chemical by
+
+Physics,
+
+Elsevier
+
+Chinese
+
+B.V.
+
+and
+
+Academy
+
+Science of
+
+Press.
+
+Sciences.
+
+All rights
+
+Published reserved.
+
+pyrolysis is an effective, easily controlled and versatile synthesis method especially for multicomponents compared to other techniques. In addition, the products prepared via spray pyrolysis are highly pure, uniform in size and homogenous in composition [37-39] . Very recently, we have offered a comprehensive study of LiNi 0.8 Co 0.1 Mn 0.1 O 2 synthesized via spray pyrolysis, which exhibit extraordinary cycling stability, demonstrating distinct advantages for spray pyrolysis in preparing Ni-rich layered cathodes [40] . The outstanding electrochemical results impel us to investigate LiNi x Co y Mn z O 2 with higher Ni content synthesized via such a powerful and efficient synthesis technique. Herein, we report the structure, morphology and electrochemical performance of nickelrich layered cathodes LiNi 1 -2 x Co x Mn x O 2 ( x = 0.075, 0.05, 0.025) prepared from chlorides solution via ultrasonic spray pyrolysis.
+
+## 2. Experimental
+
+## 2.1. Synthesis and characterization
+
+The precursor solution (0. 5 mol L -1 ) was prepared by dissolving designed amounts of transition-metal chlorides in distilled water. The droplets were aerosolized from the precursor solution by an ultrasonic nebulizer (1.75 MHz), and then carried into a 3-zone vertical furnace (750 ° C) reactor by O 2 (2 L min -1 ). The resulting precursor were collected by Ni foam without further treating. The molar ratio of Ni/Co/Mn in the precursors and the total metal molality of Ni 1 -2 x Co x Mn x O y ( x = 0.075, 0.05, 0.025) were measured by ICP (Table S1). Ni 1-2 x Co x Mn x O y ( x = 0.075, 0.05, 0.025) precursors were mixed with an appropriate amount
+
+2095-4956/© 2017 Science Press and Dalian Institute of Chemical Physics, Chinese Academy of Sciences. Published by Elsevier B.V. and Science Press. All rights reserved.
+
+Journal of Energy Chemistry xxx (2017) xxx-xxx
+
+Contents l i sts a v ai l a ble a t Sc i enceD i rect
+
+## Journal of Energy Chemistry
+
+j ourn a l ho m ep a ge: www.elsev i er.co m /loc a te/ j eche
+
+m
+
+<!-- image -->
+
+25
+
+26
+
+27
+
+28
+
+29
+
+30
+
+31
+
+32
+
+33
+
+34
+
+35
+
+36
+
+37
+
+38
+
+39
+
+40
+
+41
+
+42
+
+43
+
+44
+
+45
+
+46
+
+47
+
+48
+
+49
+
+50
+
+51
+
+52
+
+53
+
+54
+
+55
+
+56
+
+57
+
+Y. Li et al. / Journal of Energy Chemistry xxx (2017) xxx-xxx
+
+Fig. 1. XRD patterns of nickel-rich layered cathodes LiNi 1 -2 x Co x Mn x O 2 ( x = 0.075, 0.05, 0.025).
+
+<!-- image -->
+
+of Li 2 CO 3 (molar ratio of Li to transition metals was 1.05). The mixture was annealed at 780 ° C for 15 h in O 2 and thus yielded the corresponding Ni-rich cathode materials. The cathode powders were investigated by X-ray diffraction (XRD, Rint-20 0 0, Rigaku). Particle morphology and the electrodes after cycling was characterized by scanning electron microscope (SEM, Sirion 200).
+
+## 2.2. Electrochemical measurement
+
+Cathode film was prepared according to the procedures re58 ported earlier [41] . The working electrode comprises 80 wt% 59 LiNi 1 -2 x Co x Mn x O 2 , 10 wt% ketjin black and 10 wt% polyvinyli60 dene fluoride (PVdF). The average loading of electroactive 61 LiNi 1 -2 x Co x Mn x O 2 were ∼ 1.2 mg per disk (12 mm in diam62 eter). The electrolyte solution was 1 M LiPF 6 in an ethy63 lene carbonate/ethyl methyl carbonate/dimethyl carbonate solu64 tion (EC:EMC:DMC = 1:1:1, v/v/v). Cyclic voltammetry (CV) was 65 performed on a CHI 660A electrochemical workstation. The 66
+
+charge/discharge tests were performed on a NEWARE BTS-51 battery tester.
+
+## 3. Results and discussion
+
+Fig. 1 shows the XRD patterns of nickel-rich cathodes LiNi 1 -2 x Co x Mn x O 2 ( x = 0.075, 0.05, 0.025), exhibiting a typical layered hexagonal α -NaFeO 2 structure. The patterns of LiNi 0.085 Co 0.075 Mn 0.075 O 2 show clear split of the (006)/(102) and (108)/(110) peaks, indicating good hexagonal ordering. As the Ni content increased, the splitting trend decreased and the ratio of I (003) / I (104) decreased from 1.58 to 1.29, indicating higher cation disorder with increase of Ni content. This can be ascribed to the similar radius of Li + (0.076 nm) and Ni 2 + (0.069 nm), which results cations disordering between transition-metal sites and lithium sites [31,42,43] . A more superior layered structure and lower degree of the cation mixing for Ni-rich cathodes may help to improve the electrochemical performance.
+
+Fig. 2 shows the SEM images of the Ni 1 -2 x Co x Mn x O y ( x = 0.075, 0.05, 0.025) precursors and LiNi 1 -2 x Co x Mn x O 2 ( x = 0.075, 0.05, 0.025) cathodes. The spherical Ni -Co -Mn -O powders are composed of numerous closely packed primary particles. The spherical precursors scattered to primary particles when react with lithium salt in the high temperature solid-state reaction, and turn to the corresponding submicron-sized cathodes. The particle size of the LiNi 1 -2 x Co x Mn x O 2 ( x = 0.075, 0.05, 0.025) cathodes increased slightly with the decrease of x value. The LiNi 1 -2 x Co x Mn x O 2 ( x = 0.075, 0.05, 0.025) can be considered as LiNiO 2 doped with Co and Mn in small quantity, and higher purity is beneficial to the crystal growth.
+
+Fig. 3 illustrates the electrochemical performance of LiNi 1 -2 x Co x Mn x O 2 ( x = 0.075, 0.05, 0.025) cathodes. Fig. 3 (a) shows the first charge -discharge curve for the cathodes at a current density of 20 mA g -1 (0.1 C rate). Obviously, the specific capacity of cathodes increased with the increasing main redox species (Ni content), with values of 197.7 mAh g -1 for x = 0.075, 203.6 mAh g -1 for x = 0.05 and 211.5 mAh g -1 for x = 0.025. The corresponding initial coulombic efficiencies are 79.9%, 80.2% and 80.9%, respectively.
+
+Fig. 3 (b) presents the CV curves of the cathodes for the first cycle. In the positive sweep, the three oxidation peaks are attributed to the phase transition from hexagonal to monoclinic (H1 to M),
+
+Fig. 2. (a-c) SEM images of Ni 1 -2 x Co x Mn x O y ( x = 0.075, 0.05, 0.025) precursors; (d -f) SEM images of nickel-rich layered cathodes LiNi 1 -2 x Co x Mn x O 2 ( x = 0.075, 0.05, 0.025).
+
+<!-- image -->
+
+2
+
+67
+
+68
+
+69
+
+70
+
+71
+
+72
+
+73
+
+74
+
+75
+
+76
+
+77
+
+78
+
+79
+
+80
+
+81
+
+82
+
+83
+
+84
+
+85
+
+86
+
+87
+
+88
+
+89
+
+90
+
+91
+
+92
+
+93
+
+94
+
+95
+
+96
+
+97
+
+98
+
+99
+
+100
+
+101
+
+102
+
+103
+
+104
+
+105
+
+106
+
+Y. Li et al. / Journal of Energy Chemistry xxx (2017) xxx-xxx
+
+3
+
+Fig. 3. (a) The first charge-discharge curve of LiNi 1 -2 x Co x Mn x O 2 ( x = 0.075, 0.05, 0.025) at 0.1 C; (b) CV curves of the cathodes at a scan rate of 0. 1 mV s -1 ; (c) cycle performance of the cathodes; (d) rate performance of the cathodes.
+
+<!-- image -->
+
+Fig. 4. SEM images of LiNi 1 -2 x Co x Mn x O 2 ( x = 0.075, 0.05, 0.025) electrodes after 80 cycles at 1 C rate between 2.8 and 4.3 V.
+
+<!-- image -->
+
+monoclinic to hexagonal (M to H2) and hexagonal to hexagonal 107 (H2 to H3) [44-46] . The corresponding reversible behaviors are 108 also clearly observed during the negative sweep. It is noticeable 109 that with increasing Ni content the degrees of phase transition 110 from H2 to H3 gets stronger. The severer phase transition indicates 111 that more Li + ions extracted from the host structure, leading to the 112 collapses of crystal structure and will result in structural instability 113 of nickel-rich cathodes [35,47-49] . 114
+
+115
+
+116
+
+117
+
+118
+
+119
+
+120
+
+121
+
+122
+
+123
+
+124
+
+Fig. 3 (c) depicts the cycling performance of the samples at 1 C. LiNi 0.85 Co 0.075 Mn 0.075 O 2 delivers a discharge capacity of 174.9 mAh g -1 with holding 93% reversible capacity after 80 cycles. LiNi 0.9 Co 0.05 Mn 0.05 O 2 and LiNi 0.95 Co 0.025 Mn 0.025 O 2 deliver higher initial discharge capacity while showing a rapid decrease of capacity, with a capacity retention of 88.3% and 83.2%, respectively. The cycling performance degradation may be ascribed to the higher cation disorder and the severer phase transitions from H2 to H3 phases. The cycling performance of the nickelrich LiNi 1 -2 x Co x Mn x O 2 ( x = 0.075, 0.05, 0.025) cathodes are com- pared with other NMC cathodes with different Ni content, as shown in Table S2. The results indicate that the performance of LiNi 1 -2 x Co x Mn x O 2 cathodes prepared from chlorides solution via spray pyrolysis are dominant compared with NMC cathodes prepared by other methods.
+
+Fig. 3 (d) represents the rate capability of the samples from 0.1 C to 5 C. LiNi 0.85 Co 0.075 Mn 0.075 O 2 cathodes exhibit stable charge capacity of 193 mAh g -1 at 0.1 C. The charge capacity of LiNi 1 -2 x Co x Mn x O 2 cathodes were 198.8, 205.2 and 211.3 mAh g -1 for x values of 0.075, 0.05, and 0.025, respectively. When the current density is increased to 5 C, the corresponding charge capacities decreased to 175.3, 165.2 and 159.9 mAh g -1 , respectively. The rate capability of the cathodes degrades with the increasing Ni content. This can be ascribed to the reduce of Co content, which offers better electronic conductivity [35,46] .
+
+The SEM images of LiNi 1 -2 x Co x Mn x O 2 ( x = 0.075, 0.05, 0.025) electrodes after 80 cycles are illustrated in Fig. 4 . The dispersed LiNi 1 -2 x Co x Mn x O 2 particles can be clearly observed in the
+
+125
+
+126
+
+127
+
+128
+
+129
+
+130
+
+131
+
+132
+
+133
+
+134
+
+135
+
+136
+
+137
+
+138
+
+139
+
+140
+
+141
+
+142
+
+143
+
+144
+
+145
+
+146
+
+147
+
+148
+
+4
+
+Y. Li et al. / Journal of Energy Chemistry xxx (2017) xxx-xxx electrodes. Contrast to the morphologies of cathodes before cycling ( Fig. 2 d -f), the morphology and microstructure of the cathodes change little after cycling, and the integrity of LiNi 1 -2 x Co x Mn x O 2 particles is maintained well. The results indicate the dominant structure stability of the Ni-rich cathodes prepared from chlorides solution via ultrasonic spray pyrolysis.
+
+## 4. Conclusions 149
+
+150
+
+151
+
+152
+
+153
+
+154
+
+155
+
+156
+
+157
+
+158
+
+159
+
+160
+
+In summary, we have demonstrated three kinds of nickelrich layered cathodes LiNi 1 -2 x Co x Mn x O 2 ( x = 0.075, 0.05, 0.025) prepared from chlorides solution via ultrasonic spray pyrolysis. LiNi 0.85 Co 0.075 Mn 0.075 O 2 cathode delivers a discharge capacity of 174.9 mAh g -1 with holding 93% reversible capacity after 80 cycles, and can maintain a discharge capacity of 175.3 mAh g -1 at 5 C rate. With the decrease of x value, the initial discharge capacity increases while the cycling and rate performance degrades in some extent. The results can indicate that spray pyrolysis is a powerful and efficient synthesis technology for producing Ni-rich layered cathode (Ni content &gt; 80%) from chlorides solution.
+
+161
+
+162
+
+163
+
+164
+
+165
+
+Q3
+
+166
+
+167
+
+168
+
+169
+
+170
+
+171
+
+172
+
+173
+
+174
+
+175
+
+176
+
+177
+
+178
+
+179
+
+180
+
+181
+
+182
+
+183
+
+184
+
+185
+
+186
+
+187
+
+## Acknowledgment
+
+This work has been carried out with the financial support of the National Basic Research Program of China (2014CB643406), the National Natural Science Foundation of China ( 51674296, 51704332 ), the National Postdoctoral Program for Innovative Talents (BX201700290) and the Fundamental Research Funds for the Central Universities of Central South University ( 2017zzts125 ).
+
+## Supplementary materials
+
+Supplementary material associated with this article can be found, in the online version, at doi: 10.1016/j.jechem.2017.11.025 .
+
+## References
+
+- [1] G. Liu, Renew. Sust. Energy Rev. 31 (2) (2014) 611-621.
+- [2] Q.H. Deng, C. Lu, C. Yu, Indoor Built Environ. 24 (3) (2015) 324-339.
+- [3] E. Karden, S. Ploumen, B. Fricke, T. Miller, K. Snyder, J. Power Sources 168 (1) (2007) 2-11.
+- [4] J.X. Wang, Z.M. Liu, G.C. Yan, H.K. Li, W.J. Peng, X.H. Li, L.B. Song, K. Shih, J. Power Sources 329 (2016) 553-557.
+- [5] H. Chen, Q.Y. Hu, Z.M. Huang, Z.J. He, Z.X. Wang, H.J. Guo, X.H. Li, Ceram. Int. 42 (1) (2016) 263-269.
+- [6] W.D. He, C.G. Wang, H.Q. Li, X.L. Deng, X.J. Xu, T.Y. Zhai, Adv. Energy Mater. 7 (21) (2017) 1700983.
+- [7] J. Leng, Z.X. Wang, X.H. Li, H.J. Guo, H.K. Li, K. Shih, G.C. Yan, J.X. Wang, J. Mater. Chem. A 5 (29) (2017) 14996-15001.
+- [8] T. Li, X.H. Li, Z.X. Wang, H.J. Guo, Y. Li, J.X. Wang, J. Mater. Chem. A 5 (26) (2017) 13469-13474.
+- [9] Y.J. Liu, S.Q. Zheng, H.F. Wan, A.C. Dou, D.W. Chu, M.R. Su, J. Alloy. Compd. 728 (2017) 659-668.
+- [10] Z.L. Yan, Q.Y. Hu, G.C. Yan, H.K. Li, K. Shih, Z.W. Yang, X.H. Li, Z.X. Wang, 188 J.X. Wang, Chem. Eng. J. 321 (2017) 495-501. 189
+- [11] X.K. Yang, X.Y. Wang, G.S. Zou, L. Hu, H.B. Shu, S.Y. Yang, L. Liu, H. Hu, H. Yuan, B. Hu, J. Power Sources 232 (12) (2013) 338-347.
+- [12] Y. Zhou, H.J. Guo, Y. Yang, Z.X. Wang, X.H. Li, R. Zhou, Mater. Lett. 195 (2017) 164-167.
+- [13] H. Cao, Y. Zhang, J. Zhang, B.J. Xia, Solid State Ionics 176 (13-14) (2005) 12071211.
+- [14] P.Y. Hou, J.M. Yin, M. Ding, J.Z. Huang, X.J. Xu , Small (2017), doi: 10.1002/smll. 201701802 .
+- [15] P.Y. Hou, H.Z. Zhang, Z.Y. Zi, L.Q. Zhang, X.J. Xu, J. Mater. Chem. A 5 (9) (2017) 4254-4279.
+- [16] L.Q. Zhang, K. Takada, N. Ohta, K. Fukuda, T. Sasaki, J. Power Sources 146 (1-2) (2005) 598-601.
+- [17] X.F. Luo, X.Y. Wang, L. Liao, S. Gamboa, P.J. Sebastian, J. Power Sources 158 (1) (2006) 654-658.
+- [18] X.F. Luo, X.Y. Wang, L. Liao, X.M. Wang, S. Gamboa, P.J. Sebastian, J. Power Sources 161 (1) (2006) 601-605.
+- [19] Z.X. Wang, Y.C. Sun, L.Q. Chen, X.J. Huang, J. Electrochem. Soc. 151 (6) (2004) A914-A921.
+- [20] L. Liu, F.H. Tian, X.Y. Wang, Z.H. Yang, Q.Q. Chen, X.Y. Wang, J. Solid State Electrochem. 16 (2) (2011) 4 91-4 97.
+- [21] P. Dong, D. Wang, Y. Yao, X. Li, Y.J. Zhang, J.J. Ru, T. Ren, J. Power Sources 344 (2017) 111-118.
+- [22] L.J. Li, Z.Y. Chen, L.B. Song, M. Xu, H.L. Zhu, L. Gong, K.L. Zhang, J. Alloy. Compd. 638 (2015) 77-82.
+- [23] L.J. Li, Z.Y. Chen, Q.B. Zhang, M. Xu, X. Zhou, H.L. Zhu, K.L. Zhang, J. Mater. Chem. A 3 (2) (2014) 894-904.
+- [24] M. Noh, J. Cho, J. Electrochem. Soc. 160 (1) (2013) A105-A111.
+- [25] T. Li, X.H. Li, Z.X. Wang, H.J. Guo, W.J. Peng, K.W. Zeng, Mater. Lett. 159 (2015) 39-42.
+- [26] Z.H. Tang, H.H. Zheng, F.P. Qian, Y.H. Ma, C.Y. Zhao, L.B. Song, Y. Chen, X. Xiong, X.X. Zhu, C. Mi, Ionics (32) (2017) 1-11.
+- [27] B. Zhang, P.Y. Dong, H. Tong, Y.Y. Yao, J.C. Zheng, W.J. Yu, J.F. Zhang, D.W. Chu, J. Alloy. Compd. 706 (2017) 198-204.
+- [28] H.J. Noh, S. Youn, S.Y. Chong, Y.K. Sun, J. Power Sources 233 (2013) 121-130.
+- [29] N.V. Kosova, E.T. Devyatkina, V.V. Kaichev, J. Power Sources 174 (2) (2007) 965969.
+- [30] J.M. Zheng, H.K. Wang, A. Manthiram, ACS Appl. Mater. Interface 7 (12) (2015) 6926-6934.
+- [31] W. Liu, P. Oh, X. Liu, M.J. Lee, W. Cho, S. Chae, Y. Kim, J. Cho, Angew. Chem. 54 (15) (2015) 4 4 40-4 457.
+- [32] Y. Ding, D.B. Mu, B.R. Wu, R. Wang, Z.K. Zhao, F. Wu, Appl. Energy 195 (2017) 586-599.
+- [33] S.W. Zhong, M.Z. Lai, W.L. Yao, Z.C. Li, Electrochim. Acta 212 (2016) 343-351.
+- [34] H.Q. Lu, H.T. Zhou, A.M. Svensson, A. Fossdal, E. Sheridan, S.G. Lu, F. VullumBruer, Solid State Ionics 249-250 (11) (2013) 105-111.
+- [35] H.H. Sun, W. Choi, J.K. Lee, I.H. Oh, H.G. Jung, J. Power Sources 275 (2015) 877883.
+- [36] H. Shi, X.Q. Wang, P.P. Hou, E.L. Zhou, J. Guo, J. Zhang, D.G. Wang, F.X. Guo, D.W. Song, X.X. Shi, J. Alloy. Compd. 587 (2014) 710-716.
+- [37] T.N.L. Doan, I. Taniguchi, J. Power Sources 196 (3) (2011) 1399-1408.
+- [38] H.C. Wu, Z.Z. Guo, M.H. Yang, C.H. Lu, T.Y. Wu, I. Taniguchi, Chem. Lett. 34 (10) (2005) 1398-1399.
+- [39] G.L. Messing, S.C. Zhang, G.V. Jayanthi, J. Am. Ceram. Soc. 76 (2010) 2707-2726.
+- [40] T. Li, X.H. Li, Z.X. Wang, H.J. Guo, J. Power Sources 342 (2017) 495-503.
+- [41] T. Li, X. Li, Z. Wang, H. Guo, W. Peng, K. Zeng, Mater. Lett. 159 (2015) 39-42.
+- [42] F. Lin, I.M. Markus, D. Nordlund, T.C. Weng, M.D. Asta, H.L. Xin, M.M. Doeff, Nat. Commun. 5 (2014) 3529-3538.
+- [43] P.Y. Hou, H.Z. Zhang, X.L. Deng, X.J. Xu, L.Q. Zhang, ACS Appl. Mater. Interface 9 (2017) 29643-29653.
+- [44] P. He, H.J. Yu, D. Li, H.S. Zhou, J. Mater. Chem. 22 (9) (2012) 3680-3695.
+- [45] W. Li, J.N. Reimers, J.R. Dahn, Solid State Ionics 67 (1-2) (1993) 123-130.
+- [46] H.J. Noh, S. Youn, S.Y. Chong, Y.K. Sun, J. Power Sources 233 (2013) 121-130.
+- [47] J.R.D.V. Sacken, C.A. Michal, Solid State Ionics 44 (1) (1990) 87-97.
+- [48] J. Yang, Y.Y. Xia, ACS Appl. Mater. Interface 8 (2) (2015) 1297-1308.
+- [49] W.S. Yoon, K.Y. Chung, J. Mcbreen, X.Q. Yang, Electrochem. Commun. 8 (8) (2006) 1257-1262.
+
+190
+
+191
+
+192
+
+193
+
+194
+
+195
+
+196
+
+197
+
+198
+
+199
+
+200
+
+201
+
+202
+
+203
+
+204
+
+205
+
+206
+
+207
+
+208
+
+209
+
+210
+
+211
+
+212
+
+213
+
+214
+
+215
+
+216
+
+217
+
+218
+
+219
+
+220
+
+221
+
+222
+
+223
+
+224
+
+225
+
+226
+
+227
+
+228
+
+229
+
+230
+
+231
+
+232
+
+233
+
+234
+
+235
+
+236
+
+237
+
+238
+
+239
+
+240
+
+241
+
+242
+
+243
+
+244
+
+245
+
+246
+
+247
+
+248
+
+249
+
+250
+
+251
+
+252
+
+253
+
+254
+
+255
+
+Q4
+
+Q5
