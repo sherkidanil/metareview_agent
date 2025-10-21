@@ -10,22 +10,42 @@
     question: Voltage range (V)
     correct_answer: 2.7-4.6
     answer: 2.7-4.6
+  - type: voltage_in_md
+    question: Do you have this specific string "2.7-4.6" in parsed markdown file
+    correct_answer: true
+    answer: null
   - type: voltage_min
     question: Voltage min (V)
     correct_answer: 2.7
     answer: '2.7'
+  - type: voltage_min_in_md
+    question: Do you have this specific string "2.7" in parsed markdown file
+    correct_answer: true
+    answer: null
   - type: voltage_max
     question: Voltage max (V)
     correct_answer: 4.6
     answer: '4.6'
+  - type: voltage_max_in_md
+    question: Do you have this specific string "4.6" in parsed markdown file
+    correct_answer: true
+    answer: null
   - type: capacity
     question: First charge capacity (mAh/g)
     correct_answer: 198.0
     answer: 212.8
+  - type: capacity_in_md
+    question: Do you have this specific string "198.0" in parsed markdown file
+    correct_answer: true
+    answer: null
   - type: coulombic_efficiency
     question: First cycle Coulombic efficiency (%)
     correct_answer: 76.0
     answer: 84.0
+  - type: coulombic_efficiency_in_md
+    question: Do you have this specific string "76.0" in parsed markdown file
+    correct_answer: true
+    answer: null
 - doi: 10.3389/fmats.2019.00309
   file: pdfs/Surface-Coated LiNi0.8Co0.1Mn0.1O2 _NCM811_ Cathode Materials by Al2O3_
     ZrO2_ and Li2O-2B2O3 Thin-Layers for Improving the Performance of Lithium Ion
@@ -39,22 +59,42 @@
     question: Voltage range (V)
     correct_answer: 3.0-4.3
     answer: 2.8-4.3
+  - type: voltage_in_md
+    question: Do you have this specific string "3.0-4.3" in parsed markdown file
+    correct_answer: true
+    answer: null
   - type: voltage_min
     question: Voltage min (V)
     correct_answer: 3.0
     answer: '2.8'
+  - type: voltage_min_in_md
+    question: Do you have this specific string "3.0" in parsed markdown file
+    correct_answer: true
+    answer: null
   - type: voltage_max
     question: Voltage max (V)
     correct_answer: 4.3
     answer: '4.3'
+  - type: voltage_max_in_md
+    question: Do you have this specific string "4.3" in parsed markdown file
+    correct_answer: true
+    answer: null
   - type: capacity
     question: First charge capacity (mAh/g)
     correct_answer: 202.0
-    answer: 170.4
+    answer: 201.7
+  - type: capacity_in_md
+    question: Do you have this specific string "202.0" in parsed markdown file
+    correct_answer: true
+    answer: null
   - type: coulombic_efficiency
     question: First cycle Coulombic efficiency (%)
     correct_answer: 88.0
     answer: 88.0
+  - type: coulombic_efficiency_in_md
+    question: Do you have this specific string "88.0" in parsed markdown file
+    correct_answer: true
+    answer: null
 - doi: 10.1016/j.nanoen.2020.105021
   file: pdfs/Ni_Li anti-site defect induced intragranular cracking in Ni-rich layer-structured
     cathode.pdf
@@ -67,21 +107,41 @@
     question: Voltage range (V)
     correct_answer: 2.0-4.5
     answer: null
+  - type: voltage_in_md
+    question: Do you have this specific string "2.0-4.5" in parsed markdown file
+    correct_answer: true
+    answer: null
   - type: voltage_min
     question: Voltage min (V)
     correct_answer: 2.0
+    answer: null
+  - type: voltage_min_in_md
+    question: Do you have this specific string "2.0" in parsed markdown file
+    correct_answer: true
     answer: null
   - type: voltage_max
     question: Voltage max (V)
     correct_answer: 4.5
     answer: null
+  - type: voltage_max_in_md
+    question: Do you have this specific string "4.5" in parsed markdown file
+    correct_answer: true
+    answer: null
   - type: capacity
     question: First charge capacity (mAh/g)
     correct_answer: 203.0
     answer: 203.2
+  - type: capacity_in_md
+    question: Do you have this specific string "203.0" in parsed markdown file
+    correct_answer: true
+    answer: null
   - type: coulombic_efficiency
     question: First cycle Coulombic efficiency (%)
     correct_answer: 80.0
+    answer: null
+  - type: coulombic_efficiency_in_md
+    question: Do you have this specific string "80.0" in parsed markdown file
+    correct_answer: true
     answer: null
 - doi: 10.1021/jacs.2c03549
   file: pdfs/_b_Kinetic Origin of Planar Gliding in Single-Crystalline Ni-Rich Cathodes__b_.pdf
@@ -93,22 +153,42 @@
   - type: voltage
     question: Voltage range (V)
     correct_answer: 3.0-4.3
-    answer: 3.0-4.3
+    answer: null
+  - type: voltage_in_md
+    question: Do you have this specific string "3.0-4.3" in parsed markdown file
+    correct_answer: true
+    answer: null
   - type: voltage_min
     question: Voltage min (V)
     correct_answer: 3.0
-    answer: '3.0'
+    answer: null
+  - type: voltage_min_in_md
+    question: Do you have this specific string "3.0" in parsed markdown file
+    correct_answer: true
+    answer: null
   - type: voltage_max
     question: Voltage max (V)
     correct_answer: 4.3
-    answer: '4.3'
+    answer: null
+  - type: voltage_max_in_md
+    question: Do you have this specific string "4.3" in parsed markdown file
+    correct_answer: true
+    answer: null
   - type: capacity
     question: First charge capacity (mAh/g)
     correct_answer: 206.0
-    answer: 202.3
+    answer: null
+  - type: capacity_in_md
+    question: Do you have this specific string "206.0" in parsed markdown file
+    correct_answer: true
+    answer: null
   - type: coulombic_efficiency
     question: First cycle Coulombic efficiency (%)
     correct_answer: 90.0
+    answer: null
+  - type: coulombic_efficiency_in_md
+    question: Do you have this specific string "90.0" in parsed markdown file
+    correct_answer: true
     answer: null
 - doi: 10.1016/j.ceramint.2019.12.204
   file: pdfs/Controllable synthesis of spherical precursor Ni0.8Co0.1Mn0.1_OH_2 for
@@ -122,21 +202,41 @@
     question: Voltage range (V)
     correct_answer: 2.7-4.3
     answer: 2.7-4.3
+  - type: voltage_in_md
+    question: Do you have this specific string "2.7-4.3" in parsed markdown file
+    correct_answer: true
+    answer: null
   - type: voltage_min
     question: Voltage min (V)
     correct_answer: 2.7
     answer: '2.7'
+  - type: voltage_min_in_md
+    question: Do you have this specific string "2.7" in parsed markdown file
+    correct_answer: true
+    answer: null
   - type: voltage_max
     question: Voltage max (V)
     correct_answer: 4.3
     answer: '4.3'
+  - type: voltage_max_in_md
+    question: Do you have this specific string "4.3" in parsed markdown file
+    correct_answer: true
+    answer: null
   - type: capacity
     question: First charge capacity (mAh/g)
     correct_answer: 204.0
     answer: 203.7
+  - type: capacity_in_md
+    question: Do you have this specific string "204.0" in parsed markdown file
+    correct_answer: true
+    answer: null
   - type: coulombic_efficiency
     question: First cycle Coulombic efficiency (%)
     correct_answer: 86.0
+    answer: 86.3
+  - type: coulombic_efficiency_in_md
+    question: Do you have this specific string "86.0" in parsed markdown file
+    correct_answer: true
     answer: null
 - doi: 10.1002/ente.201901437
   file: pdfs/The Effect of Controlling Strategies of pH and Ammonia Concentration
@@ -151,22 +251,42 @@
     question: Voltage range (V)
     correct_answer: 2.7-4.3
     answer: 2.7-4.3
+  - type: voltage_in_md
+    question: Do you have this specific string "2.7-4.3" in parsed markdown file
+    correct_answer: true
+    answer: null
   - type: voltage_min
     question: Voltage min (V)
     correct_answer: 2.7
     answer: '2.7'
+  - type: voltage_min_in_md
+    question: Do you have this specific string "2.7" in parsed markdown file
+    correct_answer: true
+    answer: null
   - type: voltage_max
     question: Voltage max (V)
     correct_answer: 4.3
     answer: '4.3'
+  - type: voltage_max_in_md
+    question: Do you have this specific string "4.3" in parsed markdown file
+    correct_answer: true
+    answer: null
   - type: capacity
     question: First charge capacity (mAh/g)
     correct_answer: 201.0
-    answer: 201.3
+    answer: 207
+  - type: capacity_in_md
+    question: Do you have this specific string "201.0" in parsed markdown file
+    correct_answer: true
+    answer: null
   - type: coulombic_efficiency
     question: First cycle Coulombic efficiency (%)
     correct_answer: 88.0
-    answer: 88.4
+    answer: 76.6
+  - type: coulombic_efficiency_in_md
+    question: Do you have this specific string "88.0" in parsed markdown file
+    correct_answer: true
+    answer: null
 - doi: 10.1002/adma.202003040
   file: pdfs/Boosting Reaction Homogeneity in High_Energy Lithium_Ion Battery Cathode
     Materials.pdf
@@ -178,22 +298,42 @@
   - type: voltage
     question: Voltage range (V)
     correct_answer: 3.0-4.3
-    answer: 3.0-4.3
+    answer: 2.8-4.2
+  - type: voltage_in_md
+    question: Do you have this specific string "3.0-4.3" in parsed markdown file
+    correct_answer: true
+    answer: null
   - type: voltage_min
     question: Voltage min (V)
     correct_answer: 3.0
-    answer: '3.0'
+    answer: '2.8'
+  - type: voltage_min_in_md
+    question: Do you have this specific string "3.0" in parsed markdown file
+    correct_answer: true
+    answer: null
   - type: voltage_max
     question: Voltage max (V)
     correct_answer: 4.3
-    answer: '4.3'
+    answer: '4.2'
+  - type: voltage_max_in_md
+    question: Do you have this specific string "4.3" in parsed markdown file
+    correct_answer: true
+    answer: null
   - type: capacity
     question: First charge capacity (mAh/g)
     correct_answer: 205.0
     answer: 205
+  - type: capacity_in_md
+    question: Do you have this specific string "205.0" in parsed markdown file
+    correct_answer: true
+    answer: null
   - type: coulombic_efficiency
     question: First cycle Coulombic efficiency (%)
     correct_answer: 91.0
+    answer: null
+  - type: coulombic_efficiency_in_md
+    question: Do you have this specific string "91.0" in parsed markdown file
+    correct_answer: true
     answer: null
 - doi: 10.1039/c8qm00326b
   file: pdfs/A novel hierarchical precursor of densely integrated hydroxide nanoflakes
@@ -208,22 +348,42 @@
     question: Voltage range (V)
     correct_answer: 2.8-4.3
     answer: 2.8-4.3
+  - type: voltage_in_md
+    question: Do you have this specific string "2.8-4.3" in parsed markdown file
+    correct_answer: true
+    answer: null
   - type: voltage_min
     question: Voltage min (V)
     correct_answer: 2.8
     answer: '2.8'
+  - type: voltage_min_in_md
+    question: Do you have this specific string "2.8" in parsed markdown file
+    correct_answer: true
+    answer: null
   - type: voltage_max
     question: Voltage max (V)
     correct_answer: 4.3
     answer: '4.3'
+  - type: voltage_max_in_md
+    question: Do you have this specific string "4.3" in parsed markdown file
+    correct_answer: true
+    answer: null
   - type: capacity
     question: First charge capacity (mAh/g)
     correct_answer: 201.0
+    answer: 201.35
+  - type: capacity_in_md
+    question: Do you have this specific string "201.0" in parsed markdown file
+    correct_answer: true
     answer: null
   - type: coulombic_efficiency
     question: First cycle Coulombic efficiency (%)
     correct_answer: 80.0
     answer: 79.9
+  - type: coulombic_efficiency_in_md
+    question: Do you have this specific string "80.0" in parsed markdown file
+    correct_answer: true
+    answer: null
 - doi: 10.1016/j.nanoen.2018.09.066
   file: pdfs/A new insight into continuous performance decay mechanism of Ni-rich
     layered oxide cathode for high energy lithium ion batteries.pdf
@@ -236,21 +396,41 @@
     question: Voltage range (V)
     correct_answer: 2.0-4.5
     answer: 1.0-4.8
+  - type: voltage_in_md
+    question: Do you have this specific string "2.0-4.5" in parsed markdown file
+    correct_answer: true
+    answer: null
   - type: voltage_min
     question: Voltage min (V)
     correct_answer: 2.0
     answer: '1.0'
+  - type: voltage_min_in_md
+    question: Do you have this specific string "2.0" in parsed markdown file
+    correct_answer: true
+    answer: null
   - type: voltage_max
     question: Voltage max (V)
     correct_answer: 4.5
     answer: '4.8'
+  - type: voltage_max_in_md
+    question: Do you have this specific string "4.5" in parsed markdown file
+    correct_answer: true
+    answer: null
   - type: capacity
     question: First charge capacity (mAh/g)
     correct_answer: 216.0
     answer: 215.6
+  - type: capacity_in_md
+    question: Do you have this specific string "216.0" in parsed markdown file
+    correct_answer: true
+    answer: null
   - type: coulombic_efficiency
     question: First cycle Coulombic efficiency (%)
     correct_answer: 88.0
+    answer: null
+  - type: coulombic_efficiency_in_md
+    question: Do you have this specific string "88.0" in parsed markdown file
+    correct_answer: true
     answer: null
 - doi: 10.1016/j.jpowsour.2018.08.006
   file: pdfs/Compositional core-shell design by nickel leaching on the surface of
@@ -264,21 +444,41 @@
     question: Voltage range (V)
     correct_answer: 2.7-4.3
     answer: null
+  - type: voltage_in_md
+    question: Do you have this specific string "2.7-4.3" in parsed markdown file
+    correct_answer: true
+    answer: null
   - type: voltage_min
     question: Voltage min (V)
     correct_answer: 2.7
+    answer: null
+  - type: voltage_min_in_md
+    question: Do you have this specific string "2.7" in parsed markdown file
+    correct_answer: true
     answer: null
   - type: voltage_max
     question: Voltage max (V)
     correct_answer: 4.3
     answer: null
+  - type: voltage_max_in_md
+    question: Do you have this specific string "4.3" in parsed markdown file
+    correct_answer: true
+    answer: null
   - type: capacity
     question: First charge capacity (mAh/g)
     correct_answer: 185.0
     answer: null
+  - type: capacity_in_md
+    question: Do you have this specific string "185.0" in parsed markdown file
+    correct_answer: true
+    answer: null
   - type: coulombic_efficiency
     question: First cycle Coulombic efficiency (%)
     correct_answer: 84.0
+    answer: null
+  - type: coulombic_efficiency_in_md
+    question: Do you have this specific string "84.0" in parsed markdown file
+    correct_answer: true
     answer: null
 - doi: 10.1002/aenm.201701682
   file: pdfs/From Surface ZrO_sub_2__sub_ Coating to Bulk Zr Doping by High Temperature
@@ -293,49 +493,41 @@
     question: Voltage range (V)
     correct_answer: 2.8-4.3
     answer: 2.8-4.3
+  - type: voltage_in_md
+    question: Do you have this specific string "2.8-4.3" in parsed markdown file
+    correct_answer: true
+    answer: null
   - type: voltage_min
     question: Voltage min (V)
     correct_answer: 2.8
     answer: '2.8'
+  - type: voltage_min_in_md
+    question: Do you have this specific string "2.8" in parsed markdown file
+    correct_answer: true
+    answer: null
   - type: voltage_max
     question: Voltage max (V)
     correct_answer: 4.3
     answer: '4.3'
+  - type: voltage_max_in_md
+    question: Do you have this specific string "4.3" in parsed markdown file
+    correct_answer: true
+    answer: null
   - type: capacity
     question: First charge capacity (mAh/g)
     correct_answer: 180.0
+    answer: null
+  - type: capacity_in_md
+    question: Do you have this specific string "180.0" in parsed markdown file
+    correct_answer: true
     answer: null
   - type: coulombic_efficiency
     question: First cycle Coulombic efficiency (%)
     correct_answer: 95.0
     answer: null
-- doi: 10.1021/acsenergylett.8b02302
-  file: pdfs/Structural and Electrochemical Aspects of LiNi_sub_0.8__sub_Co_sub_0.1__sub_Mn_sub_0.1__sub_O_sub_2__sub_
-    Cathode Materials Doped by Various Cations.pdf
-  tasks:
-  - type: doi
-    question: Укажите DOI статьи.
-    correct_answer: 10.1021/acsenergylett.8b02302
-    answer: 10.1021/acsenergylett.8b02302
-  - type: voltage
-    question: Voltage range (V)
-    correct_answer: 2.8-4.3
-    answer: 3.6-4.3
-  - type: voltage_min
-    question: Voltage min (V)
-    correct_answer: 2.8
-    answer: '3.6'
-  - type: voltage_max
-    question: Voltage max (V)
-    correct_answer: 4.3
-    answer: '4.3'
-  - type: capacity
-    question: First charge capacity (mAh/g)
-    correct_answer: 194.0
-    answer: null
-  - type: coulombic_efficiency
-    question: First cycle Coulombic efficiency (%)
-    correct_answer: null
+  - type: coulombic_efficiency_in_md
+    question: Do you have this specific string "95.0" in parsed markdown file
+    correct_answer: true
     answer: null
 - doi: 10.1016/j.jallcom.2020.154571
   file: pdfs/Cellulose nanofiber assisted hydrothermal synthesis of Ni-rich cathode
@@ -349,21 +541,41 @@
     question: Voltage range (V)
     correct_answer: 2.7-4.5
     answer: 2.7-4.5
+  - type: voltage_in_md
+    question: Do you have this specific string "2.7-4.5" in parsed markdown file
+    correct_answer: true
+    answer: null
   - type: voltage_min
     question: Voltage min (V)
     correct_answer: 2.7
     answer: '2.7'
+  - type: voltage_min_in_md
+    question: Do you have this specific string "2.7" in parsed markdown file
+    correct_answer: true
+    answer: null
   - type: voltage_max
     question: Voltage max (V)
     correct_answer: 4.5
     answer: '4.5'
+  - type: voltage_max_in_md
+    question: Do you have this specific string "4.5" in parsed markdown file
+    correct_answer: true
+    answer: null
   - type: capacity
     question: First charge capacity (mAh/g)
     correct_answer: 198.0
+    answer: 133.1
+  - type: capacity_in_md
+    question: Do you have this specific string "198.0" in parsed markdown file
+    correct_answer: true
     answer: null
   - type: coulombic_efficiency
     question: First cycle Coulombic efficiency (%)
     correct_answer: 72.0
+    answer: null
+  - type: coulombic_efficiency_in_md
+    question: Do you have this specific string "72.0" in parsed markdown file
+    correct_answer: true
     answer: null
 - doi: 10.1016/j.jechem.2017.11.025
   file: pdfs/Spray pyrolysis synthesis of nickel-rich layered cathodes LiNi 1_2 x
@@ -377,21 +589,41 @@
     question: Voltage range (V)
     correct_answer: 2.8-4.3
     answer: null
+  - type: voltage_in_md
+    question: Do you have this specific string "2.8-4.3" in parsed markdown file
+    correct_answer: true
+    answer: null
   - type: voltage_min
     question: Voltage min (V)
     correct_answer: 2.8
+    answer: null
+  - type: voltage_min_in_md
+    question: Do you have this specific string "2.8" in parsed markdown file
+    correct_answer: true
     answer: null
   - type: voltage_max
     question: Voltage max (V)
     correct_answer: 4.3
     answer: null
+  - type: voltage_max_in_md
+    question: Do you have this specific string "4.3" in parsed markdown file
+    correct_answer: true
+    answer: null
   - type: capacity
     question: First charge capacity (mAh/g)
     correct_answer: 193.0
     answer: null
+  - type: capacity_in_md
+    question: Do you have this specific string "193.0" in parsed markdown file
+    correct_answer: true
+    answer: null
   - type: coulombic_efficiency
     question: First cycle Coulombic efficiency (%)
     correct_answer: 97.0
+    answer: null
+  - type: coulombic_efficiency_in_md
+    question: Do you have this specific string "97.0" in parsed markdown file
+    correct_answer: true
     answer: null
 - doi: 10.1016/j.jpowsour.2016.12.095
   file: pdfs/A short process for the efficient utilization of transition-metal chlorides
@@ -405,22 +637,42 @@
     question: Voltage range (V)
     correct_answer: 2.8-4.3
     answer: 2.8-4.3
+  - type: voltage_in_md
+    question: Do you have this specific string "2.8-4.3" in parsed markdown file
+    correct_answer: true
+    answer: null
   - type: voltage_min
     question: Voltage min (V)
     correct_answer: 2.8
     answer: '2.8'
+  - type: voltage_min_in_md
+    question: Do you have this specific string "2.8" in parsed markdown file
+    correct_answer: true
+    answer: null
   - type: voltage_max
     question: Voltage max (V)
     correct_answer: 4.3
     answer: '4.3'
+  - type: voltage_max_in_md
+    question: Do you have this specific string "4.3" in parsed markdown file
+    correct_answer: true
+    answer: null
   - type: capacity
     question: First charge capacity (mAh/g)
     correct_answer: 205.0
     answer: 205.1
+  - type: capacity_in_md
+    question: Do you have this specific string "205.0" in parsed markdown file
+    correct_answer: true
+    answer: null
   - type: coulombic_efficiency
     question: First cycle Coulombic efficiency (%)
     correct_answer: 81.0
     answer: 81.1
+  - type: coulombic_efficiency_in_md
+    question: Do you have this specific string "81.0" in parsed markdown file
+    correct_answer: true
+    answer: null
 - doi: 10.1016/j.jpowsour.2005.11.083
   file: pdfs/Synthesis and electrochemical properties of Li_Ni0.8Co0.1Mn0.1_O2 and
     Li_Ni0.8Co0.2_O2 via co-precipitation.pdf
@@ -433,49 +685,41 @@
     question: Voltage range (V)
     correct_answer: 3.0-4.3
     answer: 3.0-4.3
+  - type: voltage_in_md
+    question: Do you have this specific string "3.0-4.3" in parsed markdown file
+    correct_answer: true
+    answer: null
   - type: voltage_min
     question: Voltage min (V)
     correct_answer: 3.0
     answer: '3.0'
+  - type: voltage_min_in_md
+    question: Do you have this specific string "3.0" in parsed markdown file
+    correct_answer: true
+    answer: null
   - type: voltage_max
     question: Voltage max (V)
     correct_answer: 4.3
     answer: '4.3'
+  - type: voltage_max_in_md
+    question: Do you have this specific string "4.3" in parsed markdown file
+    correct_answer: true
+    answer: null
   - type: capacity
     question: First charge capacity (mAh/g)
     correct_answer: 198.0
     answer: 198
+  - type: capacity_in_md
+    question: Do you have this specific string "198.0" in parsed markdown file
+    correct_answer: true
+    answer: null
   - type: coulombic_efficiency
     question: First cycle Coulombic efficiency (%)
     correct_answer: 86.0
     answer: null
-- doi: 10.1016/s1003-6326(10)60056-8
-  file: pdfs/Synthesis of LiNi0.8Co0.1Mn0.1O2 cathode material by chloride co-precipitation
-    method.pdf
-  tasks:
-  - type: doi
-    question: Укажите DOI статьи.
-    correct_answer: 10.1016/s1003-6326(10)60056-8
-    answer: null
-  - type: voltage
-    question: Voltage range (V)
-    correct_answer: 2.7-4.3
-    answer: 2.7-4.3
-  - type: voltage_min
-    question: Voltage min (V)
-    correct_answer: 2.7
-    answer: '2.7'
-  - type: voltage_max
-    question: Voltage max (V)
-    correct_answer: 4.3
-    answer: '4.3'
-  - type: capacity
-    question: First charge capacity (mAh/g)
-    correct_answer: 184.0
-    answer: 184
-  - type: coulombic_efficiency
-    question: First cycle Coulombic efficiency (%)
-    correct_answer: null
+  - type: coulombic_efficiency_in_md
+    question: Do you have this specific string "86.0" in parsed markdown file
+    correct_answer: true
     answer: null
 - doi: 10.1016/j.ceramint.2015.08.159
   file: pdfs/Enhanced electrochemical performance of LiNi0.8Co0.1Mn0.1O2 cathode materials
@@ -489,21 +733,41 @@
     question: Voltage range (V)
     correct_answer: 2.7-4.3
     answer: 2.8-4.3
+  - type: voltage_in_md
+    question: Do you have this specific string "2.7-4.3" in parsed markdown file
+    correct_answer: true
+    answer: null
   - type: voltage_min
     question: Voltage min (V)
     correct_answer: 2.7
     answer: '2.8'
+  - type: voltage_min_in_md
+    question: Do you have this specific string "2.7" in parsed markdown file
+    correct_answer: true
+    answer: null
   - type: voltage_max
     question: Voltage max (V)
     correct_answer: 4.3
     answer: '4.3'
+  - type: voltage_max_in_md
+    question: Do you have this specific string "4.3" in parsed markdown file
+    correct_answer: true
+    answer: null
   - type: capacity
     question: First charge capacity (mAh/g)
     correct_answer: 191.0
     answer: 191.2
+  - type: capacity_in_md
+    question: Do you have this specific string "191.0" in parsed markdown file
+    correct_answer: true
+    answer: null
   - type: coulombic_efficiency
     question: First cycle Coulombic efficiency (%)
     correct_answer: 87.0
+    answer: null
+  - type: coulombic_efficiency_in_md
+    question: Do you have this specific string "87.0" in parsed markdown file
+    correct_answer: true
     answer: null
 - doi: 10.1016/j.electacta.2016.07.040
   file: pdfs/Synthesis and electrochemical properties of LiNi0.8CoxMn0.2-xO2 positive-electrode
@@ -517,21 +781,41 @@
     question: Voltage range (V)
     correct_answer: 2.75-4.3
     answer: 2.75-4.3
+  - type: voltage_in_md
+    question: Do you have this specific string "2.75-4.3" in parsed markdown file
+    correct_answer: true
+    answer: null
   - type: voltage_min
     question: Voltage min (V)
     correct_answer: 2.75
     answer: '2.75'
+  - type: voltage_min_in_md
+    question: Do you have this specific string "2.75" in parsed markdown file
+    correct_answer: true
+    answer: null
   - type: voltage_max
     question: Voltage max (V)
     correct_answer: 4.3
     answer: '4.3'
+  - type: voltage_max_in_md
+    question: Do you have this specific string "4.3" in parsed markdown file
+    correct_answer: true
+    answer: null
   - type: capacity
     question: First charge capacity (mAh/g)
     correct_answer: 185.0
     answer: null
+  - type: capacity_in_md
+    question: Do you have this specific string "185.0" in parsed markdown file
+    correct_answer: true
+    answer: null
   - type: coulombic_efficiency
     question: First cycle Coulombic efficiency (%)
     correct_answer: 84.0
+    answer: null
+  - type: coulombic_efficiency_in_md
+    question: Do you have this specific string "84.0" in parsed markdown file
+    correct_answer: true
     answer: null
 - doi: 10.1021/acsami.9b14729
   file: pdfs/Targeted Surface Doping with Reversible Local Environment Improves Oxygen
@@ -545,19 +829,415 @@
     question: Voltage range (V)
     correct_answer: 2.5-4.5
     answer: 2.5-4.5
+  - type: voltage_in_md
+    question: Do you have this specific string "2.5-4.5" in parsed markdown file
+    correct_answer: true
+    answer: null
   - type: voltage_min
     question: Voltage min (V)
     correct_answer: 2.5
     answer: '2.5'
+  - type: voltage_min_in_md
+    question: Do you have this specific string "2.5" in parsed markdown file
+    correct_answer: true
+    answer: null
   - type: voltage_max
     question: Voltage max (V)
     correct_answer: 4.5
     answer: '4.5'
+  - type: voltage_max_in_md
+    question: Do you have this specific string "4.5" in parsed markdown file
+    correct_answer: true
+    answer: null
   - type: capacity
     question: First charge capacity (mAh/g)
     correct_answer: 208.0
     answer: null
+  - type: capacity_in_md
+    question: Do you have this specific string "208.0" in parsed markdown file
+    correct_answer: true
+    answer: null
   - type: coulombic_efficiency
     question: First cycle Coulombic efficiency (%)
     correct_answer: 86.0
+    answer: null
+  - type: coulombic_efficiency_in_md
+    question: Do you have this specific string "86.0" in parsed markdown file
+    correct_answer: true
+    answer: null
+- doi: 10.1016/j.jallcom.2012.01.004
+  file: pdfs/10.1016%2Fj.jallcom.2012.01.004.pdf
+  tasks:
+  - type: doi
+    question: Укажите DOI статьи.
+    correct_answer: 10.1016/j.jallcom.2012.01.004
+    answer: 10.1016/j.jallcom.2012.01.004
+  - type: voltage
+    question: Voltage range (V)
+    correct_answer: 2.7-4.3
+    answer: 2.7-4.3
+  - type: voltage_in_md
+    question: Do you have this specific string "2.7-4.3" in parsed markdown file
+    correct_answer: true
+    answer: null
+  - type: voltage_min
+    question: Voltage min (V)
+    correct_answer: 2.7
+    answer: '2.7'
+  - type: voltage_min_in_md
+    question: Do you have this specific string "2.7" in parsed markdown file
+    correct_answer: true
+    answer: null
+  - type: voltage_max
+    question: Voltage max (V)
+    correct_answer: 4.3
+    answer: '4.3'
+  - type: voltage_max_in_md
+    question: Do you have this specific string "4.3" in parsed markdown file
+    correct_answer: true
+    answer: null
+  - type: capacity
+    question: First charge capacity (mAh/g)
+    correct_answer: 192.0
+    answer: 202.5
+  - type: capacity_in_md
+    question: Do you have this specific string "192.0" in parsed markdown file
+    correct_answer: true
+    answer: null
+  - type: coulombic_efficiency
+    question: First cycle Coulombic efficiency (%)
+    correct_answer: 76.0
+    answer: 87.7
+  - type: coulombic_efficiency_in_md
+    question: Do you have this specific string "76.0" in parsed markdown file
+    correct_answer: true
+    answer: null
+- doi: 10.1016/j.electacta.2009.01.048
+  file: pdfs/10.1016%2Fj.electacta.2009.01.048.pdf
+  tasks:
+  - type: doi
+    question: Укажите DOI статьи.
+    correct_answer: 10.1016/j.electacta.2009.01.048
+    answer: 10.1016/j.electacta.2009.01.048
+  - type: voltage
+    question: Voltage range (V)
+    correct_answer: 3.0-4.3
+    answer: 3.0-4.3
+  - type: voltage_in_md
+    question: Do you have this specific string "3.0-4.3" in parsed markdown file
+    correct_answer: true
+    answer: null
+  - type: voltage_min
+    question: Voltage min (V)
+    correct_answer: 3.0
+    answer: '3.0'
+  - type: voltage_min_in_md
+    question: Do you have this specific string "3.0" in parsed markdown file
+    correct_answer: true
+    answer: null
+  - type: voltage_max
+    question: Voltage max (V)
+    correct_answer: 4.3
+    answer: '4.3'
+  - type: voltage_max_in_md
+    question: Do you have this specific string "4.3" in parsed markdown file
+    correct_answer: true
+    answer: null
+  - type: capacity
+    question: First charge capacity (mAh/g)
+    correct_answer: 201.0
+    answer: 201.1
+  - type: capacity_in_md
+    question: Do you have this specific string "201.0" in parsed markdown file
+    correct_answer: true
+    answer: null
+  - type: coulombic_efficiency
+    question: First cycle Coulombic efficiency (%)
+    correct_answer: 93.0
+    answer: null
+  - type: coulombic_efficiency_in_md
+    question: Do you have this specific string "93.0" in parsed markdown file
+    correct_answer: true
+    answer: null
+- doi: 10.1021/acsami.0c07931
+  file: pdfs/10.1021%2Facsami.0c07931.pdf
+  tasks:
+  - type: doi
+    question: Укажите DOI статьи.
+    correct_answer: 10.1021/acsami.0c07931
+    answer: 10.1021/acsami.0c07931
+  - type: voltage
+    question: Voltage range (V)
+    correct_answer: 2.7-4.5
+    answer: 2.7-4.5
+  - type: voltage_in_md
+    question: Do you have this specific string "2.7-4.5" in parsed markdown file
+    correct_answer: true
+    answer: null
+  - type: voltage_min
+    question: Voltage min (V)
+    correct_answer: 2.7
+    answer: '2.7'
+  - type: voltage_min_in_md
+    question: Do you have this specific string "2.7" in parsed markdown file
+    correct_answer: true
+    answer: null
+  - type: voltage_max
+    question: Voltage max (V)
+    correct_answer: 4.5
+    answer: '4.5'
+  - type: voltage_max_in_md
+    question: Do you have this specific string "4.5" in parsed markdown file
+    correct_answer: true
+    answer: null
+  - type: capacity
+    question: First charge capacity (mAh/g)
+    correct_answer: 201.0
+    answer: 200.9
+  - type: capacity_in_md
+    question: Do you have this specific string "201.0" in parsed markdown file
+    correct_answer: true
+    answer: null
+  - type: coulombic_efficiency
+    question: First cycle Coulombic efficiency (%)
+    correct_answer: 99.0
+    answer: null
+  - type: coulombic_efficiency_in_md
+    question: Do you have this specific string "99.0" in parsed markdown file
+    correct_answer: true
+    answer: null
+- doi: 10.1016/j.jallcom.2019.07.176
+  file: pdfs/10.1016%2Fj.jallcom.2019.07.176.pdf
+  tasks:
+  - type: doi
+    question: Укажите DOI статьи.
+    correct_answer: 10.1016/j.jallcom.2019.07.176
+    answer: 10.1016/j.jallcom.2019.07.176
+  - type: voltage
+    question: Voltage range (V)
+    correct_answer: 2.75-4.5
+    answer: 2.75-4.5
+  - type: voltage_in_md
+    question: Do you have this specific string "2.75-4.5" in parsed markdown file
+    correct_answer: true
+    answer: null
+  - type: voltage_min
+    question: Voltage min (V)
+    correct_answer: 2.75
+    answer: '2.75'
+  - type: voltage_min_in_md
+    question: Do you have this specific string "2.75" in parsed markdown file
+    correct_answer: true
+    answer: null
+  - type: voltage_max
+    question: Voltage max (V)
+    correct_answer: 4.5
+    answer: '4.5'
+  - type: voltage_max_in_md
+    question: Do you have this specific string "4.5" in parsed markdown file
+    correct_answer: true
+    answer: null
+  - type: capacity
+    question: First charge capacity (mAh/g)
+    correct_answer: 203.0
+    answer: 202.5
+  - type: capacity_in_md
+    question: Do you have this specific string "203.0" in parsed markdown file
+    correct_answer: true
+    answer: null
+  - type: coulombic_efficiency
+    question: First cycle Coulombic efficiency (%)
+    correct_answer: 86.0
+    answer: 85.7
+  - type: coulombic_efficiency_in_md
+    question: Do you have this specific string "86.0" in parsed markdown file
+    correct_answer: true
+    answer: null
+- doi: 10.1016/j.electacta.2016.06.110
+  file: pdfs/10.1016%2Fj.electacta.2016.06.110.pdf
+  tasks:
+  - type: doi
+    question: Укажите DOI статьи.
+    correct_answer: 10.1016/j.electacta.2016.06.110
+    answer: 10.1016/j.electacta.2016.06.110
+  - type: voltage
+    question: Voltage range (V)
+    correct_answer: 2.8-4.3
+    answer: 2.8-4.3
+  - type: voltage_in_md
+    question: Do you have this specific string "2.8-4.3" in parsed markdown file
+    correct_answer: true
+    answer: null
+  - type: voltage_min
+    question: Voltage min (V)
+    correct_answer: 2.8
+    answer: '2.8'
+  - type: voltage_min_in_md
+    question: Do you have this specific string "2.8" in parsed markdown file
+    correct_answer: true
+    answer: null
+  - type: voltage_max
+    question: Voltage max (V)
+    correct_answer: 4.3
+    answer: '4.3'
+  - type: voltage_max_in_md
+    question: Do you have this specific string "4.3" in parsed markdown file
+    correct_answer: true
+    answer: null
+  - type: capacity
+    question: First charge capacity (mAh/g)
+    correct_answer: 190.0
+    answer: 190.2
+  - type: capacity_in_md
+    question: Do you have this specific string "190.0" in parsed markdown file
+    correct_answer: true
+    answer: null
+  - type: coulombic_efficiency
+    question: First cycle Coulombic efficiency (%)
+    correct_answer: 81.0
+    answer: 81.2
+  - type: coulombic_efficiency_in_md
+    question: Do you have this specific string "81.0" in parsed markdown file
+    correct_answer: true
+    answer: null
+- doi: 10.1021/acsami.8b13766
+  file: pdfs/10.1021%2Facsami.8b13766.pdf
+  tasks:
+  - type: doi
+    question: Укажите DOI статьи.
+    correct_answer: 10.1021/acsami.8b13766
+    answer: 10.1021/acsami.8b13766
+  - type: voltage
+    question: Voltage range (V)
+    correct_answer: 3.0-4.3
+    answer: 3.0-4.3
+  - type: voltage_in_md
+    question: Do you have this specific string "3.0-4.3" in parsed markdown file
+    correct_answer: true
+    answer: null
+  - type: voltage_min
+    question: Voltage min (V)
+    correct_answer: 3.0
+    answer: '3.0'
+  - type: voltage_min_in_md
+    question: Do you have this specific string "3.0" in parsed markdown file
+    correct_answer: true
+    answer: null
+  - type: voltage_max
+    question: Voltage max (V)
+    correct_answer: 4.3
+    answer: '4.3'
+  - type: voltage_max_in_md
+    question: Do you have this specific string "4.3" in parsed markdown file
+    correct_answer: true
+    answer: null
+  - type: capacity
+    question: First charge capacity (mAh/g)
+    correct_answer: 199.0
+    answer: 198.9
+  - type: capacity_in_md
+    question: Do you have this specific string "199.0" in parsed markdown file
+    correct_answer: true
+    answer: null
+  - type: coulombic_efficiency
+    question: First cycle Coulombic efficiency (%)
+    correct_answer: 89.0
+    answer: 88.9
+  - type: coulombic_efficiency_in_md
+    question: Do you have this specific string "89.0" in parsed markdown file
+    correct_answer: true
+    answer: null
+- doi: 10.1021/acsami.0c10799
+  file: pdfs/10.1021%2Facsami.0c10799.pdf
+  tasks:
+  - type: doi
+    question: Укажите DOI статьи.
+    correct_answer: 10.1021/acsami.0c10799
+    answer: 10.1021/acsami.0c10799
+  - type: voltage
+    question: Voltage range (V)
+    correct_answer: 3.0-4.25
+    answer: 3.0-4.25
+  - type: voltage_in_md
+    question: Do you have this specific string "3.0-4.25" in parsed markdown file
+    correct_answer: true
+    answer: null
+  - type: voltage_min
+    question: Voltage min (V)
+    correct_answer: 3.0
+    answer: '3.0'
+  - type: voltage_min_in_md
+    question: Do you have this specific string "3.0" in parsed markdown file
+    correct_answer: true
+    answer: null
+  - type: voltage_max
+    question: Voltage max (V)
+    correct_answer: 4.25
+    answer: '4.25'
+  - type: voltage_max_in_md
+    question: Do you have this specific string "4.25" in parsed markdown file
+    correct_answer: true
+    answer: null
+  - type: capacity
+    question: First charge capacity (mAh/g)
+    correct_answer: 187.0
+    answer: null
+  - type: capacity_in_md
+    question: Do you have this specific string "187.0" in parsed markdown file
+    correct_answer: true
+    answer: null
+  - type: coulombic_efficiency
+    question: First cycle Coulombic efficiency (%)
+    correct_answer: 85.0
+    answer: null
+  - type: coulombic_efficiency_in_md
+    question: Do you have this specific string "85.0" in parsed markdown file
+    correct_answer: true
+    answer: null
+- doi: 10.1021/acsami.9b04050
+  file: pdfs/10.1021%2Facsami.9b04050.pdf
+  tasks:
+  - type: doi
+    question: Укажите DOI статьи.
+    correct_answer: 10.1021/acsami.9b04050
+    answer: 10.1021/acsami.9b04050
+  - type: voltage
+    question: Voltage range (V)
+    correct_answer: 2.8-4.3
+    answer: 2.8-4.3
+  - type: voltage_in_md
+    question: Do you have this specific string "2.8-4.3" in parsed markdown file
+    correct_answer: true
+    answer: null
+  - type: voltage_min
+    question: Voltage min (V)
+    correct_answer: 2.8
+    answer: '2.8'
+  - type: voltage_min_in_md
+    question: Do you have this specific string "2.8" in parsed markdown file
+    correct_answer: true
+    answer: null
+  - type: voltage_max
+    question: Voltage max (V)
+    correct_answer: 4.3
+    answer: '4.3'
+  - type: voltage_max_in_md
+    question: Do you have this specific string "4.3" in parsed markdown file
+    correct_answer: true
+    answer: null
+  - type: capacity
+    question: First charge capacity (mAh/g)
+    correct_answer: 217.0
+    answer: 198
+  - type: capacity_in_md
+    question: Do you have this specific string "217.0" in parsed markdown file
+    correct_answer: true
+    answer: null
+  - type: coulombic_efficiency
+    question: First cycle Coulombic efficiency (%)
+    correct_answer: 100.0
+    answer: 90.4
+  - type: coulombic_efficiency_in_md
+    question: Do you have this specific string "100.0" in parsed markdown file
+    correct_answer: true
     answer: null

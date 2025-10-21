@@ -1,8 +1,70 @@
-![Image](/mnt/local/tester/docling/v4/metareview_agent/eval/md_granite_2b/md_default/Synthesis and electrochemical properties of Li_Ni0.8Co0.1Mn0.1_O2 and Li_Ni0.8Co0.2_O2 via co-precipitation_artifacts/image_000000_c94d297ee9d99eb33211f8b73abc50afe03c1d1a4e3f427e01f93954e5d0697f.png)
+![Figure 1](figures/Synthesis and electrochemical properties of Li_Ni0.8Co0.1Mn0.1_O2 and Li_Ni0.8Co0.2_O2 via co-precipitation-figure-001.png)
+
+**Chart-QA (NMC811, chart-only) JSON:**
+
+```json
+{
+  "article_title": null,
+  "doi": null,
+  "voltage_range_v": null,
+  "first_discharge_capacity_mAh_g": null,
+  "initial_coulombic_efficiency_pct": null,
+  "relevance": "nmc811"
+}
+```
+
+**Answer (custom question):**
+
+1) **Type & layout** (chart/diagram/photo; subplots)
+The image is a monochromatic logo with a stylized tree and a figure. It does not contain any axes, subplots, or data points.
+
+2) **Axes** — titles, units, ranges, and ALL tick labels (verbatim)
+There are no axes in the image.
+
+3) **Legend/series** — exact series names and colors/patterns
+There is no legend in the image.
+
+4) **Data points** — list EVERY value you can read. For grouped bars or multi-series lines, enumerate by group/series. Quote digits exactly as shown (do NOT round). If unreadable, write `unreadable`.
+There are no data points in the image.
+
+5) **Text in image** — any labels, callouts, numbers, table cells
+The text in the image reads "ELSEVIER" in large, bold, uppercase letters. There is also a small text above the tree that reads "IN NO SICUIT" in a smaller, italicized font.
+
 
 Available online at www.sciencedirect.com
 
-![Image](/mnt/local/tester/docling/v4/metareview_agent/eval/md_granite_2b/md_default/Synthesis and electrochemical properties of Li_Ni0.8Co0.1Mn0.1_O2 and Li_Ni0.8Co0.2_O2 via co-precipitation_artifacts/image_000001_eb7dcbf65574276c2b2c161a284f0196c7aa26f68d864a5904f82bd351fa99b8.png)
+![Figure 2](figures/Synthesis and electrochemical properties of Li_Ni0.8Co0.1Mn0.1_O2 and Li_Ni0.8Co0.2_O2 via co-precipitation-figure-002.png)
+
+**Chart-QA (NMC811, chart-only) JSON:**
+
+```json
+{
+  "article_title": null,
+  "doi": null,
+  "voltage_range_v": null,
+  "first_discharge_capacity_mAh_g": null,
+  "initial_coulombic_efficiency_pct": null,
+  "relevance": "nmc811"
+}
+```
+
+**Answer (custom question):**
+
+**Type & layout**
+The image is a logo.
+
+**Axes**
+There are no axes in the image.
+
+**Legend/series**
+There is no legend or series in the image.
+
+**Data points**
+There are no data points in the image.
+
+**Text in image**
+The text in the image is "ScienceDirect". It is written in a sans-serif, sans-serif font. The text is black and is centered in the image. There are no other texts or callouts in the image.
+
 
 Journal of Power Sources 159 (2006) 1328-1333
 
@@ -38,7 +100,46 @@ In this study, the synthesis and electrochemical properties of spherical Li[Ni0.
 
 The spherical [Ni0.8Co0.1Mn0.1](OH)2 and [Ni0.8Co0.2] (OH)2 powders were dried at 120 ◦ Cfor12htoremoveadsorbed water. Finally [Ni0.8Co0.2 -x Mn x ](OH)2 ( x =0, 0.1) was mixed with a stoichiometric amount of LiOH · H2O and preheated to 480 ◦ C for 5 h. It was then heated at 750 ◦ C for 20 h to
 
-![Image](/mnt/local/tester/docling/v4/metareview_agent/eval/md_granite_2b/md_default/Synthesis and electrochemical properties of Li_Ni0.8Co0.1Mn0.1_O2 and Li_Ni0.8Co0.2_O2 via co-precipitation_artifacts/image_000002_26d09ccf94735ab406624c6064c2d001a1683b9ff34143770c74ecb41c449c46.png)
+![Figure 3](figures/Synthesis and electrochemical properties of Li_Ni0.8Co0.1Mn0.1_O2 and Li_Ni0.8Co0.2_O2 via co-precipitation-figure-003.png)
+
+**Chart-QA (NMC811, chart-only) JSON:**
+
+```json
+{
+  "article_title": null,
+  "doi": null,
+  "voltage_range_v": null,
+  "first_discharge_capacity_mAh_g": null,
+  "initial_coulombic_efficiency_pct": null,
+  "relevance": "nmc811"
+}
+```
+
+**Answer (custom question):**
+
+**Type & layout**
+The image is a text-based graphic with a title and a series of words. It does not contain any chart, diagram, or photo. There are no subplots.
+
+**Axes**
+There are no axes in the image.
+
+**Legend/series**
+There is no legend or series in the image.
+
+**Data points**
+The image contains the following text:
+- "JOURNAL OF"
+- "POWER"
+- "SOURCES"
+
+**Text in image**
+The text in the image reads:
+- "JOURNAL OF"
+- "POWER"
+- "SOURCES"
+
+The text is arranged in a horizontal line with no additional spacing or alignment. There are no numerical values or tick labels present in the image.
+
 
 obtain spherical Li[Ni0.8Co0.1Mn0.1]O2 and Li[Ni0.8Co0.2]O2 powders.
 
@@ -62,11 +163,85 @@ The SEM images of Li[Ni0.8Co0.1Mn0.1]O2 and Li[Ni0.8Co0.2]O2 in Fig. 3 show that
 
 Fig. 1. SEM images: (a) low- and (b) high-magnification of pristine [Ni0.8Co0.1Mn0.1](OH)2; (c) low- and (d) high-magnification of [Ni0.8Co0.2](OH)2.
 
-![Image](/mnt/local/tester/docling/v4/metareview_agent/eval/md_granite_2b/md_default/Synthesis and electrochemical properties of Li_Ni0.8Co0.1Mn0.1_O2 and Li_Ni0.8Co0.2_O2 via co-precipitation_artifacts/image_000003_d6bc464afd22c4728f4149737f7a61eca114d9a7ae3e28a819bf03759e8a2bc6.png)
+![Figure 4](figures/Synthesis and electrochemical properties of Li_Ni0.8Co0.1Mn0.1_O2 and Li_Ni0.8Co0.2_O2 via co-precipitation-figure-004.png)
+
+**Caption (as in paper):** Fig. 1. SEM images: (a) low- and (b) high-magnification of pristine [Ni0.8Co0.1Mn0.1](OH)2; (c) low- and (d) high-magnification of [Ni0.8Co0.2](OH)2.
+
+**Chart-QA (NMC811, chart-only) JSON:**
+
+```json
+{
+  "article_title": null,
+  "doi": null,
+  "voltage_range_v": "15.0-15.0",
+  "first_discharge_capacity_mAh_g": null,
+  "initial_coulombic_efficiency_pct": null,
+  "relevance": "nmc811"
+}
+```
+
+**Answer (custom question):**
+
+**Type & layout**
+The image is a composite of four subplots arranged in a 2x2 grid. Each subplot contains a black and white image of a collection of spherical objects. The subplots are labeled (a), (b), (c), and (d) from left to right, top to bottom.
+
+**Axes**
+Each subplot has a scale bar indicating the size of the spherical objects. The scale bar is labeled with "SEM SFI 15.0kV" and has a length of 10µm. The x-axis is labeled "x400" and the y-axis is labeled "10µm WD15mm". The scale bar is also labeled with "1µm WD16mm" for the bottom right subplot.
+
+**Legend/series**
+There is no explicit legend in the image, but the subplots can be considered as a single series of images. The images show different magnifications and sizes of spherical objects.
+
+**Data points**
+The data points in the image are the spherical objects themselves. The image does not provide specific numerical values for the objects, only their size and shape.
+
+**Text in image**
+The text in the image includes the labels for the subplots and the scale bar. The labels for the subplots are (a), (b), (c), and (d). The scale bar is labeled "SEM SFI 15.0kV x400 10µm WD15mm" and "SEM SFI 15.0kV x4.000 1µm WD16mm".
+
 
 Fig. 2. XRD pattern of (a) [Ni0.8Co0.1Mn0.1](OH)2 and (b) [Ni0.8Co0.2](OH)2 powders.
 
-![Image](/mnt/local/tester/docling/v4/metareview_agent/eval/md_granite_2b/md_default/Synthesis and electrochemical properties of Li_Ni0.8Co0.1Mn0.1_O2 and Li_Ni0.8Co0.2_O2 via co-precipitation_artifacts/image_000004_2ed1a26618a6f1dac55dd714bcf132a44f506932268f4fe7953a301b26362d90.png)
+![Figure 5](figures/Synthesis and electrochemical properties of Li_Ni0.8Co0.1Mn0.1_O2 and Li_Ni0.8Co0.2_O2 via co-precipitation-figure-005.png)
+
+**Caption (as in paper):** Fig. 2. XRD pattern of (a) [Ni0.8Co0.1Mn0.1](OH)2 and (b) [Ni0.8Co0.2](OH)2 powders.
+
+**Chart-QA (NMC811, chart-only) JSON:**
+
+```json
+{
+  "article_title": "NMC811 Minimal Extractor (Chart-only)",
+  "doi": "null",
+  "voltage_range_v": "null",
+  "first_discharge_capacity_mAh_g": null,
+  "initial_coulombic_efficiency_pct": null,
+  "relevance": "nmc811"
+}
+```
+
+**Answer (custom question):**
+
+**Type & layout**
+The image is a line graph with two subplots labeled 'a' and 'b'. The x-axis is labeled 'Cu Kα 2θ' and the y-axis is labeled 'Intensity / A.U.'.
+
+**Axes**
+- The x-axis ranges from 10 to 80.
+- The y-axis ranges from 0 to 100.
+- The units for the y-axis are not explicitly stated, but it appears to be a count of intensity.
+
+**Legend/series**
+- Subplot 'a' has a red line with a label 'Intensity / A.U.'.
+- Subplot 'b' has a black line with a label 'Intensity / A.U.'.
+
+**Data points**
+- Subplot 'a':
+  - The data points are not clearly visible, but there are peaks at approximately 10, 20, 30, 40, 50, 60, 70, and 80.
+  - The peaks are labeled with numbers: 001, 010, 101, 110, 111, 108, and 201.
+- Subplot 'b':
+  - The data points are not clearly visible, but there are peaks at approximately 10, 20, 30, 40, 50, 60, 70, and 80.
+  - The peaks are labeled with numbers: 001, 010, 101, 110, 111, 108, and 201.
+
+**Text in image**
+- There is no additional text in the image.
+
 
 Table 1 Comparison of lattice parameters of [Ni0.8Co0.1Mn0.1](OH)2 and [Ni0.8Co0.2](OH)2 powders
 
@@ -77,7 +252,52 @@ Table 1 Comparison of lattice parameters of [Ni0.8Co0.1Mn0.1](OH)2 and [Ni0.8Co0
 
 Fig. 4. XRD pattern of Li[Ni0.8Co0.1Mn0.1]O2 and Li[Ni0.8Co0.2]O2 powders.
 
-![Image](/mnt/local/tester/docling/v4/metareview_agent/eval/md_granite_2b/md_default/Synthesis and electrochemical properties of Li_Ni0.8Co0.1Mn0.1_O2 and Li_Ni0.8Co0.2_O2 via co-precipitation_artifacts/image_000005_130e550c4d324e63136ec1575d009a50845bab9ae19f033b60441fb35dcb7faf.png)
+![Figure 6](figures/Synthesis and electrochemical properties of Li_Ni0.8Co0.1Mn0.1_O2 and Li_Ni0.8Co0.2_O2 via co-precipitation-figure-006.png)
+
+**Caption (as in paper):** Fig. 4. XRD pattern of Li[Ni0.8Co0.1Mn0.1]O2 and Li[Ni0.8Co0.2]O2 powders.
+
+**Chart-QA (NMC811, chart-only) JSON:**
+
+```json
+{
+  "article_title": "NMC811 Minimal Extractor (Chart-only)",
+  "doi": "null",
+  "voltage_range_v": "null",
+  "first_discharge_capacity_mAh_g": null,
+  "initial_coulombic_efficiency_pct": null,
+  "relevance": "nmc811"
+}
+```
+
+**Answer (custom question):**
+
+**Type & layout**
+The image is a chromatogram, which is a graphical representation of the results obtained from thin-layer chromatography (TLC). It consists of two main parts: a vertical line representing the retention time (in minutes) and a horizontal line representing the peak area (in arbitrary units, A.U.).
+
+**Axes**
+- **Y-axis (Intensity / A.U.)**: The vertical axis is labeled "Intensity / A.U." and has a range from 0 to 80. The tick labels are at intervals of 10 A.U.
+- **X-axis (Cu Kα 2θ)**: The horizontal axis is labeled "Cu Kα 2θ" and has a range from 10 to 80. The tick labels are at intervals of 10.
+
+**Legend/series**
+There is no explicit legend in the image, but the data points are labeled with their corresponding retention times and peak areas. The series are represented by black lines for the first set of data points and red lines for the second set.
+
+**Data points**
+- For the first set of data points (black line), the retention time and peak area values are as follows:
+  - 10.003 A.U. at 20.000 Cu Kα 2θ
+  - 10.004 A.U. at 40.000 Cu Kα 2θ
+  - 10.007 A.U. at 60.000 Cu Kα 2θ
+  - 10.010 A.U. at 70.000 Cu Kα 2θ
+  - 10.013 A.U. at 80.000 Cu Kα 2θ
+- For the second set of data points (red line), the retention time and peak area values are as follows:
+  - 10.000 A.U. at 20.000 Cu Kα 2θ
+  - 10.000 A.U. at 40.000 Cu Kα 2θ
+  - 10.000 A.U. at 60.000 Cu Kα 2θ
+  - 10.000 A.U. at 70.000 Cu Kα 2θ
+  - 10.000 A.U. at 80.000 Cu Kα 2θ
+
+**Text in image**
+There is no text in the image, only the chromatogram with the data points.
+
 
 Table 2 Comparison of lattice parameters of Li[Ni0.8Co0.1Mn0.1]O2 and Li[Ni0.8Co0.2]O2 powders
 
@@ -90,11 +310,96 @@ treatment process. The final compositions of Li:Ni:Co:Mn for the two powders wer
 
 Fig. 3. SEM images: (a) low- and (b) high-magnification of pristine Li[Ni0.8Co0.1Mn0.1]O; (c) low- and (d) high-magnification of Li[Ni0.8Co0.2]O2.
 
-![Image](/mnt/local/tester/docling/v4/metareview_agent/eval/md_granite_2b/md_default/Synthesis and electrochemical properties of Li_Ni0.8Co0.1Mn0.1_O2 and Li_Ni0.8Co0.2_O2 via co-precipitation_artifacts/image_000006_44ca38b8c595cd61b7fe1c5c849d9422affdf4cc4a24da0735d93654249c8a39.png)
+![Figure 7](figures/Synthesis and electrochemical properties of Li_Ni0.8Co0.1Mn0.1_O2 and Li_Ni0.8Co0.2_O2 via co-precipitation-figure-007.png)
+
+**Caption (as in paper):** Fig. 3. SEM images: (a) low- and (b) high-magnification of pristine Li[Ni0.8Co0.1Mn0.1]O; (c) low- and (d) high-magnification of Li[Ni0.8Co0.2]O2.
+
+**Chart-QA (NMC811, chart-only) JSON:**
+
+```json
+{
+  "article_title": null,
+  "doi": null,
+  "voltage_range_v": "15.0-15.0",
+  "first_discharge_capacity_mAh_g": null,
+  "initial_coulombic_efficiency_pct": null,
+  "relevance": "nmc811"
+}
+```
+
+**Answer (custom question):**
+
+**Type & layout**
+The image is a collection of four subplots arranged in a 2x2 grid. Each subplot contains a black and white image of a cluster of spherical particles. The subplots are labeled (a), (b), (c), and (d) from left to right, top to bottom.
+
+**Axes**
+Each subplot has a label indicating the type of imaging technique used:
+- (a) High-resolution electron microscopy (HR-SEM) with a voltage of 15.0 kV and a magnification of 500x.
+- (b) Scanning electron microscopy (SEM) with a voltage of 15.0 kV and a magnification of 4000x.
+- (c) High-resolution electron microscopy (HR-SEM) with a voltage of 15.0 kV and a magnification of 5000x.
+- (d) Scanning electron microscopy (SEM) with a voltage of 15.0 kV and a magnification of 6000x.
+
+**Legend/series**
+There is no explicit legend in the image, but the subplots are differentiated by the imaging technique used.
+
+**Data points**
+The data points in the image are not numerical values but rather the images themselves. However, the images show a cluster of spherical particles with varying sizes and surface textures.
+
+**Text in image**
+The text in the image includes the labels for the subplots and the imaging techniques used. There are no additional text labels or callouts within the image.
+
 
 Fig. 5. Differential capacity vs. voltage of (a) Li/Li[Ni0.8Co0.2]O2 and (b) Li/Li[Ni0.8Co0.1Mn0.1]O2 cell at the voltage range of 3.0-4.3 V .
 
-![Image](/mnt/local/tester/docling/v4/metareview_agent/eval/md_granite_2b/md_default/Synthesis and electrochemical properties of Li_Ni0.8Co0.1Mn0.1_O2 and Li_Ni0.8Co0.2_O2 via co-precipitation_artifacts/image_000007_c226705936dafee17e58ccbd32b02cd1cee4e73055c5bedf8f0fb8e552aba989.png)
+![Figure 8](figures/Synthesis and electrochemical properties of Li_Ni0.8Co0.1Mn0.1_O2 and Li_Ni0.8Co0.2_O2 via co-precipitation-figure-008.png)
+
+**Caption (as in paper):** Fig. 5. Differential capacity vs. voltage of (a) Li/Li[Ni0.8Co0.2]O2 and (b) Li/Li[Ni0.8Co0.1Mn0.1]O2 cell at the voltage range of 3.0-4.3 V .
+
+**Chart-QA (NMC811, chart-only) JSON:**
+
+```json
+{
+  "article_title": "NMC811 Minimal Extractor (Chart-only)",
+  "doi": "null",
+  "voltage_range_v": "3.0-4.2",
+  "first_discharge_capacity_mAh_g": null,
+  "initial_coulombic_efficiency_pct": null,
+  "relevance": "nmc811"
+}
+```
+
+**Answer (custom question):**
+
+**Type & layout**
+The image is a pair of subplots (a) and (b) arranged side by side, each displaying a differential capacity versus applied voltage (E/V) graph.
+
+**Axes**
+- **Subplot (a)**
+  - Title: Not explicitly stated, but it appears to be a differential capacity measurement.
+  - Y-axis: Labeled "Differential capacity/dQ dV^-1", with a range from -10 to 15.
+  - X-axis: Labeled "E/V", with a range from 3.0 to 4.2.
+  - There are two data series plotted: one solid line and one dashed line.
+  - The solid line is labeled "2cycle" and the dashed line is labeled "30cycle".
+  - There are two callouts: one for "2cycle" and another for "30cycle".
+
+- **Subplot (b)**
+  - Title: Not explicitly stated, but it appears to be a differential capacity measurement.
+  - Y-axis: Labeled "Differential capacity/dQ dV^-1", with a range from -10 to 15.
+  - X-axis: Labeled "E/V", with a range from 3.0 to 4.2.
+  - There are two data series plotted: one solid line and one dashed line.
+  - The solid line is labeled "2cycle" and the dashed line is labeled "30cycle".
+  - There are two callouts: one for "2cycle" and another for "30cycle".
+
+**Legend/series**
+- The legend is not present in the image, but the data series are indicated by labels "2cycle" and "30cycle" for both subplots.
+
+**Data points**
+- For subplot (a), the "2cycle" data series shows a peak at around E/V 3.6, with a differential capacity of approximately 10 dQ dV^-1. The "30cycle" data series shows a peak at around E/V 3.6, with a differential capacity of approximately 10 dQ dV^-1.
+- For subplot (b), the "2cycle" data series shows a peak at around E/V 3.6, with a differential capacity of approximately 10 dQ dV^-1. The "30cycle" data series shows a peak at around E/V 3.6, with a differential capacity of approximately 10 dQ dV^-1.
+
+**Text in image**
+- There is no additional text in the image, only the graph data and labels.
+
 
 to 2.8687 ˚ A and from 14.2482 to 14.2531 ˚ A, respectively. This can be attributed to the larger size of Mn 3+ (0.645 ˚ A) compared to Co 3+ (0.545 ˚ A). Due to the increase of lattice parameters, the c / a ratio of Li[Ni0.8Co0.1Mn0.1]O2 is smaller than that of Li[Ni0.8Co0.2]O2, and unit cell volume increased from 101.34 to 101.58 ˚ A 3 with substitution of Mn.
 
@@ -110,11 +415,85 @@ To observe long-term cycling properties, a carbon electrode was used as the nega
 
 Fig. 6. The initial charge-discharge curves of Li/Li[Ni0.8Co0.1Mn0.1]O2 and Li/Li[Ni0.8Co0.2]O2 cell in the voltage range of 3.0-4.3 V .
 
-![Image](/mnt/local/tester/docling/v4/metareview_agent/eval/md_granite_2b/md_default/Synthesis and electrochemical properties of Li_Ni0.8Co0.1Mn0.1_O2 and Li_Ni0.8Co0.2_O2 via co-precipitation_artifacts/image_000008_0cbafa014c545187b230522ca05fc72b8030541d10b43db05a9b0159e2b665ec.png)
+![Figure 9](figures/Synthesis and electrochemical properties of Li_Ni0.8Co0.1Mn0.1_O2 and Li_Ni0.8Co0.2_O2 via co-precipitation-figure-009.png)
+
+**Caption (as in paper):** Fig. 6. The initial charge-discharge curves of Li/Li[Ni0.8Co0.1Mn0.1]O2 and Li/Li[Ni0.8Co0.2]O2 cell in the voltage range of 3.0-4.3 V .
+
+**Chart-QA (NMC811, chart-only) JSON:**
+
+```json
+{
+  "article_title": "NMC811 Minimal Extractor (Chart-only)",
+  "doi": "null",
+  "voltage_range_v": "3.0-4.5",
+  "first_discharge_capacity_mAh_g": null,
+  "initial_coulombic_efficiency_pct": null,
+  "relevance": "nmc811"
+}
+```
+
+**Answer (custom question):**
+
+**Type & layout**
+The image is a line graph with a single vertical axis and a horizontal axis. The vertical axis is labeled "Voltage / V" and the horizontal axis is labeled "Capacity / mAh g-1".
+
+**Axes**
+- The vertical axis has a range from 3.0 to 4.5, with tick marks at 3.5, 4.0, and 4.5.
+- The horizontal axis has a range from 0 to 250, with tick marks at 0, 50, 100, 150, 200, and 250.
+
+**Legend/series**
+There is a legend in the lower left corner of the graph. It includes two series:
+- The first series is represented by a solid line with a black color and is labeled "Li[Ni0.8Co0.1Mn0.1]O2".
+- The second series is represented by a dashed line with a black color and is labeled "Li[Ni0.8Co0.2]O2".
+
+**Data points**
+The graph shows two data series plotted against the capacity of the battery. The data points for the first series (Li[Ni0.8Co0.1Mn0.1]O2) are consistently above the data points for the second series (Li[Ni0.8Co0.2]O2) across the entire range of capacities.
+
+**Text in image**
+There is no additional text in the image.
+
 
 Fig. 7. Specific discharge capacity vs. cycling number for Li/Li[Ni0.8Co0.1Mn0.1]O2 and Li/Li[Ni0.8Co0.2]O2 cell in the voltage range of 3.0-4.3 V.
 
-![Image](/mnt/local/tester/docling/v4/metareview_agent/eval/md_granite_2b/md_default/Synthesis and electrochemical properties of Li_Ni0.8Co0.1Mn0.1_O2 and Li_Ni0.8Co0.2_O2 via co-precipitation_artifacts/image_000009_dba169d7cfbd49b57b49b21177aead75e8ee812df7847d87467364da26c248e5.png)
+![Figure 10](figures/Synthesis and electrochemical properties of Li_Ni0.8Co0.1Mn0.1_O2 and Li_Ni0.8Co0.2_O2 via co-precipitation-figure-010.png)
+
+**Caption (as in paper):** Fig. 7. Specific discharge capacity vs. cycling number for Li/Li[Ni0.8Co0.1Mn0.1]O2 and Li/Li[Ni0.8Co0.2]O2 cell in the voltage range of 3.0-4.3 V.
+
+**Chart-QA (NMC811, chart-only) JSON:**
+
+```json
+{
+  "article_title": "NMC811 Minimal Extractor (Chart-only)",
+  "doi": "null",
+  "voltage_range_v": "null",
+  "first_discharge_capacity_mAh_g": 188.0,
+  "initial_coulombic_efficiency_pct": 94,
+  "relevance": "nmc811"
+}
+```
+
+**Answer (custom question):**
+
+**Type & layout**
+The image is a line graph with a single line plotted against a two-dimensional x-axis and a y-axis. The graph has a title, "Number of cycle," and a legend with two series labeled "Li[Ni0.8Co0.1Mn0.1]O2" and "Li[Ni0.8Co0.2]O2."
+
+**Axes**
+- The x-axis is labeled "Number of cycle" and has a range from 0 to 60.
+- The y-axis is labeled "Discharge capacity / mAh" and has a range from 50 to 200.
+- The tick labels on the x-axis are at intervals of 10 (0, 10, 20, 30, 40, 50, 60).
+- The tick labels on the y-axis are at intervals of 50 (50, 100, 150, 200).
+
+**Legend/series**
+- The first series is represented by a circle with a solid line and is labeled "Li[Ni0.8Co0.1Mn0.1]O2."
+- The second series is represented by a triangle with a dashed line and is labeled "Li[Ni0.8Co0.2]O2."
+
+**Data points**
+- For the first series, the data points are not explicitly labeled, but the line starts at approximately (0, 200) and ends at approximately (60, 180).
+- For the second series, the data points are not explicitly labeled, but the line starts at approximately (0, 200) and ends at approximately (60, 180).
+
+**Text in image**
+- There is no additional text in the image.
+
 
 approximately 110 mAh were assembled. The fabricated cells were charged and discharged for 300 cycles at 1 C-rate between 3.0 and 4.3 V shown in Fig. 8. Although Li[Ni0.8Co0.1Mn0.1]O2 needed the first few cycles for activation, the cycling performance of C/Li[Ni0.8Co0.1Mn0.1]O2 cell is better than that of C/Li[Ni0.8Co0.2]O2 at high rate. The C/Li[Ni0.8Co0.1Mn0.1]O2 cell showed a capacity retention of 85% compared to its maximum discharge capacity. The enhanced cycling stability can be attributed to the suppression of first-order phase transitions during charge-discharge as described in Fig. 5.
 
@@ -122,11 +501,86 @@ The thermal stability of positive materials, especially in the delithiated state
 
 Fig. 8. Discharge capacity vs. cycling number of C/Li[Ni0.8Co0.1Mn0.1]O2 and C/Li[Ni0.8Co0.2]O2 cell at the voltage range of 3.0-4.3 V .
 
-![Image](/mnt/local/tester/docling/v4/metareview_agent/eval/md_granite_2b/md_default/Synthesis and electrochemical properties of Li_Ni0.8Co0.1Mn0.1_O2 and Li_Ni0.8Co0.2_O2 via co-precipitation_artifacts/image_000010_1edd5a8ecf2213df4ee2d15ae44b944b4d1e82c2a26f7011c21a05d322bdb83c.png)
+![Figure 11](figures/Synthesis and electrochemical properties of Li_Ni0.8Co0.1Mn0.1_O2 and Li_Ni0.8Co0.2_O2 via co-precipitation-figure-011.png)
+
+**Caption (as in paper):** Fig. 8. Discharge capacity vs. cycling number of C/Li[Ni0.8Co0.1Mn0.1]O2 and C/Li[Ni0.8Co0.2]O2 cell at the voltage range of 3.0-4.3 V .
+
+**Chart-QA (NMC811, chart-only) JSON:**
+
+```json
+{
+  "article_title": "NMC811 Minimal Extractor (Chart-only)",
+  "doi": "null",
+  "voltage_range_v": "null",
+  "first_discharge_capacity_mAh_g": 100.0,
+  "initial_coulombic_efficiency_pct": 85.0,
+  "relevance": "nmc811"
+}
+```
+
+**Answer (custom question):**
+
+**Type & layout**
+The image is a line graph with a single line plotted against a two-dimensional x-axis and a y-axis. The graph has a title, "Number of cycle," and a label for the x-axis, "Number of cycle," and a label for the y-axis, "Discharge capacity / mAh."
+
+**Axes**
+- The x-axis is labeled "Number of cycle" and ranges from 0 to 300.
+- The y-axis is labeled "Discharge capacity / mAh" and ranges from 70 to 140.
+- The y-axis has tick labels at intervals of 10 mAh, starting from 70 mAh and ending at 140 mAh.
+
+**Legend/series**
+There is a legend in the lower left corner of the graph. It has two series:
+- The first series is represented by a circle with a line connecting it. The series name is "Li[Ni0.8Co0.1Mn0.1]O2."
+- The second series is represented by a triangle with a line connecting it. The series name is "Li[Ni0.8Co0.2]O2."
+
+**Data points**
+- For the "Li[Ni0.8Co0.1Mn0.1]O2" series, the data points are plotted at the following values: (0, 110), (50, 105), (100, 100), (150, 95), (200, 90), (250, 85), and (300, 80).
+- For the "Li[Ni0.8Co0.2]O2" series, the data points are plotted at the following values: (0, 115), (50, 110), (100, 105), (150, 100), (200, 95), (250, 90), and (300, 85).
+
+**Text in image**
+- There is a callout on the graph that reads "85%" and "80%" next to the data points for the "Li[Ni0.8Co0.1Mn0.1]O2" series, indicating the percentage of the maximum capacity reached at those points.
+- There is no other text in the image.
+
 
 Fig. 9. Differential scanning calorimetry traces of Li[Ni0.8Co0.1Mn0.1]O2 and Li[Ni0.8Co0.2]O2 cell at charged state to 4.3 V .
 
-![Image](/mnt/local/tester/docling/v4/metareview_agent/eval/md_granite_2b/md_default/Synthesis and electrochemical properties of Li_Ni0.8Co0.1Mn0.1_O2 and Li_Ni0.8Co0.2_O2 via co-precipitation_artifacts/image_000011_cfe8ebdc87567d5aa02ff0d6a0445c5766f07674c9dc01ccd103373c42c47f0a.png)
+![Figure 12](figures/Synthesis and electrochemical properties of Li_Ni0.8Co0.1Mn0.1_O2 and Li_Ni0.8Co0.2_O2 via co-precipitation-figure-012.png)
+
+**Caption (as in paper):** Fig. 9. Differential scanning calorimetry traces of Li[Ni0.8Co0.1Mn0.1]O2 and Li[Ni0.8Co0.2]O2 cell at charged state to 4.3 V .
+
+**Chart-QA (NMC811, chart-only) JSON:**
+
+```json
+{
+  "article_title": "NMC811 Minimal Extractor (Chart-only)",
+  "doi": "null",
+  "voltage_range_v": "null",
+  "first_discharge_capacity_mAh_g": null,
+  "initial_coulombic_efficiency_pct": null,
+  "relevance": "nmc811"
+}
+```
+
+**Answer (custom question):**
+
+**Type & layout**
+The image is a line graph with a single vertical line graph on top. The vertical line graph is a heat flow graph, and the horizontal axis represents temperature in degrees Celsius (°C), while the vertical axis represents heat flow in watts per gram (W/g).
+
+**Axes**
+- **Title**: The title of the graph is not visible in the image.
+- **Units**: The units for temperature are degrees Celsius (°C), and the units for heat flow are watts per gram (W/g).
+- **Ranges**: The temperature range is from 100°C to 350°C, and the heat flow range is from 0 to 1000 W/g.
+- **Tick labels**: The temperature ticks are labeled at intervals of 50°C (100°C, 150°C, 200°C, 250°C, 300°C, 350°C), and the heat flow ticks are labeled at intervals of 200 W/g (0 W/g, 200 W/g, 400 W/g, 600 W/g, 800 W/g, 1000 W/g).
+
+**Legend/series**
+There is no legend visible in the image.
+
+**Data points**
+The data points on the graph are not clearly visible, but there are two peaks in the heat flow graph, one at around 200°C and another at around 250°C. The exact values for the heat flow at these temperatures are not readable.
+
+**Text in image**
+There is no text in the image that provides additional information or context.
+
 
 Co, Mn) in Li[Ni0.8Co0.1Mn0.1]O2 is believed to be 3+ [23,24]. If all of the Li + ions in Li[Ni0.8Co0.1Mn0.1]O2 were deintercalated from the lattice, the oxidation state of the Ni, Co, and Mn would be changed to 4+. It is well known that delithiated Li1 -x NiO2 cathode material with a high oxidation state Ni 4+ will evolve oxygen at elevated temperatures and induce exothermic decomposition reactions between cathode and electrolyte [25]. It has been also reported that the stable oxidation number of Mn ion is 4+. Hence, due to Mn 4+ , the thermal characteristics of Li1 -x [Ni0.8Co0.1Mn0.1]O2 after charging could be more stable than that of Li[Ni0.8Co0.2]O2.
 
